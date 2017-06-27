@@ -1,8 +1,11 @@
 
 # OS Specific Commands
 
-DELETE = del
-#LNX DELETE = rm
+ifeq ($(OS),Windows_NT)
+  DELETE = del
+else
+  DELETE = rm
+endif
 
 # GNU Fortran
 
@@ -15,7 +18,11 @@ FFLAGS += -fcray-pointer
 
 # NASTRAN library
 
-LIBNASTRAN = ../mis/libnastran.a
+ifeq ($(OS),Windows_NT)
+  LIBNASTRAN = ..\\mis\\libnastran.a
+else
+  LIBNASTRAN = ../mis/libnastran.a
+endif
 
 # NASTRAN Objects
 
@@ -102,7 +109,12 @@ NASTRANOBJ += cputim.o nastim.o waltim.o
 
 # Block Data
 
-BDDIR = ../bd/
+ifeq ($(OS),Windows_NT)
+  BDDIR = ..\\bd\\
+else
+  BDDIR = ../bd/
+endif
+
 BDOBJ += $(BDDIR)dpdcbd.o
 BDOBJ += $(BDDIR)exiobd.o
 BDOBJ += $(BDDIR)flbbd.o
@@ -193,4 +205,4 @@ distclean:	clean
 
 clean:
 	-$(DELETE) *.o
-	-$(DELETE) $(BDDIR)\*.o
+	-$(DELETE) $(BDDIR)*.o
