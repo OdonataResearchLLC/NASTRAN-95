@@ -1,0 +1,52 @@
+#!/bin/bash
+#
+
+function usage {
+    echo ""
+    echo "USAGE: nastran [-o output file] [-l log file] <input>"
+    echo ""
+    echo "  Mandatory argument"
+    echo "    input : Top level input file with executive and case control"
+    echo ""
+    echo "  Optional arguments"
+    echo "    -o : Optional output file name, defaults to <input>.out"
+    echo "    -l : Optional log file name, default to <input>.log"
+    exit
+}
+
+if [[ -z $NASTRANHOME ]]; then
+    echo ""
+    echo "ERROR: NASTRANHOME is not set."
+    echo "  Set environmental variable NASTRANHOME to the NASTRAN root directory."
+    exit
+else
+    NASTRANEXE=${NASTRANHOME}/executables/nastran.exe
+    export NASTRANCFG=${NASTRANHOME}/bin/nastran.nml
+    if ! [[ -x $NASTRANEXE ]]; then
+        echo ""
+	echo "ERROR: The NASTRAN executable does not exist or is not executable."
+	echo "  Verify that ${NASTRANEXE} exists and is executable."
+	exit
+    fi
+    if ! [[ -f $NASTRANCFG ]]; then
+	echo ""
+	echo "ERROR: The NASTRAN configuration namelist does not exits."
+	echo "  Verify that ${NASTRANCFG} exists."
+	exit
+    fi
+fi
+
+# Options
+while getopts hl:o: OPTION
+do
+    case ${OPTION} in
+	h) usage ;;
+	l) NASOPT+="-l ${OPTARG}" ;;
+	o) NASOPT+="-o ${OPTARG}" ;;
+	:) usage ;;
+	\?) usage ;;
+    esac
+done
+shift `expr ${OPTIND} - 1`
+
+$NASTRANEXE "$NASOPT $1"
