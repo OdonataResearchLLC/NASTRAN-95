@@ -1,8 +1,7 @@
 
 # OS Specific Commands
 
-DELETE = del
-#LNX DELETE = rm
+DELETE = rm
 
 # GNU Fortran
 

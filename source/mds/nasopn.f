@@ -3,7 +3,7 @@
       INCLUDE 'NASNAMES.COM'
       LOGICAL IEXIST
       KLEN = INDEX( RFDIR, ' ' )
-      IFILE = RFDIR(1:KLEN-1) // '/NASINFO'
+      IFILE = RFDIR(1:KLEN-1) // pthsep // 'NASINFO'
       DSN = IFILE
       INQUIRE ( FILE=IFILE, EXIST=IEXIST )
       IF ( .NOT. IEXIST ) GO TO 100

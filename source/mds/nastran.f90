@@ -124,15 +124,15 @@ program nastran
   read (unit=nmlunit, nml=directories, iostat=ios)
   select case (ios)
   case (0)
-     rfdir = trim(nastran_home) // pthsep // trim(rfdircty)
-     dirtry = trim(nastran_home) // pthsep // trim(dircty)
+     rfdir = trim(adjustl(nastran_home)) // pthsep // trim(adjustl(rfdircty))
+     dirtry = trim(adjustl(nastran_home)) // pthsep // trim(adjustl(dircty))
      do i = 1, 9
         write (tmp, '("scr0",I1)') i
-        dsnames(i) = trim(dirtry) // pthsep // tmp
+        dsnames(i) = trim(adjustl(dirtry)) // pthsep // tmp
      end do
      do i = 10,89
         write (tmp, '("scr",I2)') i
-        dsnames(i) = trim(dirtry) // pthsep // tmp
+        dsnames(i) = trim(adjustl(dirtry)) // pthsep // tmp
      end do
   case default
      print *, "Error reading the directories namelist."
@@ -140,45 +140,45 @@ program nastran
   end select
 
   ! Read the I/O files namelist
-  log = trim(lognm)
-  optp = trim(optpnm)
-  nptp = trim(nptpnm)
-  plot = trim(pltnm)
-  dic = trim(dictnm)
-  punch = trim(punchnm)
+  log = trim(adjustl(lognm))
+  optp = trim(adjustl(optpnm))
+  nptp = trim(adjustl(nptpnm))
+  plot = trim(adjustl(pltnm))
+  dic = trim(adjustl(dictnm))
+  punch = trim(adjustl(punchnm))
   !
-  dsnames(1) = trim(punchnm)
-  dsnames(3) = trim(lognm)
-  dsnames(4) = trim(dictnm)
-  dsnames(5) = trim(inpnm)
-  dsnames(6) = trim(outnm)
-  dsnames(7) = trim(optpnm)
-  dsnames(8) = trim(nptpnm)
-  dsnames(10) = trim(pltnm)
+  dsnames(1) = trim(adjustl(punchnm))
+  dsnames(3) = trim(adjustl(lognm))
+  dsnames(4) = trim(adjustl(dictnm))
+  dsnames(5) = trim(adjustl(inpnm))
+  dsnames(6) = trim(adjustl(outnm))
+  dsnames(7) = trim(adjustl(optpnm))
+  dsnames(8) = trim(adjustl(nptpnm))
+  dsnames(10) = trim(adjustl(pltnm))
 
   ! Read the Fortran units namelist
   read (unit=nmlunit, nml=funits, iostat=ios)
   select case (ios)
   case (0)
      if (ftn(11)(1:4) == 'NONE') then
-        out11 = trim(basename) // '.ftn11'
+        out11 = trim(adjustl(basename)) // '.ftn11'
      else
-        out11 = trim(ftn(11))
+        out11 = trim(adjustl(ftn(11)))
      end if
      dsnames(11) = out11
      !
      if (ftn(12)(1:4) == 'NONE') then
-        in12 = trim(basename) // '.ftn12'
+        in12 = trim(adjustl(basename)) // '.ftn12'
      else
-        in12 = trim(ftn(12))
+        in12 = trim(adjustl(ftn(12)))
      end if
      dsnames(12) = in12
      !
      do ids = 13, 21
         if (ftn(ids)(1:4) == 'NONE') then
-           write (dsnames(ids), '(A,".ftn",I2)') trim(basename), ids
+           write (dsnames(ids), '(A,".ftn",I2)') trim(adjustl(basename)), ids
         else
-           dsnames(ids) = trim(ftn(ids))
+           dsnames(ids) = trim(adjustl(ftn(ids)))
         end if
      end do
   case default
@@ -192,15 +192,15 @@ program nastran
   case (0)
      do ids = 1, 9
         if (sof(ids)(1:4) == 'NONE') then
-           write (sdsn(ids), '(A,".sof",I1)') trim(basename), ids
+           write (sdsn(ids), '(A,".sof",I1)') trim(adjustl(basename)), ids
         else
-           sdsn(ids) = trim(sof(ids))
+           sdsn(ids) = trim(adjustl(sof(ids)))
         end if
      end do
      if (sof(10)(1:4) == 'NONE') then
-        sdsn(10) = trim(basename) // '.sof10'
+        sdsn(10) = trim(adjustl(basename)) // '.sof10'
      else
-        sdsn(10) = trim(sof(10))
+        sdsn(10) = trim(adjustl(sof(10)))
      end if
   case default
      print *, "Error reading the sdsnfiles namelist."
@@ -208,15 +208,15 @@ program nastran
   end select
 
   ! Open basic I/O files
-  open (unit=3, file=trim(lognm), status='UNKNOWN')
-  open (unit=5, file=trim(inpnm), status="OLD")
-  open (unit=6, file=trim(outnm), status="NEW")
+  open (unit=3, file=trim(adjustl(lognm)), status='UNKNOWN')
+  open (unit=5, file=trim(adjustl(inpnm)), status="OLD")
+  open (unit=6, file=trim(adjustl(outnm)), status="NEW")
 
-  if (punchnm(1:4) /= 'NONE') open (unit=1, file=trim(punchnm), status='UNKNOWN')
-  if (dictnm(1:4) /= 'NONE') open (unit=4, file=trim(dictnm), status='UNKNOWN')
-  if (pltnm(1:4) /= 'NONE') open (unit=10, file=trim(pltnm), status='UNKNOWN')
-  if (ftn(11)(1:4) /= 'NONE') open (unit=11, file=trim(ftn(11)), status='UNKNOWN')
-  if (ftn(12)(1:4) /= 'NONE') open (unit=12, file=trim(ftn(12)), status='UNKNOWN')
+  if (punchnm(1:4) /= 'NONE') open (unit=1, file=trim(adjustl(punchnm)), status='UNKNOWN')
+  if (dictnm(1:4) /= 'NONE') open (unit=4, file=trim(adjustl(dictnm)), status='UNKNOWN')
+  if (pltnm(1:4) /= 'NONE') open (unit=10, file=trim(adjustl(pltnm)), status='UNKNOWN')
+  if (ftn(11)(1:4) /= 'NONE') open (unit=11, file=trim(adjustl(ftn(11))), status='UNKNOWN')
+  if (ftn(12)(1:4) /= 'NONE') open (unit=12, file=trim(adjustl(ftn(12))), status='UNKNOWN')
 
   call xsem00
 
@@ -304,14 +304,14 @@ contains
        case (1:)
           stop 'ERROR: Command line read failure.'
        case (:-1)
-          write (error_unit, '(A,A)') 'Argument: ', trim(theArg)
+          write (error_unit, '(A,A)') 'Argument: ', trim(adjustl(theArg))
           stop 'ERROR: Truncated command line argument.'
        case default
           continue
        end select
 
        ! Process the argument
-       select case (trim(theArg))
+       select case (trim(adjustl(theArg)))
        case ('-o') ! Output file name
           if (setoutnm) stop 'ERROR: Multiple output file options.'
           count = count + 1
@@ -320,7 +320,7 @@ contains
           case (1:)
              stop 'ERROR: Output name read failure.'
           case (:-1)
-             write (error_unit, '(A,A)') 'Output name: ', trim(outnm)
+             write (error_unit, '(A,A)') 'Output name: ', trim(adjustl(outnm))
              stop 'ERROR: Truncated output name.'
           case default
              setoutnm = .true.
@@ -333,14 +333,14 @@ contains
           case (1:)
              stop 'ERROR: Log file read failure.'
           case (:-1)
-             write (error_unit, '(A,A)') 'Log name: ', trim(lognm)
+             write (error_unit, '(A,A)') 'Log name: ', trim(adjustl(lognm))
              stop 'ERROR: Truncated log file name.'
           case default
              setlognm = .true.
           end select
        case default ! Input file name
           if (0 < length) then
-             inpnm = trim(theArg)
+             inpnm = trim(adjustl(theArg))
              endbase = index(inpnm,'.inp',.true.) - 1
              basename = inpnm(1:endbase)
              exit
@@ -352,14 +352,14 @@ contains
     end do
 
     ! Set the arguments
-    if (.NOT.setoutnm) outnm = trim(basename) // '.out'
-    if (.NOT.setlognm) lognm = trim(basename) // '.log'
+    if (.NOT.setoutnm) outnm = trim(adjustl(basename)) // '.out'
+    if (.NOT.setlognm) lognm = trim(adjustl(basename)) // '.log'
 
-    optpnm = trim(basename) // '.optp'
-    nptpnm = trim(basename) // '.nptp'
-    pltnm = trim(basename) // '.plt'
-    dictnm = trim(basename) // '.dic'
-    punchnm = trim(basename) // '.punch'
+    optpnm = trim(adjustl(basename)) // '.optp'
+    nptpnm = trim(adjustl(basename)) // '.nptp'
+    pltnm = trim(adjustl(basename)) // '.plt'
+    dictnm = trim(adjustl(basename)) // '.dic'
+    punchnm = trim(adjustl(basename)) // '.punch'
 
     return
   end subroutine nastran_cmd_line
@@ -380,7 +380,7 @@ contains
     if (local_nml) then
        nastran_nml_file = "nastran.nml"
     else
-       nastran_nml_file = trim(nastran_cfg)
+       nastran_nml_file = trim(adjustl(nastran_cfg))
     end if
 
     open (unit=nml_unit, file=nastran_nml_file, iostat=ios)
@@ -389,7 +389,7 @@ contains
        continue
     case default
        write (error_unit, '(A,1X,A)') "ERROR: Unable to open", &
-            trim(nastran_nml_file)
+            trim(adjustl(nastran_nml_file))
        stop
     end select
 
