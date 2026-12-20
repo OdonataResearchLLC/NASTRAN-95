@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,1                                                                       
      TIME  20                                                                        
      CEND                                                                            
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     5
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -81,7 +81,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   595, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     6
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -134,7 +134,7 @@
                    45-        CQDMEM  9       21      9       10      23      22      .00                     
                    46-        CQDMEM  10      21      10      11      24      23      .00                     
                    47-        CQDMEM  11      21      11      12      25      24      .00                     
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     7
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -189,7 +189,7 @@
                    92-        CQDMEM  60      21      60      61      74      73      .00                     
                    93-        CQDMEM  61      21      61      62      75      74      .00                     
                    94-        CQDMEM  62      21      62      63      76      75      .00                     
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     8
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -244,7 +244,7 @@
                   139-        CQDMEM  111     21      111     112     125     124     .00                     
                   140-        CQDMEM  112     21      112     113     126     125     .00                     
                   141-        CQDMEM  113     21      113     114     127     126     .00                     
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     9
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -299,7 +299,7 @@
                   186-        CQDMEM  162     21      162     163     176     175     .00                     
                   187-        CQDMEM  163     21      163     164     177     176     .00                     
                   188-        CQDMEM  164     21      164     165     178     177     .00                     
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    10
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -354,7 +354,7 @@
                   233-        CQDMEM  213     21      213     214     227     226     .00                     
                   234-        CQDMEM  214     21      214     215     228     227     .00                     
                   235-        CQDMEM  215     21      215     216     229     228     .00                     
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    11
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -409,7 +409,7 @@
                   280-        GRID    27              .0      2.0     .0                                      
                   281-        GRID    28              1.0     2.0     .0                                      
                   282-        GRID    29              2.0     2.0     .0                                      
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    12
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -464,7 +464,7 @@
                   327-        GRID    74              8.0     5.0     .0                                      
                   328-        GRID    75              9.0     5.0     .0                                      
                   329-        GRID    76              10.0    5.0     .0                                      
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    13
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -519,7 +519,7 @@
                   374-        GRID    121             3.0     9.0     .0                                      
                   375-        GRID    122             4.0     9.0     .0                                      
                   376-        GRID    123             5.0     9.0     .0                                      
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    14
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -574,7 +574,7 @@
                   421-        GRID    168             11.0    12.0    .0                                      
                   422-        GRID    169             12.0    12.0    .0                                      
                   423-        GRID    170             .0      13.0    .0                                      
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    15
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -629,7 +629,7 @@
                   468-        GRID    215             6.0     16.0    .0                                      
                   469-        GRID    216             7.0     16.0    .0                                      
                   470-        GRID    217             8.0     16.0    .0                                      
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    16
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -684,7 +684,7 @@
                   515-        TEMP    1       7       170.000 8       157.500 9       145.000                 
                   516-        TEMP    1       10      132.500 11      120.000 12      107.500                 
                   517-        TEMP    1       13      95.000  14      245.000 15      232.500                 
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    17
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -739,7 +739,7 @@
                   562-        TEMP    1       148     195.000 149     182.500 150     170.000                 
                   563-        TEMP    1       151     157.500 152     145.000 153     132.500                 
                   564-        TEMP    1       154     120.000 155     107.500 156     95.000                  
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    18
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 
       LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
@@ -779,7 +779,7 @@
                   594-        TEMP    1       244     132.500 245     120.000 246     107.500                 
                   595-        TEMP    1       247     95.000                                                  
                               ENDDATA
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    19
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -835,7 +835,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION QDMEM    ELEMENTS (ELEMENT TYPE  16) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -8.5814750E-16
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    20
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
 0                RULV                                                                                                               
@@ -887,7 +887,7 @@
            125 T1 -9.09495E-13      125 T2  9.09495E-12      126 T1  6.36646E-12      126 T2 -1.18234E-11      127 T1  5.45697E-12
            127 T2  4.54747E-12      128 T1  1.81899E-11      128 T2 -1.81899E-12      129 T1  3.63798E-12      129 T2 -8.18545E-12
            130 T1 -9.49285E-12      130 T2 -7.27596E-12      131 T2 -1.81899E-12      132 T1 -7.27596E-12      132 T2 -4.54747E-12
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    21
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
 0                RULV                                                                                                               
@@ -936,7 +936,7 @@
            242 T1 -6.48015E-12      242 T2 -1.27329E-11      243 T1  1.59162E-12      243 T2 -9.09495E-12      244 T1 -1.93268E-12
            244 T2  2.45564E-11      245 T1  6.93490E-12      245 T2 -3.18323E-11      246 T1 -1.55183E-11      246 T2 -1.45519E-11
            247 T1 -9.09495E-13      247 T2 -1.09139E-11
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    22
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
  
@@ -990,7 +990,7 @@
            240      G      1.270205E-02   2.344462E-02   0.0            0.0            0.0            0.0                           
            241      G      1.437441E-02   2.195764E-02   0.0            0.0            0.0            0.0                           
            242      G      1.577201E-02   2.042312E-02   0.0            0.0            0.0            0.0                           
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    23
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
  
@@ -1002,7 +1002,7 @@
            245      G      1.846545E-02   1.589266E-02   0.0            0.0            0.0            0.0                           
            246      G      1.893362E-02   1.450867E-02   0.0            0.0            0.0            0.0                           
            247      G      1.923642E-02   1.325639E-02   0.0            0.0            0.0            0.0                           
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    24
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
  
@@ -1035,7 +1035,7 @@
             24      G      5.724315E+02   1.220703E-04   0.0            0.0            0.0            0.0                           
             25      G      5.774937E+02  -6.103516E-05   0.0            0.0            0.0            0.0                           
             26      G      1.229214E+03   0.0            0.0            0.0            0.0            0.0                           
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    25
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
  
@@ -1089,7 +1089,7 @@
       158       -2.424102E+02  -2.703547E+03  -8.931445E+02      -17.9860       4.754956E+01  -2.993507E+03   1.520528E+03          
       163        1.343389E+02   5.645322E+02  -2.159001E+03      -47.8447       2.519125E+03  -1.820254E+03   2.169689E+03          
       171        4.532285E+02  -2.149055E+03  -9.654648E+02      -18.2880       7.723005E+02  -2.468127E+03   1.620214E+03          
-1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    26
+1 FREE RECTANGULAR PLATE WITH THERMAL LOADING                           / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D01-03-1A                                                                                   
 0     LINEARLY VARYING THERMAL LOAD - TEMPERATURE DEPENDENT MATERIA                                                                 
  
@@ -1112,7 +1112,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  FREE RECTANGULAR PLATE WITH THERMAL LOADING                        
- DATE: 10/ 2/16
- END TIME: 17:44:54
+ DATE:  4/27/25
+ END TIME:  9:37:30
  TOTAL WALL CLOCK TIME      0 SEC.
  
