@@ -1,4 +1,7 @@
 
+# Python Virtual Environment
+.venv
+
 # Ignore the executables directory
 executables
 
