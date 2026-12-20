@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -60,7 +60,7 @@
      SOL      1,1                                                                    
      TIME     5                                                                      
      CEND                                                                            
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     5
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -83,7 +83,7 @@
                  15              SPCFORCE = ALL                                                          
                  16              ELSTRESS = 2                                                            
                  17      BEGIN BULK                                                                      
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     6
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
 0                                             I N P U T   B U L K   D A T A   D E C K   E C H O                                     
@@ -93,7 +93,7 @@
 
 
                         TOTAL COUNT=      0
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     7
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -146,7 +146,7 @@
                    45-        CQDMEM  9       1       34      35      55      54                              
                    46-        CQDMEM  11      1       51      52      72      71                              
                    47-        CQDMEM  12      1       52      53      73      72                              
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     8
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -201,7 +201,7 @@
                    92-        CSHEAR  47      2       44      64      74      54                              
                    93-        CSHEAR  48      2       5       25      35      15                              
                    94-        CSHEAR  49      2       25      45      55      35                              
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     9
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -256,7 +256,7 @@
                   139-        GRID    61              .0      60.     .0                                      
                   140-        GRID    62              10.     60.     .0                                      
                   141-        GRID    63              30.     60.     .0                                      
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    10
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -293,7 +293,7 @@
                   168-        +SPC-B  43      44      45      61      62      63      64      81      +SPC-C  
                   169-        +SPC-C  82      83                                                              
                               ENDDATA
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    11
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
 0*** USER INFORMATION MESSAGE 4144, THIS IS A MODIFIED RESTART.
@@ -315,7 +315,7 @@
 
  NONE
 
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    12
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -370,7 +370,7 @@
       21  PARAM    //*MPY*/PLTFLG/1/1 $                                           
 
       22  PARAM    //*MPY*/PFILE/0/0 $                                            
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    13
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -428,7 +428,7 @@
 
       42  LABEL    JMPKGG $                                                       
 +  +
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    14
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -490,7 +490,7 @@
       64  PURGE    KRR,KLR,QR,DM/REACT/GM/MPCF1/GO,KOO,LOO,PO,UOOV,RUOV/OMIT/PS,  
 +  *
                    KFS,KSS/SINGLE/QG/NOSR $                                       
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    15
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -552,7 +552,7 @@
 
       87  EQUIV    PG,PL/NOSET $                                                  
 +  *
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    16
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -621,7 +621,7 @@
 
      111  COND     LBLSTRS,STRESS $                                               
 +  *
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    17
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -698,7 +698,7 @@
 
      133  OFP      OESF1,OESF1L,,,,//S,N,CARDNO $                                 
 +  *
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    18
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -769,7 +769,7 @@
 
      155  LABEL    P2 $                                                           
 +  +
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    19
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 
       LOAD ON LEADING EDGE                                                                                                          
@@ -825,7 +825,7 @@
 0
 0  + INDICATES DMAP INSTRUCTIONS THAT ARE PROCESSED ONLY AT DMAP COMPILATION TIME.
 0  * INDICATES DMAP INSTRUCTIONS THAT ARE FLAGGED FOR EXECUTION IN THIS MODIFIED RESTART.
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    20
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
 0THE FOLLOWING FILES FROM THE OLD PROBLEM TAPE WERE USED TO INITIATE RESTART
@@ -871,7 +871,7 @@
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -8.4261177E-03
 0*** USER WARNING  MESSAGE  3058
 0EPSILON IS LARGER THAN  1.0000000E-03 FOR SUBCASE    1
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    21
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
 0                RULV                                                                                                               
@@ -895,7 +895,7 @@
             72 T3 -2.50111E-11       62 T3 -5.72697E-11       73 T1 -1.73372E-12       73 T2 -1.27898E-13       83 T3 -5.68434E-14
             93 T1  2.27374E-13       93 T2 -5.68434E-13       91 T2  1.70530E-13       92 T1 -9.09495E-13       92 T3  6.61706E+00
             82 T3 -1.11921E+02       81 T3  6.71525E+00
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    22
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
  
@@ -926,7 +926,7 @@
             91      G      0.0           -1.991971E-04   1.398774E-02   0.0            0.0            0.0                           
             92      G      3.080823E-04  -7.378945E-06   1.196368E-02   0.0            0.0            0.0                           
             93      G      5.908033E-04   3.310585E-05   0.0            0.0            0.0            0.0                           
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    23
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
  
@@ -967,7 +967,7 @@
             83      G     -1.732892E+02   7.127255E+02   0.0            0.0            0.0            0.0                           
             91      G     -5.146727E+02   0.0            0.0            0.0            0.0            0.0                           
             93      G      0.0            0.0           -1.310012E+02   0.0            0.0            0.0                           
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    24
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
  
@@ -988,7 +988,7 @@
        13        9.746707E+02   3.017045E+02  -5.048357E+02      -28.1579       1.244884E+03   3.149164E+01   6.066959E+02          
        15        6.407239E+02   1.671338E+02   5.888243E+01        6.9821       6.479351E+02   1.599226E+02   2.440062E+02          
        16        5.101892E+02   2.011139E+02  -8.962209E+01      -15.0555       5.342965E+02   1.770067E+02   1.786449E+02          
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    25
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
  
@@ -1003,7 +1003,7 @@
               36        2.000940E+02  -2.000940E+02                       41        8.347390E+02   4.861469E+02                     
               42        2.907405E+02  -2.466558E+02                       43        4.258836E+02  -3.613073E+02                     
               44        4.562671E+02  -2.657272E+02                       50        3.634551E+02  -3.634551E+02                     
-1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    26
+1 DELTA WING             RESTART                                        / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1B                                                                                   
 0     LOAD ON LEADING EDGE                                                                                                          
  
@@ -1020,7 +1020,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  DELTA WING             RESTART                                     
- DATE:  9/ 4/16
- END TIME: 22:10:14
+ DATE:  4/27/25
+ END TIME:  8:21:40
  TOTAL WALL CLOCK TIME      0 SEC.
  
