@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      TIME  20                                                                        
      APP   DISP                                                                      
      CEND                                                                            
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -74,7 +74,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    93, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -127,7 +127,7 @@
                    45-        GRID    6               5.4167          2.2917                                  
                    46-        GRID    7               5.8333          2.2917                                  
                    47-        GRID    8               6.2500          2.2917                                  
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 
                                                                                                                                     
@@ -182,7 +182,7 @@
                    92-        MAT1    1       3.+7            .3      7.8-3                                   
                    93-        PARAM   COUPMASS1                                                               
                               ENDDATA
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -241,7 +241,7 @@
                         3 ROOTS BELOW   1.222931E+08
                         1 ROOTS BELOW   1.088098E+08
                         4 ROOTS BELOW   1.154333E+09
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                                                   
  
@@ -265,7 +265,7 @@
 
 0                                       (* 1 OR MORE ROOT OUTSIDE FR.RANGE.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                                                   
  
@@ -288,7 +288,7 @@
         2         2        1.088195E+08        1.043166E+04        1.660250E+03        4.238784E-01        4.612622E+07             
         3         1        1.222931E+08        1.105862E+04        1.760034E+03        1.115104E+00        1.363694E+08             
         4         4        1.154310E+09        3.397514E+04        5.407312E+03        3.974966E-01        4.588343E+08             
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.664570E+00    (CYCLIC FREQUENCY =  1.297449E-01 HZ)
@@ -342,7 +342,7 @@
             44      G     -1.006044E-07   0.0            9.999999E-01   0.0            0.0            0.0                           
             45      G     -2.424443E-07   0.0            9.999995E-01   0.0            0.0            0.0                           
             46      G     -2.319018E-07   0.0            9.999997E-01   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.664570E+00    (CYCLIC FREQUENCY =  1.297449E-01 HZ)
@@ -356,7 +356,7 @@
             50      G     -3.595092E-07   0.0            9.999997E-01   0.0            0.0            0.0                           
             51      G     -3.525300E-07   0.0            9.999999E-01   0.0            0.0            0.0                           
             52      G     -3.494642E-07   0.0            1.000000E+00   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.108819E+09    (CYCLIC FREQUENCY =  1.660250E+03 HZ)
@@ -410,7 +410,7 @@
             44      G     -6.243801E-01   0.0            3.374380E-01   0.0            0.0            0.0                           
             45      G     -8.332952E-01   0.0           -3.476152E-01   0.0            0.0            0.0                           
             46      G     -8.138074E-01   0.0           -1.110196E-01   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.108819E+09    (CYCLIC FREQUENCY =  1.660250E+03 HZ)
@@ -424,7 +424,7 @@
             50      G     -9.770127E-01   0.0           -9.639819E-02   0.0            0.0            0.0                           
             51      G     -9.564208E-01   0.0            1.346793E-01   0.0            0.0            0.0                           
             52      G     -9.372795E-01   0.0            3.603593E-01   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.122293E+09    (CYCLIC FREQUENCY =  1.760034E+03 HZ)
@@ -478,7 +478,7 @@
             44      G      9.291136E-01   0.0           -5.391906E-02   0.0            0.0            0.0                           
             45      G      9.860328E-01   0.0           -9.072368E-02   0.0            0.0            0.0                           
             46      G      9.632818E-01   0.0           -8.267042E-02   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.122293E+09    (CYCLIC FREQUENCY =  1.760034E+03 HZ)
@@ -492,7 +492,7 @@
             50      G      9.571791E-01   0.0           -9.849149E-02   0.0            0.0            0.0                           
             51      G      9.370077E-01   0.0           -8.924261E-02   0.0            0.0            0.0                           
             52      G      9.182331E-01   0.0           -8.006150E-02   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.115431E+10    (CYCLIC FREQUENCY =  5.407312E+03 HZ)
@@ -546,7 +546,7 @@
             44      G      2.703909E-01   0.0           -5.720755E-01   0.0            0.0            0.0                           
             45      G      6.519955E-01   0.0            7.126546E-01   0.0            0.0            0.0                           
             46      G      6.235925E-01   0.0            2.479933E-01   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T03-10-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.115431E+10    (CYCLIC FREQUENCY =  5.407312E+03 HZ)
@@ -567,7 +567,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TRAPEZOIDAL (TRAPRG) ELEMENT PROBLEM                               
- DATE: 12/27/16
- END TIME: 13:34:40
+ DATE: 12/19/26
+ END TIME: 21:15:20
  TOTAL WALL CLOCK TIME      0 SEC.
  
