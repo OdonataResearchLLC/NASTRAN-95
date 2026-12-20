@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      TIME  9                                                                         
      APP   DISPLACEMENT                                                              
      CEND                                                                            
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     5
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -81,7 +81,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    64, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     6
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -134,7 +134,7 @@
                    45-        TEMPRB  20      105     .0      .0      28.2928 40.5287 .0      .0      +5T     
                    46-        +5T     .0      4.49213 20.7969 -20.7969.0      6.43486 29.791  -29.791         
                    47-        TEMPRB  20      106     .0      .0      40.5287 63.4724 .0      .0      +6T     
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     7
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 
                                                                                                                                     
@@ -160,7 +160,7 @@
                    63-        TEMPRB  20      114     .0      .0      160.054 170.054 .0      .0      +14T    
                    64-        +14T    .0      25.4122 117.649 -117.649.0      27.0    125.0   -125.0          
                               ENDDATA
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     8
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -218,7 +218,7 @@
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   1.7497619E-12
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     2, EPSILON SUB E =   1.0778023E-13
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     9
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND FREE ENDS.                                                               SUBCASE 1              
  
@@ -240,7 +240,7 @@
             13      G      0.0           -9.288054E-03   0.0            0.0            0.0           -4.741353E-03                  
             14      G      0.0           -1.027627E-02   0.0            0.0            0.0           -5.145011E-03                  
             15      G      0.0           -1.134775E-02   0.0            0.0            0.0           -5.574150E-03                  
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    10
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND SIMPLY SUPPORTED ENDS.                                                   SUBCASE 2              
  
@@ -262,7 +262,7 @@
             13      G      0.0            1.379200E-03   0.0            0.0            0.0           -3.041913E-03                  
             14      G      0.0            7.310949E-04   0.0            0.0            0.0           -3.443528E-03                  
             15      G      0.0            0.0            0.0            0.0            0.0           -3.871987E-03                  
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    11
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND FREE ENDS.                                                               SUBCASE 1              
  
@@ -284,7 +284,7 @@
             13      G      0.0           -2.187305E+01   0.0            0.0            0.0            4.882812E-04                  
             14      G      0.0           -1.788281E+01   0.0            0.0            0.0            1.220703E-03                  
             15      G      0.0            4.480664E+02   0.0            0.0            0.0           -1.523909E+03                  
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    12
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND SIMPLY SUPPORTED ENDS.                                                   SUBCASE 2              
  
@@ -306,7 +306,7 @@
             13      G      0.0           -2.187305E+01   0.0            0.0            0.0            4.882812E-04                  
             14      G      0.0           -1.788281E+01   0.0            0.0            0.0            1.220703E-03                  
             15      G      0.0            4.480664E+02   0.0            0.0            0.0           -1.523909E+03                  
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    13
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND FREE ENDS.                                                               SUBCASE 1              
  
@@ -314,7 +314,7 @@
  
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
              1      G      0.0           -1.119155E-09   0.0            0.0            0.0           -4.037770E-05                  
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    14
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND SIMPLY SUPPORTED ENDS.                                                   SUBCASE 2              
  
@@ -323,7 +323,7 @@
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
              1      G      0.0           -2.346715E+01   0.0            0.0            0.0           -2.346715E+02                  
             15      G      0.0            2.346715E+01   0.0            0.0            0.0            0.0                           
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    15
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND FREE ENDS.                                                               SUBCASE 1              
  
@@ -344,7 +344,7 @@
           112     1.647949E-02  0.0           -4.116214E-02  0.0            1.921387E-01 -0.0           -0.0           -0.0         
           113     8.789062E-03  0.0           -1.541991E-01  0.0            8.149414E-01 -0.0           -0.0           -0.0         
           114    -7.849121E-02  0.0           -6.589357E-02  0.0           -6.298828E-02 -0.0           -0.0           -0.0         
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    16
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND SIMPLY SUPPORTED ENDS.                                                   SUBCASE 2              
  
@@ -365,7 +365,7 @@
           112     1.641492E+01  0.0            9.401021E+00  0.0            2.337964E+01 -0.0           -0.0           -0.0         
           113     9.399414E+00  0.0            4.686430E+00  0.0            2.356494E+01 -0.0           -0.0           -0.0         
           114     4.696899E+00  0.0            3.251553E-03  0.0            2.346826E+01 -0.0           -0.0           -0.0         
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    17
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND FREE ENDS.                                                               SUBCASE 1              
  
@@ -400,7 +400,7 @@
              0.0            2.939191E+03  -4.889742E+03   4.889742E+03                  4.889742E+03  -4.889742E+03                 
 0    114     0.0            2.938862E+03  -4.890291E+03   4.890291E+03  -0.0            4.890291E+03  -4.890291E+03                 
              0.0            3.122393E+03  -5.196012E+03   5.196012E+03                  5.196012E+03  -5.196012E+03                 
-1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    18
+1 THERMAL BENDING OF A BAR.                                             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-10-1A                                                                                   
 0       CONSTRAINTS ARE - FIXED AND SIMPLY SUPPORTED ENDS.                                                   SUBCASE 2              
  
@@ -442,7 +442,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  THERMAL BENDING OF A BAR.                                          
- DATE: 10/ 2/16
- END TIME: 18:32:39
+ DATE:  4/27/25
+ END TIME: 11:14:29
  TOTAL WALL CLOCK TIME      0 SEC.
  
