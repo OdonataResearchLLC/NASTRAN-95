@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      APP   DISP                                                                      
      SOL   1,1                                                                       
      CEND                                                                            
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     5
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -77,7 +77,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   148, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     6
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -130,7 +130,7 @@
                    45-        CCONEAX 44      15      43      44                                              
                    46-        CCONEAX 45      15      44      45                                              
                    47-        CCONEAX 46      15      45      46                                              
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     7
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 
                                                                                                                                     
@@ -185,7 +185,7 @@
                    92-        MOMAX   15      100     18      157.0796        -1.0                            
                    93-        MOMAX   15      100     19      157.0796        -1.0                            
                    94-        MOMAX   15      100     20      157.0796        -1.0                            
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     8
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 
                                                                                                                                     
@@ -240,7 +240,7 @@
                   139-        RINGAX  42              50.0    42.                     4                       
                   140-        RINGAX  43              50.0    43.                     4                       
                   141-        RINGAX  44              50.0    44.                     4                       
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     9
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 
                                                                                                                                     
@@ -260,7 +260,7 @@
 0*** USER INFORMATION MESSAGE - GRID-POINT RESEQUENCING PROCESSOR BANDIT IS NOT USED DUE TO
      THE PRESENCE OF AXISYMMETRIC SOLID DATA
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    10
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 
                                                                                                                                     
@@ -279,7 +279,7 @@
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK ONRGY1   MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    11
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -334,7 +334,7 @@
            100      3      0.0            0.0            0.0            0.0           -3.571041E-01  -6.941441E-03                  
              5      4     -7.774271E-01   7.672203E-02   1.334119E-02   0.0           -2.112866E-02  -5.998836E-02                  
             10      4     -6.682619E-01   1.131085E-01   1.902118E-02   0.0            3.609492E-02  -5.113530E-02                  
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    12
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -389,7 +389,7 @@
             15      8     -4.564036E-01   5.994575E-02   2.352050E-03   0.0            2.207983E-02  -7.148588E-02                  
             20      8     -3.762371E-01   5.104911E-02   2.479903E-04   0.0            1.013029E-02  -5.890057E-02                  
             25      8     -3.513096E-01   4.766582E-02   2.125036E-16   0.0            5.932754E-16  -5.499457E-02                  
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    13
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -444,7 +444,7 @@
             30     12     -5.281071E-02   4.506767E-03   1.753228E-03   0.0           -6.368489E-03  -1.249752E-02                  
             35     12     -1.068965E-01   9.966643E-03   2.640460E-03   0.0           -1.579830E-02  -2.524449E-02                  
             40     12     -2.194866E-01   1.924324E-02   1.336011E-03   0.0           -2.854415E-02  -5.170644E-02                  
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    14
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -499,7 +499,7 @@
             45     16     -1.910795E-01   1.087187E-02  -2.874261E-04   0.0           -2.107297E-02  -5.910239E-02                  
             50     16      0.0            0.0            0.0            0.0            1.975463E-01  -1.648227E-02                  
            100     16      0.0            0.0            0.0            0.0           -1.975463E-01  -1.648227E-02                  
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    15
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -551,7 +551,7 @@
             45     20     -1.042404E-01   5.224598E-03   1.556100E-04   0.0           -1.915754E-02  -4.003173E-02                  
             50     20      0.0            0.0            0.0            0.0            1.621242E-01  -1.485651E-02                  
            100     20      0.0            0.0            0.0            0.0           -1.621242E-01  -1.485651E-02                  
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    16
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -606,7 +606,7 @@
         6       20                       2.754398E-02      1.180795E-01     -4.475245E-02      3.925037E-02      4.566264E-02       
         6                0.0000          3.247954E+00      3.065507E+00      0.0               1.416099E+00      0.0                
         6               90.0000          1.176525E-01      8.467839E-02      2.307583E-02      6.434962E-02     -2.301238E-02       
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    17
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -661,7 +661,7 @@
        16       19                      -2.171409E-03      7.158139E-03     -5.039388E-03     -3.209412E-04      1.198679E-03       
        16       20                      -1.766786E-03      5.479849E-03     -3.954296E-03     -3.265738E-04      9.109806E-04       
        16                0.0000         -3.227656E-01      6.013551E-01      0.0               1.019418E-03      0.0                
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    18
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -716,7 +716,7 @@
        26       18                      -2.133578E-04      9.324473E-04      1.156493E-04      1.105461E-04      4.547229E-05       
        26       19                      -1.357631E-04      5.738909E-04      7.798598E-05      8.466840E-05      1.927326E-05       
        26       20                      -8.494901E-05      3.527506E-04      5.198340E-05      6.359722E-05      6.369082E-06       
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    19
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -771,7 +771,7 @@
        36       17                      -3.940590E-03      1.582029E-02      1.023782E-02      1.159906E-04      2.835326E-03       
        36       18                      -3.404548E-03      1.245099E-02      8.302953E-03      3.098845E-04      2.231576E-03       
        36       19                      -2.886595E-03      9.764994E-03      6.684339E-03      4.250705E-04      1.747128E-03       
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    20
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -826,7 +826,7 @@
        46       16                       1.188898E-01      1.866795E-01      3.317207E-02     -7.500696E-02      7.603431E-02       
        46       17                       1.031619E-01      1.781538E-01      3.684586E-02     -7.227945E-02      7.441056E-02       
        46       18                       8.912538E-02      1.695551E-01      3.968273E-02     -6.940866E-02      7.247055E-02       
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    21
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -863,7 +863,7 @@
        50                0.0000          1.845034E+01      6.440178E+00      0.0              -4.733575E+00      0.0                
        50               90.0000          8.456460E-01      2.962495E-01      8.663784E-02     -2.639249E-01      3.706796E-02       
        50              180.0000          8.491348E-01      2.969609E-01      7.525472E-09     -2.603023E-01     -1.570365E-07       
-1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    22
+1 NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D01-05-1A                                                                                   
 
                                                                                                                                     
@@ -881,7 +881,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  NONSYMMETRIC BENDING OF A CYLINDER OF REVOLUTION                   
- DATE: 10/ 2/16
- END TIME: 18:12:59
+ DATE:  4/27/25
+ END TIME: 10:55:13
  TOTAL WALL CLOCK TIME      0 SEC.
  
