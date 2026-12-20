@@ -5,37 +5,44 @@ set -u
 
 function usage {
     echo ""
-    echo "USAGE: update <casedir>"
+    echo "USAGE: update <casedir>+"
     echo ""
     echo "  Mandatory argument"
-    echo "    casedir : Verification case to update."
+    echo "    casedir : Verification case or cases to update."
     exit
 }
 
-if [[ $# -ne 1 ]]; then
+if [[ $# -lt 1 ]]; then
     echo usage
     exit 1
 fi
 
-casedir="$1"
+for casedir in "$@"; do
+    # Remove dashes, then convert to lower case
+    converted="${casedir//-/}"
+    converted="${converted,,}"
 
-# Remove dashes, then convert to lower case
-converted="${casedir//-/}"
-converted="${converted,,}"
+    # Enter the directory (remembers where we started)
+    pushd "$casedir" > /dev/null || { echo "Cannot cd to '$casedir'" >&2; exit 1; }
 
-pushd "$casedir" > /dev/null || { echo "Cannot cd to '$casedir'" >&2; exit 1; }
+    # Remove existing output files
+    rm "${converted}.out"
 
-# Remove existing output files
-rm "${converted}.out"
+    # Execute the Nastran command
+    nastran "${converted}.inp"
+    status=$?
 
-# Execute the Nastran command
-nastran "${converted}.inp"
-status=$?
+    # Cleanup
+    if [[ $status -eq 0 ]]; then
+        rm -f "${converted}".{dic,log,nptp,plt,punch}
+    fi
 
-# Cleanup
-if [[ $status -eq 0 ]]; then
-    rm -f "${converted}".{dic,log,nptp,plt,punch}
-fi
+    # Return to the original directory
+    popd > /dev/null
 
-popd > /dev/null
-exit "$status"
+    # Stop at the first failure
+    if [[ $status -ne 0 ]]; then
+        echo "Command failed for '$casedir' (status $status); stopping." >&2
+        exit "$status"
+    fi
+done
