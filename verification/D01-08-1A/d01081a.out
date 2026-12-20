@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,3                                                                       
      TIME  15                                                                        
      CEND                                                                            
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     5
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -76,7 +76,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   217, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     6
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -129,7 +129,7 @@
                    45-        CHEXA1  23      1       56      55      57      58      66      65      +HEX  23
                    46-        +HEX  2367      68                                                              
                    47-        CHEXA1  24      1       58      57      59      60      68      67      +HEX  24
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     7
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 
       TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
@@ -184,7 +184,7 @@
                    92-        GRID    3               .00     2.00000 .00             456                     
                    93-        GRID    4               .00     2.00000 2.00000         456                     
                    94-        GRID    5               .00     4.00000 .00             456                     
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     8
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 
       TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
@@ -239,7 +239,7 @@
                   139-        GRID    50              8.00000 8.00000 2.00000         456                     
                   140-        GRID    51              10.0000 .00     .00             456                     
                   141-        GRID    52              10.0000 .00     2.00000         456                     
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     9
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 
       TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
@@ -294,7 +294,7 @@
                   186-        GRID    97              18.0000 6.00000 .00             456                     
                   187-        GRID    98              18.0000 6.00000 2.00000         456                     
                   188-        GRID    99              18.0000 8.00000 .00             456                     
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    10
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 
       TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
@@ -332,7 +332,7 @@
                   216-        +1      41      42      51      52      61      62      71      72      +2      
                   217-        +2      81      82      91      92      101     102                             
                               ENDDATA
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    11
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -391,7 +391,7 @@
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK ONRGY1   MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    12
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
  
@@ -445,7 +445,7 @@
             45      G     -1.603938E-05   1.663356E-05   0.0            0.0            0.0            0.0                           
             46      G     -1.639610E-05   1.643881E-05   8.367012E-07   0.0            0.0            0.0                           
             47      G     -2.450196E-05   1.758555E-05   0.0            0.0            0.0            0.0                           
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    13
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
  
@@ -499,7 +499,7 @@
             92      G      0.0            8.183186E-05   0.0            0.0            0.0            0.0                           
             93      G     -1.794250E-05   8.219639E-05   0.0            0.0            0.0            0.0                           
             94      G     -1.839103E-05   8.200815E-05   3.930135E-07   0.0            0.0            0.0                           
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    14
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
  
@@ -522,7 +522,7 @@
            108      G     -6.085171E-05   1.029487E-04   1.108042E-06   0.0            0.0            0.0                           
            109      G     -8.441132E-05   1.059195E-04   0.0            0.0            0.0            0.0                           
            110      G     -7.993243E-05   1.042387E-04   7.041944E-07   0.0            0.0            0.0                           
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    15
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
  
@@ -537,7 +537,7 @@
            108      G     -1.745455E+01   0.0            0.0            0.0            0.0            0.0                           
            109      G     -1.163636E+01   0.0            0.0            0.0            0.0            0.0                           
            110      G     -1.163636E+01   0.0            0.0            0.0            0.0            0.0                           
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    16
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
  
@@ -591,7 +591,7 @@
             67      G      0.0            0.0            2.696600E-01   0.0            0.0            0.0                           
             69      G      0.0            0.0           -1.578923E-01   0.0            0.0            0.0                           
             71      G     -1.050108E+00   0.0           -3.179487E-01   0.0            0.0            0.0                           
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    17
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
  
@@ -621,7 +621,7 @@
            105      G      0.0            0.0           -9.431822E-01   0.0            0.0            0.0                           
            107      G      0.0            0.0            1.654901E+00   0.0            0.0            0.0                           
            109      G      0.0            0.0            2.152148E+00   0.0            0.0            0.0                           
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    18
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 0     TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
  
@@ -669,7 +669,7 @@
               38     -4.399051E+00  1.033859E-01  1.453304E-01  1.848793E-02 -3.961353E-01  3.708935E-02  2.157080E+00  1.383445E+00
               39     -7.320324E+00  9.962082E-02  6.610298E-02 -1.196098E-01 -2.058382E-01 -3.526402E-02  3.495450E+00  2.384867E+00
               40     -1.001950E+01  3.826904E-02 -4.023714E-01 -4.855537E-01  1.083998E+00 -9.059048E-02  4.741730E+00  3.461200E+00
-1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    19
+1 1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-08-1A                                                                                   
 
       TWO PLANES OF SYMMETRY, PURE BENDING MOMENT                                                                                   
@@ -687,7 +687,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  1 X 4 X 10  CANTILEVER BEAM USING CUBIC CHEXA1 ELEMENTS.           
- DATE: 10/ 2/16
- END TIME: 18:25:27
+ DATE:  4/27/25
+ END TIME: 11: 1:19
  TOTAL WALL CLOCK TIME      0 SEC.
  
