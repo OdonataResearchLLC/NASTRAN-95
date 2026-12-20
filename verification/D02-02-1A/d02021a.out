@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      TIME  10                                                                        
      DIAG  23                                                                        
      CEND                                                                            
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     5
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
                                                                                                                                     
 0                            N A S T R A N  S U B S T R U C T U R E  D E C K  E C H O                                               
 0                                                                                                                                   
@@ -71,7 +71,7 @@
        SAVEPLOT = 1                                                                  
        SOFP TOC                                                                      
        ENDSUBS
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     6
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
                                                                                                                                     
 0                            N A S T R A N  S U B S T R U C T U R E  D E C K  E C H O                                               
 0                                                                                                                                   
@@ -105,7 +105,7 @@
        25              *    */*    */*    * $                                        
        26    LABEL     LBSEND $                                                      
        27    JUMP      FINIS $                                                       
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     7
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -130,7 +130,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    57, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     8
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -183,7 +183,7 @@
                    45-        GRID    38              -15.0   -5.0                                            
                    46-        GRID    40              -10.0   .0                                              
                    47-        GRID    41              -15.0   .0                                              
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     9
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
@@ -202,7 +202,7 @@
                    56-        SPC1    30      1       13      19      37      43                              
                    57-        SPC1    30      2       1       7       31      25                              
                               ENDDATA
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    10
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -254,7 +254,7 @@
       16  PARAM    //*MPY*/PFILE/0/0 $                                            
 
       17  COND     P1,JUMPPLOT $                                                  
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    11
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
@@ -308,7 +308,7 @@
       36  COND     LGPWG,GRDPNT $                                                 
 
       37  GPWG     BGPDP,CSTM,EQEXIN,MGG/OGPWG/V,Y,GRDPNT=-1/C,Y,WTMASS $         
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    12
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
@@ -362,7 +362,7 @@
       55  MCE2     USET,GM,KGG,MGG,,/KNN,MNN,, $                                  
 
       56  LABEL    LBL2 $                                                         
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    13
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
@@ -416,7 +416,7 @@
                     *    */*    */*    * $                                        
 
       97  LABEL     LBSEND $                                                      
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    14
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
@@ -464,7 +464,7 @@
      LABEL NAMED ERROR2   NOT REFERENCED
 0*** USER WARNING MESSAGE   27,
      LABEL NAMED LBSBEG   NOT REFERENCED
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    15
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -472,7 +472,7 @@
                                                                                                                                     
 0*** USER WARNING MESSAGE   27,
      LABEL NAMED LBL11    NOT REFERENCED
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    16
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -519,7 +519,7 @@
                                         NO. OF SEQGP CARDS GENERATED                   8
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    17
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
 
@@ -536,7 +536,7 @@
                          SEQGP         44       9      46       6      47       5     108       8
 0         **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE, PLOT FILE GOES TO PLT2
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    18
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -578,7 +578,7 @@
                                                  ORIGIN      0  USED IN THIS PLOT                                                   
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    19
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
@@ -598,7 +598,7 @@
                                     EXTERNAL STATIC LOAD SET        3 IN LODS ITEM.
                                     REFER TO THIS NUMBER ON LOADC CARDS.
 0*** USER INFORMATION MESSAGE 6361, PHASE 1 SUCCESSFULLY EXECUTED FOR SUBSTRUCTURE HUB     
-1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    20
+1 WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D02-02-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1                                                                                                
 
@@ -626,7 +626,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  WINDMILL PANEL SECTIONS FOR AUTOMATED MULTI-STAGE SUBSTRUCTUR      
- DATE: 12/11/16
- END TIME: 22: 2:37
+ DATE:  4/27/25
+ END TIME: 12:25:37
  TOTAL WALL CLOCK TIME      0 SEC.
  
