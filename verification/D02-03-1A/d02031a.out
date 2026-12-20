@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      TIME  15                                                                        
      DIAG  23                                                                        
      CEND                                                                            
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     5
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
                                                                                                                                     
 0                            N A S T R A N  S U B S T R U C T U R E  D E C K  E C H O                                               
 0                                                                                                                                   
@@ -68,7 +68,7 @@
          NAME = ABASIC                                                               
      SOFPRINT TOC                                                                    
        ENDSUBS
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     6
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
                                                                                                                                     
 0                            N A S T R A N  S U B S T R U C T U R E  D E C K  E C H O                                               
 0                                                                                                                                   
@@ -102,7 +102,7 @@
        25              *    */*    */*    * $                                        
        26    LABEL     LBSEND $                                                      
        27    JUMP      FINIS $                                                       
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     7
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -117,7 +117,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    59, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     8
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -170,7 +170,7 @@
                    45-        GRID    13              40.0    30.0    .0                                      
                    46-        GRID    21              80.0    -30.0   .0                                      
                    47-        GRID    22              80.0    .0      .0                                      
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     9
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
@@ -191,7 +191,7 @@
                    58-        MAT1    1       10.0+6          .3      2.5-3                                   
                    59-        PROD    1       1       .3                                                      
                               ENDDATA
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    10
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -243,7 +243,7 @@
       16  PARAM    //*MPY*/PFILE/0/0 $                                            
 
       17  COND     P1,JUMPPLOT $                                                  
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    11
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
@@ -297,7 +297,7 @@
       36  COND     LGPWG,GRDPNT $                                                 
 
       37  GPWG     BGPDP,CSTM,EQEXIN,MGG/OGPWG/V,Y,GRDPNT=-1/C,Y,WTMASS $         
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    12
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
@@ -351,7 +351,7 @@
       55  MCE2     USET,GM,KGG,MGG,,/KNN,MNN,, $                                  
 
       56  LABEL    LBL2 $                                                         
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    13
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
@@ -405,7 +405,7 @@
                     *    */*    */*    * $                                        
 
       97  LABEL     LBSEND $                                                      
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    14
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 
       SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
@@ -453,7 +453,7 @@
      LABEL NAMED ERROR2   NOT REFERENCED
 0*** USER WARNING MESSAGE   27,
      LABEL NAMED LBSBEG   NOT REFERENCED
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    15
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -461,7 +461,7 @@
                                                                                                                                     
 0*** USER WARNING MESSAGE   27,
      LABEL NAMED LBL11    NOT REFERENCED
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    16
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -508,7 +508,7 @@
                                         NO. OF SEQGP CARDS GENERATED                   5
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    17
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
 
@@ -532,7 +532,7 @@
                                     EXTERNAL STATIC LOAD SET      980 IN LODS ITEM.
                                     REFER TO THIS NUMBER ON LOADC CARDS.
 0*** USER INFORMATION MESSAGE 6361, PHASE 1 SUCCESSFULLY EXECUTED FOR SUBSTRUCTURE ABASIC  
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    18
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-1A                                                                                   
 0     SUBSTRUCTURE 1, RUN 1, PHASE 1, RF 2                                                                                          
 
@@ -560,7 +560,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS             
- DATE: 12/26/16
- END TIME: 16:47:10
+ DATE:  4/27/25
+ END TIME: 13:17:53
  TOTAL WALL CLOCK TIME      0 SEC.
  
