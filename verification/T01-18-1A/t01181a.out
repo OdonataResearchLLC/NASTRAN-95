@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,0                                                                       
      TIME  20                                                                        
      CEND                                                                            
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -78,7 +78,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    52, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -131,7 +131,7 @@
                    45-        +P2     2.0     2.0     1.0     1.0     5.767   5.767   15.     90.             
                    46-        SPC     1       12      1       0.2                                             
                    47-        SPC     1       12      3       0.3                                             
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 
       POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
@@ -145,7 +145,7 @@
                    51-        SPC1    1       123456  13      THRU    18                                      
                    52-        TEMPD   2       740.                                                            
                               ENDDATA
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -193,7 +193,7 @@
                                         NO. OF SEQGP CARDS GENERATED                   5
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
 
@@ -224,7 +224,7 @@
                                   IN MODULE SSG1.
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   9.4749783E-16
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -249,7 +249,7 @@
             16      G      0.0            0.0            0.0            0.0            0.0            0.0                           
             17      G      0.0            0.0            0.0            0.0            0.0            0.0                           
             18      G      0.0            0.0            0.0            0.0            0.0            0.0                           
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -269,7 +269,7 @@
             11      G      0.0           -7.436250E+02  -2.500000E-01   0.0            0.0            0.0                           
             12      G      0.0           -3.966000E+02   2.261539E+06   0.0            0.0            0.0                           
             13      G      0.0           -2.261886E+06   0.0            0.0            0.0            0.0                           
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -280,7 +280,7 @@
             13      G     -1.040994E+04   4.409537E+03   2.831085E+03   1.974457E+05   1.495861E+05   9.032761E+05                  
             14      G      5.337445E+03   0.0            0.0            0.0            0.0            0.0                           
             15      G      0.0           -3.850545E+03   0.0            0.0            0.0            0.0                           
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -296,7 +296,7 @@
             9    -6.336800E+04 -8.853700E+04   1.057214E+05 -2.960138E+04  -4.831125E+03 -1.683875E+03  -7.410000E+03   9.771544E+04
            11     1.200704E+05 -1.470939E+05   2.319408E+05  7.054481E+04  -1.065432E+03 -2.072750E+03  -4.831250E+03   7.246777E+03
            12     2.319409E+05  7.054481E+04  -1.915076E+05  3.192748E+05   3.528738E+03 -2.072750E+03  -4.831000E+03   7.246778E+03
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -304,7 +304,7 @@
       ELEMENT         FORCE            ELEMENT         FORCE            ELEMENT         FORCE            ELEMENT         FORCE
         ID.                              ID.                              ID.                              ID.
           101     -5.337444E+03            102      3.850545E+03                                                                    
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -325,7 +325,7 @@
 
            10     -2.206959E+06  -2.960150E+04     -5.690932E+05  -1.490344E+03     -5.663349E+05      9.771600E+04                 
                   -2.165584E+06   1.200712E+05      5.663349E+05                    -5.690932E+05      7.246349E+03                 
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -350,7 +350,7 @@
             -0.0           -0.0           -0.0           -0.0                          -3.003575E+02  -3.003575E+02                 
 0     12    -0.0           -0.0           -0.0           -0.0           -3.003419E+02  -3.003419E+02  -3.003419E+02                 
              0.0            0.0            0.0            0.0                          -3.003419E+02  -3.003419E+02                 
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -358,7 +358,7 @@
       ELEMENT         STRESS           ELEMENT         STRESS           ELEMENT         STRESS           ELEMENT         STRESS
         ID.                              ID.                              ID.                              ID.
           101     -0.0                     102      0.0                                                                             
-1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T01-18-1A                                                                                            
 0     POINT TEMPERATURE AND GRAVITY LOAD                                                                                            
  
@@ -379,7 +379,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  3-D PIPE NETWORK USING CURVED BEAM ELEMENTS (CELBOW)               
- DATE: 12/27/16
- END TIME: 12:54:35
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  
