@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   15,3                                                                      
      TIME  30                                                                        
      CEND                                                                            
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -72,7 +72,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    92, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -125,7 +125,7 @@
                    45-        EIGR    1       INV     .0      12000.0 6       6                       +EIG1   
                    46-        +EIG1   MAX                                                                     
                    47-        GRDSET          1                               1                               
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 
       ROTATIONAL CYCLIC SYMMETRY                                                                                                    
@@ -179,7 +179,7 @@
                    91-        SPC1    112     126     60      THRU    64                                      
                    92-        SPCADD  101     110     112                                                     
                               ENDDATA
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -241,7 +241,7 @@
                         4 ROOTS BELOW   5.243110E+09
                         6 ROOTS BELOW   9.099439E+09
                         8 ROOTS BELOW   9.246057E+09
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
  
@@ -265,7 +265,7 @@
 
 0                                       (* 1 OR MORE ROOT OUTSIDE FR.RANGE.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
  
@@ -289,7 +289,7 @@
         3         4        1.849364E+09        4.300424E+04        6.844337E+03        1.579538E-08        2.921141E+01             
         4         3        5.243132E+09        7.240948E+04        1.152433E+04        2.586905E-09        1.356348E+01             
         5         5        9.246057E+09        9.615642E+04        1.530377E+04        4.135707E-09        3.823899E+01             
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.725956E+09    (CYCLIC FREQUENCY =  4.288201E+03 HZ)
@@ -327,7 +327,7 @@
             62      G      0.0            0.0           -4.487359E-02  -3.180928E-01   1.913506E-01   0.0                           
             63      G      0.0            0.0           -5.235903E-02  -6.407879E-02   2.026283E-01   0.0                           
             64      G      0.0            0.0           -4.906614E-02   2.821393E-01   1.447245E-01   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.725956E+09    (CYCLIC FREQUENCY =  4.288201E+03 HZ)
@@ -365,7 +365,7 @@
             62      G      0.0            0.0           -1.427397E-02   1.000000E+00   6.086720E-02   0.0                           
             63      G      0.0            0.0            2.126769E-02   8.526255E-01  -6.556851E-02   0.0                           
             64      G      0.0            0.0            4.473216E-02   3.094751E-01  -1.319411E-01   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.184936E+10    (CYCLIC FREQUENCY =  6.844337E+03 HZ)
@@ -403,7 +403,7 @@
             62      G      0.0            0.0           -7.207097E-03  -8.326616E-01   1.690398E-02   0.0                           
             63      G      0.0            0.0           -3.551585E-02  -6.178299E-01   1.339996E-01   0.0                           
             64      G      0.0            0.0           -4.863536E-02   1.838574E-02   1.574906E-01   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.184936E+10    (CYCLIC FREQUENCY =  6.844337E+03 HZ)
@@ -441,7 +441,7 @@
             62      G      0.0            0.0           -2.007168E-02   2.989821E-01   4.707719E-02   0.0                           
             63      G      0.0            0.0           -1.086164E-02   1.692971E-01   1.398862E-02   0.0                           
             64      G      0.0            0.0           -8.793312E-03  -1.016905E-01   2.847443E-02   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.184936E+10    (CYCLIC FREQUENCY =  6.844337E+03 HZ)
@@ -479,7 +479,7 @@
             62      G      0.0            0.0           -2.007162E-02   2.989809E-01   4.707707E-02   0.0                           
             63      G      0.0            0.0           -1.086162E-02   1.692958E-01   1.398885E-02   0.0                           
             64      G      0.0            0.0           -8.793348E-03  -1.016917E-01   2.847500E-02   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.184936E+10    (CYCLIC FREQUENCY =  6.844337E+03 HZ)
@@ -517,7 +517,7 @@
             62      G      0.0            0.0            7.206989E-03   8.326601E-01  -1.690307E-02   0.0                           
             63      G      0.0            0.0            3.551571E-02   6.178297E-01  -1.339988E-01   0.0                           
             64      G      0.0            0.0            4.863523E-02  -1.838435E-02  -1.574901E-01   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.524313E+10    (CYCLIC FREQUENCY =  1.152433E+04 HZ)
@@ -555,7 +555,7 @@
             62      G      0.0            0.0           -1.041193E-02   1.000000E+00   8.471924E-03   0.0                           
             63      G      0.0            0.0            2.496820E-02   8.341178E-01   5.266275E-02   0.0                           
             64      G      0.0            0.0            4.768637E-02   2.446167E-01   1.187129E-01   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.524313E+10    (CYCLIC FREQUENCY =  1.152433E+04 HZ)
@@ -593,7 +593,7 @@
             62      G      0.0            0.0            4.455817E-02   2.336705E-01  -3.625593E-02   0.0                           
             63      G      0.0            0.0            4.900110E-02  -8.104252E-03   1.119173E-02   0.0                           
             64      G      0.0            0.0            4.470589E-02  -2.609249E-01   1.112931E-01   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.924606E+10    (CYCLIC FREQUENCY =  1.530377E+04 HZ)
@@ -631,7 +631,7 @@
             62      G      0.0            0.0           -3.288041E-03  -8.824413E-01  -3.229791E-02   0.0                           
             63      G      0.0            0.0           -3.345207E-02  -6.502656E-01  -6.572365E-03   0.0                           
             64      G      0.0            0.0           -4.668204E-02   7.682088E-02  -6.066144E-02   0.0                           
-1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D15-01-1A                                                                                   
 0     ROTATIONAL CYCLIC SYMMETRY                                                                                                    
       EIGENVALUE =  0.924606E+10    (CYCLIC FREQUENCY =  1.530377E+04 HZ)
@@ -676,7 +676,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  NORMAL MODES ANALYSIS OF A CIRCULAR PLATE                          
- DATE: 12/27/16
- END TIME: 12:28: 3
+ DATE: 12/19/26
+ END TIME: 20:44:15
  TOTAL WALL CLOCK TIME      0 SEC.
  
