@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      APP   HEAT                                                                      
      SOL   1,1                                                                       
      CEND                                                                            
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     5
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     SOLID ELEMENTS , SURFACE FILM HEAT TRANSFER                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -77,7 +77,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    86, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     6
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     SOLID ELEMENTS , SURFACE FILM HEAT TRANSFER                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -130,7 +130,7 @@
                    45-        GRID    18      111     1.6     4.0     .0                                      
                    46-        GRID    19      111     1.7     4.0     .0                                      
                    47-        GRID    20      111     1.8     4.0     .0                                      
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     7
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 
       SOLID ELEMENTS , SURFACE FILM HEAT TRANSFER                                                                                   
@@ -183,7 +183,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     8
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 
       SOLID ELEMENTS , SURFACE FILM HEAT TRANSFER                                                                                   
@@ -203,7 +203,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION WEDGE    ELEMENTS (ELEMENT TYPE  40) STARTING WITH ID        8
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -4.4266622E-16
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     9
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     SOLID ELEMENTS , SURFACE FILM HEAT TRANSFER                                                                                   
 0                HRULV                                                                                                              
@@ -218,7 +218,7 @@
             18  S -2.72699E-15      107  S -8.88178E-16      118  S  2.22045E-16        8  S  5.55112E-17       19  S  5.89806E-16
            108  S -4.44089E-16        9  S  3.08781E-16       20  S  1.30798E-15      109  S  5.55112E-17      120  S  3.88578E-16
             10  S -4.99600E-16       21  S  6.66134E-16      110  S -2.22045E-16      121  S -4.44089E-16
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    10
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     TEMPERATURE SPECIFIED AT OUTER BOUNDARY                                                                SUBCASE 123            
  
@@ -233,7 +233,7 @@
            107      S      6.431886E+01   4.684620E+01   3.037088E+01   1.478585E+01   0.0            1.994211E+02                  
            113      S      1.718352E+02   1.468322E+02   1.235158E+02   1.027420E+02   8.291391E+01   6.431948E+01                  
            119      S      4.684640E+01   3.037092E+01   1.478586E+01   0.0                                                         
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    11
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     TEMPERATURE SPECIFIED AT OUTER BOUNDARY                                                                SUBCASE 123            
  
@@ -244,7 +244,7 @@
             12      S      5.034252E-01                                                                                             
            101      S      5.034252E-01                                                                                             
            112      S      5.034252E-01                                                                                             
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    12
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     TEMPERATURE SPECIFIED AT OUTER BOUNDARY                                                                SUBCASE 123            
  
@@ -255,7 +255,7 @@
             22      S     -5.034252E-01                                                                                             
            111      S     -5.034248E-01                                                                                             
            122      S     -5.034248E-01                                                                                             
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    13
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     TEMPERATURE SPECIFIED AT OUTER BOUNDARY                                                                SUBCASE 123            
  
@@ -264,7 +264,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
            701    HBDY         0.000000E+00                                       0.000000E+00
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    14
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     TEMPERATURE SPECIFIED AT OUTER BOUNDARY                                                                SUBCASE 123            
  
@@ -272,7 +272,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    HEXA1       -2.791185E+02    -9.747375E+00     4.882812E-02     2.791185E+02     9.747375E+00    -4.882812E-02
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    15
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     TEMPERATURE SPECIFIED AT OUTER BOUNDARY                                                                SUBCASE 123            
  
@@ -280,7 +280,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    HEXA2       -2.507174E+02    -8.732483E+00     2.664185E-01     2.507174E+02     8.732483E+00    -2.664185E-01
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    16
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     TEMPERATURE SPECIFIED AT OUTER BOUNDARY                                                                SUBCASE 123            
  
@@ -292,7 +292,7 @@
              5    TETRA       -2.319188E+02    -2.594576E+01    -1.332739E+01     2.319188E+02     2.594576E+01     1.332739E+01
              6    TETRA       -2.420652E+02     1.659753E+01    -2.048145E+01     2.420652E+02    -1.659753E+01     2.048145E+01
              7    TETRA       -2.181166E+02    -8.975220E+00     1.624939E+00     2.181166E+02     8.975220E+00    -1.624939E+00
-1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    17
+1 LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-1A                                                                                   
 0     TEMPERATURE SPECIFIED AT OUTER BOUNDARY                                                                SUBCASE 123            
  
@@ -320,7 +320,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  LINEAR STEADY STATE HEAT CONDUCTION THROUGH A WASHER               
- DATE: 10/ 8/16
- END TIME: 17:46:21
+ DATE:  4/27/25
+ END TIME: 11:30:19
  TOTAL WALL CLOCK TIME      0 SEC.
  
