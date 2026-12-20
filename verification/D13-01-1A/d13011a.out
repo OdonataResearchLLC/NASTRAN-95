@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   13,0                                                                      
      TIME  25                                                                        
      CEND                                                                            
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -82,7 +82,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   209, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -135,7 +135,7 @@
                    45-        CBAR    44      1       44      45                                              
                    46-        CBAR    45      1       45      46                                              
                    47-        CBAR    46      1       46      47                                              
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 
                                                                                                                                     
@@ -190,7 +190,7 @@
                    92-        CBAR    91      1       91      92                                              
                    93-        CBAR    92      1       92      93                                              
                    94-        CBAR    93      1       93      94                                              
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 
                                                                                                                                     
@@ -245,7 +245,7 @@
                   139-        GRID    34              33.0                                                    
                   140-        GRID    35              34.0                                                    
                   141-        GRID    36              35.0                                                    
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 
                                                                                                                                     
@@ -300,7 +300,7 @@
                   186-        GRID    81              80.0                                                    
                   187-        GRID    82              81.0                                                    
                   188-        GRID    83              82.0                                                    
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 
                                                                                                                                     
@@ -330,7 +330,7 @@
                   208-        PBAR    1       22      2.0     .666667 .666667                                 
                   209-        SPC     2       1       12      .0      101     2       .0                      
                               ENDDATA
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -386,7 +386,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION BAR      ELEMENTS (ELEMENT TYPE  34) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   1.6605491E-14
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     STATICS SOLUTION.                                                                                      SUBCASE 20             
  
@@ -402,7 +402,7 @@
             71      G     -1.152028E-02   0.0            0.0            0.0            0.0            0.0                           
             81      G     -1.316604E-02   0.0            0.0            0.0            0.0            0.0                           
             91      G     -1.481179E-02   0.0            0.0            0.0            0.0            0.0                           
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     STATICS SOLUTION.                                                                                      SUBCASE 20             
  
@@ -410,7 +410,7 @@
  
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
            101      G     -3.423170E+03   0.0            0.0            0.0            0.0            0.0                           
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     STATICS SOLUTION.                                                                                      SUBCASE 20             
  
@@ -426,21 +426,21 @@
            71    -0.0           0.0            0.0           0.0           -0.0          -0.0           -3.423188E+03  -0.0         
            81    -0.0           0.0            0.0           0.0           -0.0          -0.0           -3.423156E+03  -0.0         
            91    -0.0           0.0            0.0           0.0           -0.0          -0.0           -3.423156E+03  -0.0         
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0                                                                                                                                   
 0                                                                                                                                   
                                  C O N T E N T S   O F   P A R A M E T E R   T A B L E                                              
                                                                                                                                     
                     DET                 2.938762E+05
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0                                                                                                                                   
 0                                                                                                                                   
                                  C O N T E N T S   O F   P A R A M E T E R   T A B L E                                              
                                                                                                                                     
                     POWER                   2206
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 
                                                                                                                                     
@@ -450,7 +450,7 @@
 
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   1.6605491E-14
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     SECOND ORDER STATICS SOLUTION.                                                                         SUBCASE 40             
  
@@ -466,7 +466,7 @@
             71      G     -1.152028E-02   0.0            0.0            0.0            0.0            0.0                           
             81      G     -1.316604E-02   0.0            0.0            0.0            0.0            0.0                           
             91      G     -1.481179E-02   0.0            0.0            0.0            0.0            0.0                           
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     SECOND ORDER STATICS SOLUTION.                                                                         SUBCASE 40             
  
@@ -485,7 +485,7 @@
                         2 ROOTS BELOW   7.895683E+05
                         3 ROOTS BELOW   1.300175E+06
                         1 ROOTS BELOW   2.360860E+05
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0                                                                                                                                   
  
@@ -509,7 +509,7 @@
 
 0                                       (* NO. OF ROOTS DESIRED WERE FOUND.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0                                                                                                                                   
  
@@ -531,7 +531,7 @@
         1         3        8.437918E+03        9.185814E+01        1.461968E+01        2.000000E-02        1.687584E+02             
         2         2        2.363627E+05        4.861714E+02        7.737659E+01        1.999999E-02        4.727252E+03             
         3         1        1.291607E+06        1.136489E+03        1.808778E+02        2.000000E-02        2.583214E+04             
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS EFFECTS                                                       SUBCASE 80             
       EIGENVALUE =  0.843792E+04    (CYCLIC FREQUENCY =  1.461968E+01 HZ)
@@ -548,7 +548,7 @@
             71      G      1.684414E-17   8.090171E-01   0.0            0.0            0.0           -1.846582E-02                  
             81      G      1.797936E-17   5.877853E-01   0.0            0.0            0.0           -2.541602E-02                  
             91      G      1.867187E-17   3.090170E-01   0.0            0.0            0.0           -2.987832E-02                  
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS EFFECTS                                                       SUBCASE 80             
       EIGENVALUE =  0.236363E+06    (CYCLIC FREQUENCY =  7.737659E+01 HZ)
@@ -565,7 +565,7 @@
             71      G     -1.033320E-27   9.510565E-01   0.0            0.0            0.0            1.941613E-02                  
             81      G     -1.102962E-27   9.510567E-01   0.0            0.0            0.0           -1.941610E-02                  
             91      G     -1.145445E-27   5.877854E-01   0.0            0.0            0.0           -5.083204E-02                  
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS EFFECTS                                                       SUBCASE 80             
       EIGENVALUE =  0.129161E+07    (CYCLIC FREQUENCY =  1.808778E+02 HZ)
@@ -582,7 +582,7 @@
             71      G      4.830172E-21  -3.090168E-01   0.0            0.0            0.0           -8.963493E-02                  
             81      G      5.155704E-21  -9.510563E-01   0.0            0.0            0.0           -2.912416E-02                  
             91      G      5.354287E-21  -8.090168E-01   0.0            0.0            0.0            5.539742E-02                  
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS EFFECTS                                                       SUBCASE 80             
       EIGENVALUE =  0.843792E+04    (CYCLIC FREQUENCY =  1.461968E+01 HZ)
@@ -599,7 +599,7 @@
            71    -5.540000E+03  0.0           -5.404000E+03  0.0           -1.360000E+02 -0.0            2.760764E-12  -0.0         
            81    -4.026000E+03  0.0           -3.846000E+03  0.0           -1.800000E+02 -0.0            1.862482E-12  -0.0         
            91    -2.117000E+03  0.0           -1.909000E+03  0.0           -2.080000E+02 -0.0            9.182655E-13  -0.0         
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS EFFECTS                                                       SUBCASE 80             
       EIGENVALUE =  0.236363E+06    (CYCLIC FREQUENCY =  7.737659E+01 HZ)
@@ -616,7 +616,7 @@
            71    -2.604400E+04  0.0           -2.652400E+04  0.0            4.800000E+02 -0.0           -1.693668E-22  -0.0         
            81    -2.604400E+04  0.0           -2.545200E+04  0.0           -5.920000E+02 -0.0           -1.142576E-22  -0.0         
            91    -1.609800E+04  0.0           -1.467000E+04  0.0           -1.428000E+03 -0.0           -5.633552E-23  -0.0         
-1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D13-01-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS EFFECTS                                                       SUBCASE 80             
       EIGENVALUE =  0.129161E+07    (CYCLIC FREQUENCY =  1.808778E+02 HZ)
@@ -640,7 +640,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  NORMAL MODES ANALYSIS WITH DIFFERENTIAL STIFFNESS                  
- DATE: 12/27/16
- END TIME: 12:18:37
+ DATE: 12/19/26
+ END TIME: 20:44:15
  TOTAL WALL CLOCK TIME      0 SEC.
  
