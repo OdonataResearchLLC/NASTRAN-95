@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -65,7 +65,7 @@
      OFP     HOEH1,,,,,//S,N,CARDNO$                                                 
      ENDALTER $                                                                      
      CEND                                                                            
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -89,7 +89,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    49, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -142,7 +142,7 @@
                    45-        SPCFLD  50      0       2.      0.      1.      4                               
                    46-        SPCFLD  50      0       1.      2.      3.      11      12      13              
                    47-        SPCFLD  50      0       1.      2.      3.      14      15      16              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 
                                                                                                                                     
@@ -153,7 +153,7 @@
                    48-        SPCFLD  50      0       3.      4.      2.      21      THRU    28              
                    49-        SPCFLD  50      0       4.      1.      3.      31      THRU    38              
                               ENDDATA
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -205,7 +205,7 @@
       19  PRTMSG   PLOTX1// $                                                     
 
       20  LABEL    HP1 $                                                          
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 
                                                                                                                                     
@@ -259,7 +259,7 @@
                    HASET,OGPST/HLUSET/S,N,MPCF1/S,N,MPCF2/S,N,SINGLE/S,N,OMIT/    
                    S,N,REACT/S,N,NSKIP/S,N,HREPEAT/S,N,NOSET/S,N,NOL/S,N,NOA/     
                    C,Y,ASETOUT/C,Y,AUTOSPC $                                      
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 
                                                                                                                                     
@@ -314,7 +314,7 @@
       63  RBMG2    HKLL/HLLL $                                                    
 
       64  COND     HLBL7,REACT $                                                  
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 
                                                                                                                                     
@@ -369,7 +369,7 @@
                    *STATICS* $                                                    
 
       84  EMFLD   HOEF1,HEST,CASECC,HCFLD,MPT,DIT,REMFLD,GEOM1,CSTM,HCCEN/HOEH1/  
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -414,7 +414,7 @@
      100  PURGE    DUMMY/MINUS1 $                                                 
 
      101  END      $                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -482,7 +482,7 @@
      FOR SUBCASE NUMBER     2, EPSILON SUB E =   2.2724452E-15
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     3, EPSILON SUB E =   1.4132512E-15
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -495,7 +495,7 @@
             27      S     -4.000000E+01  -4.700000E+01                                                                              
             31      S      0.0           -8.499998E+00  -3.299999E+01  -2.000000E+01  -7.999998E+00  -1.500000E+01                  
             37      S     -3.699999E+01  -3.299999E+01                                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -508,7 +508,7 @@
             27      S     -4.000000E+01  -4.700000E+01                                                                              
             31      S      0.0           -8.500001E+00  -3.300000E+01  -2.000000E+01  -8.000001E+00  -1.500000E+01                  
             37      S     -3.700000E+01  -3.300000E+01                                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -521,7 +521,7 @@
             27      S     -2.610754E+00  -3.221736E+00                                                                              
             31      S      0.0           -5.194401E-01  -1.662314E+00  -1.315280E+00  -1.344715E+00  -1.560846E+00                  
             37      S     -2.638896E+00  -3.284950E+00                                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -534,7 +534,7 @@
             27      S     -4.000000E+01  -4.700000E+01                                                                              
             31      S      0.0           -8.500000E+00  -3.300000E+01  -2.000000E+01  -8.000000E+00  -1.500000E+01                  
             37      S     -3.700000E+01  -3.300000E+01                                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -547,7 +547,7 @@
             27      S     -2.458333E+03  -1.208333E+03                                                                              
             31      S      3.937500E+03  -9.062497E+02  -2.265625E+03   2.885416E+03   2.317708E+03  -2.786458E+03                  
             37      S     -4.296874E+03   1.114583E+03                                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -560,7 +560,7 @@
             27      S     -2.458333E+03  -1.208333E+03                                                                              
             31      S      3.937500E+03  -9.062502E+02  -2.265625E+03   2.885417E+03   2.317708E+03  -2.786458E+03                  
             37      S     -4.296875E+03   1.114583E+03                                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -573,7 +573,7 @@
             27      S      1.513343E+00  -1.617930E+02                                                                              
             31      S      5.438952E+02  -1.668041E+02   9.372454E-01   1.542883E+02  -1.104139E+02  -2.262326E+02                  
             37      S     -7.924213E+01  -1.164280E+02                                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -586,7 +586,7 @@
             27      S     -2.458333E+03  -1.208333E+03                                                                              
             31      S      3.937500E+03  -9.062499E+02  -2.265625E+03   2.885416E+03   2.317708E+03  -2.786458E+03                  
             37      S     -4.296875E+03   1.114583E+03                                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -594,7 +594,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             20    HEXA1       -3.000001E+00    -4.000000E+00    -2.000002E+00     7.500002E+02     1.000000E+03     5.000005E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -602,7 +602,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             22    HEXA2       -3.999999E+00    -9.999998E-01    -3.000000E+00     9.999998E+02     2.499999E+02     7.500000E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -610,7 +610,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             16    TETRA       -2.000000E+00     0.000000E+00    -9.999999E-01     5.000000E+02    -0.000000E+00     2.500000E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -618,7 +618,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             18    WEDGE       -1.000000E+00    -2.000000E+00    -3.000000E+00     2.500001E+02     5.000000E+02     7.499999E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -626,7 +626,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             20    HEXA1       -3.000001E+00    -4.000000E+00    -2.000002E+00     7.500002E+02     1.000000E+03     5.000005E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -634,7 +634,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             22    HEXA2       -4.000000E+00    -1.000000E+00    -3.000001E+00     1.000000E+03     2.500000E+02     7.500004E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -642,7 +642,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             16    TETRA       -2.000000E+00     0.000000E+00    -1.000000E+00     5.000000E+02    -0.000000E+00     2.500000E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -650,7 +650,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             18    WEDGE       -1.000000E+00    -2.000000E+00    -3.000000E+00     2.500001E+02     5.000000E+02     7.500000E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -658,7 +658,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             20    HEXA1       -1.451954E-01    -2.858005E-01    -1.399450E-01     3.629885E+01     7.145011E+01     3.498626E+01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -666,7 +666,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             22    HEXA2       -1.505974E-01    -2.687044E-01    -1.565849E-01     3.764934E+01     6.717610E+01     3.914623E+01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -674,7 +674,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             16    TETRA       -6.558833E-02    -6.974534E-02    -4.958202E-01     1.639708E+01     1.743633E+01     1.239550E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -682,7 +682,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             18    WEDGE        3.911342E-01    -2.894688E-01    -3.064600E-01    -9.778355E+01     7.236719E+01     7.661500E+01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -690,7 +690,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             20    HEXA1       -3.000001E+00    -4.000000E+00    -2.000002E+00     7.500002E+02     1.000000E+03     5.000005E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -698,7 +698,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             22    HEXA2       -4.000000E+00    -1.000000E+00    -3.000000E+00     1.000000E+03     2.500001E+02     7.500001E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -706,7 +706,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             16    TETRA       -2.000000E+00     0.000000E+00    -1.000000E+00     5.000000E+02    -0.000000E+00     2.500000E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -714,7 +714,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             18    WEDGE       -1.000000E+00    -2.000000E+00    -3.000000E+00     2.500001E+02     5.000000E+02     7.499999E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -723,7 +723,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             20    HEXA1       -7.152557E-07     0.000000E+00    -1.907349E-06    -1.788139E-04     0.000000E+00    -4.768372E-04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -732,7 +732,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             22    HEXA2        7.152557E-07     2.384186E-07     0.000000E+00     1.788139E-04     5.960464E-05     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    40
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    40
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -741,7 +741,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             16    TETRA        1.192093E-07     0.000000E+00     5.960464E-08     2.980232E-05     0.000000E+00     1.490116E-05
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    41
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    41
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  1             
  
@@ -750,7 +750,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             18    WEDGE       -2.384186E-07     0.000000E+00     4.768372E-07    -5.960464E-05     0.000000E+00     1.192093E-04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    42
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    42
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -759,7 +759,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             20    HEXA1       -3.000001E+00    -4.000000E+00    -2.000002E+00    -1.831055E-04     0.000000E+00    -4.882812E-04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    43
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    43
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -768,7 +768,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             22    HEXA2       -4.000000E+00    -1.000000E+00    -3.000001E+00    -1.220703E-04    -3.051758E-05    -3.662109E-04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    44
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    44
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -777,7 +777,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             16    TETRA       -2.000000E+00     0.000000E+00    -1.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    45
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    45
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  2             
  
@@ -786,7 +786,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             18    WEDGE       -1.000000E+00    -2.000000E+00    -3.000000E+00    -9.155273E-05     3.051758E-05     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    46
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    46
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -795,7 +795,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             20    HEXA1        1.824987E-02    -1.688451E-02    -7.305020E-02     4.562468E+00    -4.221127E+00    -1.826255E+01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    47
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    47
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -804,7 +804,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             22    HEXA2        1.284792E-02     2.115369E-04    -8.969009E-02     3.211979E+00     5.288422E-02    -2.242252E+01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    48
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    48
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -813,7 +813,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             16    TETRA       -1.453012E-04     7.337257E-04    -7.843077E-04    -3.632531E-02     1.834314E-01    -1.960769E-01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    49
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    49
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCASE  3             
  
@@ -822,7 +822,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             18    WEDGE       -6.035613E-01    -1.922793E+00    -3.367156E+00    -1.508903E+02    -4.806983E+02    -8.417891E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    50
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    50
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -831,7 +831,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             20    HEXA1       -1.500001E+00    -2.000000E+00    -1.000002E+00    -1.831055E-04     0.000000E+00    -4.730225E-04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    51
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    51
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -840,7 +840,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             22    HEXA2       -2.000000E+00    -5.000004E-01    -1.500000E+00    -1.220703E-04    -9.155273E-05    -1.220703E-04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    52
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    52
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -849,7 +849,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
             16    TETRA       -1.000000E+00     0.000000E+00    -5.000000E-01     0.000000E+00     0.000000E+00     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    53
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    53
       NASTRAN TEST PROBLEM NO. T01-20-1A                                                                                            
 0                                                                                                            SUBCOM   20            
  
@@ -865,7 +865,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  ELECTRIC AND MAGNETOSTATICS PROBLEM USING 3-D ELEMENTS             
- DATE: 12/27/16
- END TIME: 13: 2:18
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -92,7 +92,7 @@
      ENDALTER                                                                        
      $                                                                               
      CEND                                                                            
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -109,7 +109,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    43, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -167,7 +167,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 
                                                                                                                                     
@@ -179,7 +179,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION BAR      ELEMENTS (ELEMENT TYPE  34) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   3.4866033E-17
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
  
@@ -192,7 +192,7 @@
              6      G      0.0            0.0           -1.316064E+02   0.0            0.0            0.0                           
             10      G      4.760130E+02   0.0            3.414592E+01   0.0            0.0            0.0                           
             11      G     -4.760130E+02   0.0            3.288108E+01   0.0            0.0            0.0                           
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -230,7 +230,7 @@
 0*** USER INFORMATION MESSAGE, FOLLOWING DATA BLOCKS WERE COPIED TO FORTRAN UNIT 15 BY MODULE DUMMOD5
      USING UNFORMATTED (BINARY) WRITE
       OQG1    
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0      MATRIX MYFOOT   (GINO NAME 101 ) IS A S.P.REAL      1 COLUMN X     48 ROW RECTANG  MATRIX.
@@ -243,7 +243,7 @@
    1.40130E-45 -4.76013E+02  0.00000E+00  3.28811E+01
 0THE NUMBER OF NON-ZERO WORDS IN THE LONGEST RECORD =      14
 0THE DENSITY OF THIS MATRIX IS  29.16 PERCENT.
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0      MATRIX KGG      (GINO NAME 102 ) IS A D.P.REAL     66 COLUMN X     66 ROW SYMMETRC MATRIX.
@@ -289,7 +289,7 @@
 0COLUMN     10      ROWS      2 THRU     22     --------------------------------------------------
  
    4.512000D+05  0.000000D+00  1.504000D+06  0.000000D+00  0.000000D+00  0.000000D+00 -4.512000D+05  0.000000D+00  3.238769D+06
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
@@ -335,7 +335,7 @@
    0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -3.609600D+04  0.000000D+00  6.016000D+05
 0COLUMN     18      ROWS      2 THRU     30     --------------------------------------------------
  
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
@@ -381,7 +381,7 @@
  
   -5.436000D+05  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00
    0.000000D+00  0.000000D+00  0.000000D+00  1.685700D+06  0.000000D+00  0.000000D+00  0.000000D+00 -4.800000D+04  0.000000D+00
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
@@ -428,7 +428,7 @@
    0.000000D+00 -3.609600D+04
 0COLUMN     33      ROWS     21 THRU     47     --------------------------------------------------
  
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
@@ -474,7 +474,7 @@
   -4.807692D+05  0.000000D+00  0.000000D+00  0.000000D+00 -2.730997D+03  0.000000D+00 -2.240819D+03  0.000000D+00  2.657470D+04
    0.000000D+00  2.730997D+03  0.000000D+00  7.404449D+05  0.000000D+00  3.896922D+04  0.000000D+00  0.000000D+00  0.000000D+00
    0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -2.301249D+05
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
@@ -519,7 +519,7 @@
    0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -3.609600D+04  0.000000D+00  6.016000D+05
 0COLUMN     48      ROWS     32 THRU     60     --------------------------------------------------
  
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
@@ -565,7 +565,7 @@
  
   -5.436000D+05  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00
    0.000000D+00  0.000000D+00  0.000000D+00  5.436000D+05
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
@@ -609,7 +609,7 @@
    0.000000D+00  0.000000D+00  0.000000D+00  2.314172D+05
 0COLUMN     65      ROWS     51 THRU     65     --------------------------------------------------
  
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
@@ -623,13 +623,13 @@
    0.000000D+00  0.000000D+00  0.000000D+00  3.629899D+04  0.000000D+00  0.000000D+00  0.000000D+00  1.206578D+06
 0THE NUMBER OF NON-ZERO WORDS IN THE LONGEST RECORD =      24
 0THE DENSITY OF THIS MATRIX IS   8.76 PERCENT.
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGG         CONTINUED                                                                                                  
                                                                                                                                     
                                                                                                                                     
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 
                                                                                                                                     
@@ -673,7 +673,7 @@
 
      THIS FORMATTED OUTPUT FILE CAN BE VIEWED OR EDITED VIA SYSTEM EDITOR
 
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE, MODULE INPUTT5 CALLED BY USER DMAP ALTER, ON FORMATTD INPUT FILE,
@@ -681,7 +681,7 @@
      REWIND, POSITION PAST TAPE HEADER RECORD, THEN READ TAPE. AT END, NO REWIND
 
      MODULE INPUTT5 IS NOW PROCESSING TAPE YOURFEET WHICH WAS WRITTEN BY         MACHINE
-     ON  12/27/16    SYSTEM BUFFSIZE=    1028
+     ON  12/19/26    SYSTEM BUFFSIZE=    1028
      TAPE IN FORMATTED RECORDS
 
 
@@ -712,7 +712,7 @@
                                  ------------------------------------
                                        1       MYFOOT        MTRX
                                        2       KGG           MTRX
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE, MODULE INPUTT5 CALLED BY USER DMAP ALTER, ON BINARY   INPUT FILE,
@@ -720,7 +720,7 @@
      REWIND, POSITION PAST TAPE HEADER RECORD, THEN READ TAPE. AT END, NO REWIND
 
      MODULE INPUTT5 IS NOW PROCESSING TAPE XXXXXXXX WHICH WAS WRITTEN BY         MACHINE
-     ON  12/27/16    SYSTEM BUFFSIZE=    1028
+     ON  12/19/26    SYSTEM BUFFSIZE=    1028
      TAPE IN BINARY RECORDS
 
 
@@ -741,7 +741,7 @@
                                      FILE        NAME        TYPE
                                  ------------------------------------
                                        1       OQG1          MTRX
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    TABLE   OQG1X                                                                                                                  
@@ -781,7 +781,7 @@
 
  END OF FILE
 0TRAILER WORD1 =       1 WORD2 =      48 WORD3 =       2 WORD4 =       1 WORD5 =      13 WORD6 =    2708
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    TABLE   OMYFOOT                                                                                                                
@@ -822,7 +822,7 @@
 
  END OF FILE
 0TRAILER WORD1 =       1 WORD2 =      48 WORD3 =       2 WORD4 =       1 WORD5 =      14 WORD6 =    2916
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0      MATRIX OKGG     (GINO NAME 101 ) IS A D.P.REAL     66 COLUMN X     66 ROW SYMMETRC MATRIX.
@@ -868,7 +868,7 @@
 0COLUMN     10      ROWS      2 THRU     22     --------------------------------------------------
  
    4.512000D+05  0.000000D+00  1.504000D+06  0.000000D+00  0.000000D+00  0.000000D+00 -4.512000D+05  0.000000D+00  3.238769D+06
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  OKGG        CONTINUED                                                                                                  
@@ -914,7 +914,7 @@
    0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -3.609600D+04  0.000000D+00  6.016000D+05
 0COLUMN     18      ROWS      2 THRU     30     --------------------------------------------------
  
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  OKGG        CONTINUED                                                                                                  
@@ -960,7 +960,7 @@
  
   -5.436000D+05  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00
    0.000000D+00  0.000000D+00  0.000000D+00  1.685700D+06  0.000000D+00  0.000000D+00  0.000000D+00 -4.800000D+04  0.000000D+00
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  OKGG        CONTINUED                                                                                                  
@@ -1007,7 +1007,7 @@
    0.000000D+00 -3.609600D+04
 0COLUMN     33      ROWS     21 THRU     47     --------------------------------------------------
  
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  OKGG        CONTINUED                                                                                                  
@@ -1053,7 +1053,7 @@
   -4.807692D+05  0.000000D+00  0.000000D+00  0.000000D+00 -2.730997D+03  0.000000D+00 -2.240819D+03  0.000000D+00  2.657470D+04
    0.000000D+00  2.730997D+03  0.000000D+00  7.404449D+05  0.000000D+00  3.896922D+04  0.000000D+00  0.000000D+00  0.000000D+00
    0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -2.301249D+05
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  OKGG        CONTINUED                                                                                                  
@@ -1098,7 +1098,7 @@
    0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -3.609600D+04  0.000000D+00  6.016000D+05
 0COLUMN     48      ROWS     32 THRU     60     --------------------------------------------------
  
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  OKGG        CONTINUED                                                                                                  
@@ -1144,7 +1144,7 @@
  
   -5.436000D+05  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00
    0.000000D+00  0.000000D+00  0.000000D+00  5.436000D+05
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  OKGG        CONTINUED                                                                                                  
@@ -1188,7 +1188,7 @@
    0.000000D+00  0.000000D+00  0.000000D+00  2.314172D+05
 0COLUMN     65      ROWS     51 THRU     65     --------------------------------------------------
  
-1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN TEST PROBLEM NO. T01-23-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  OKGG        CONTINUED                                                                                                  
@@ -1209,7 +1209,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  DEMONSTRATION TO USE DUMMOD5, OUTPUT5 AND INPUT5                   
- DATE: 12/27/16
- END TIME: 13: 6:57
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

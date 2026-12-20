@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -97,7 +97,7 @@
          PARAMD  //*DIV*     /V,N,DP4X   /V,N,DP4   /V,N,RDPX  $                     
          PARAMD  //*EXP*     /V,N,EXPX   /V,N,DP4   /V,N,RDP   $                     
          PARAMD  //*CONJ* ////V,N,CONJX  /V,N,CDP4             $                     
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -109,7 +109,7 @@
          JUMP    FINIS  $                                                            
      ENDALTER                                                                        
      CEND                                                                            
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -125,7 +125,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    11, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -143,7 +143,7 @@
                    10-        PROD    5       6       2.1                                                     
                    11-        SPC1    1       123     1                                                       
                               ENDDATA
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 
                                                                                                                                     
@@ -156,7 +156,7 @@
 
 0*** USER INFORMATION MESSAGE 3113,
      EMG MODULE PROCESSING DOUBLE PRECISION ROD      ELEMENTS (ELEMENT TYPE   1) STARTING WITH ID       60
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 0                                                                                                                                   
 0    TABLE   EPT                                                                                                                    
@@ -178,7 +178,7 @@
 
  END OF FILE
 0TRAILER WORD1 =     128 WORD2 =       0 WORD3 =       0 WORD4 =       0 WORD5 =       0 WORD6 =       0
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 0                                                                                                                                   
 0      MATRIX KGGX     (GINO NAME 101 ) IS A D.P.REAL     24 COLUMN X     24 ROW SYMMETRC MATRIX.
@@ -218,7 +218,7 @@
      INPUT FILE EPT      RECORD     1 WORDS     4 AND     5  =
 +                                                                      (INVALID REQUEST) = INT2    
 0*** USER WARNING MESSAGE - ILLEGAL INTEGER ABSTRACTION FROM 2 OR 4 DATA WORDS.  OUPUT PARAMETER INT2     NOT SAVED
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 
                                                                                                                                     
@@ -278,7 +278,7 @@
 
      ELEMENT (    7-ROW,    1-COL) OF D.P. REAL  INPUT FILE KGGX     =
 +                                                                      -0.21840000E+07   = R1      
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 
                                                                                                                                     
@@ -322,7 +322,7 @@
      (ALL SCALAR MESSAGES CAN BE SUPPRESSED BY DIAG 37)
                                                                           0.21840000E+07  = SP1     
 +    ELEMENT (    1-ROW,    1-COL) OF D.P. REAL  INPUT FILE KGGX     =
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 
                                                                                                                                     
@@ -354,7 +354,7 @@
      (ALL SCALAR MESSAGES CAN BE SUPPRESSED BY DIAG 37)
                                                                          (-0.10920000D+07, 0.00000000D+00)  = CDP4    
 +    ELEMENT (   13-ROW,    7-COL) OF D.P. REAL  INPUT FILE KGGX     =
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 
                                                                                                                                     
@@ -391,7 +391,7 @@
      (ALL PARAMR MESSAGES CAN BE SUPPRESED BY DIAG 37)
                       ABSR1    =  0.218400E+07  (INPUT)
                       SQTR1    =  0.147784E+04  (OUTPUT)
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 
                                                                                                                                     
@@ -429,7 +429,7 @@
                       DP4      = -0.10920000D+07  (INPUT)
                       RDPX     =  0.20999999D+01  (INPUT)
                       DP4X     = -0.52000002D+06  (OUTPUT)
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 
                                                                                                                                     
@@ -455,7 +455,7 @@
                       EXPX     =  0.00000000D+00  (INPUT)
                       DP4      = -0.10920000D+07  (INPUT)
                       EQFLG    =           0      (OUTPUT)
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -485,7 +485,7 @@
                     PRINT                      1
                     TSTART              0.000000E+00
                     COUNT                     -1
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -515,7 +515,7 @@
                     D13               (  0.000000E+00 -1.104141E+01)
                     SP1                 2.184000E+06
                     SP2                 0.000000E+00
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -545,7 +545,7 @@
                     MPCF2               0.000000E+00
                     SINGLE                     1
                     OMIT                0.000000E+00
-1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T01-24-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -575,7 +575,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TESTING PARAML,PARAMD,PARAMR,SCALAR MODULES                        
- DATE: 12/27/16
- END TIME: 13: 9:51
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

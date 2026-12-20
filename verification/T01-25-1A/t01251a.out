@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      TIME  30                                                                        
      DIAG  48                                                                        
      CEND                                                                            
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
                                                                                                                                     
 0        N A S T R A N    D I A G   4 8                                                                                             
                                                                                                          
@@ -111,7 +111,7 @@
                             NEW METHODS                                                                  
                               10        UNPACK  UNPACK   UNPACK       YES        NO       NO             
                               11        UNPACK  GETSTR   UNPACK       YES        NO       NO             
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
                                                                                                                                     
 0        N A S T R A N    D I A G   4 8                                                                                             
 
@@ -167,7 +167,7 @@
                          94-008     MPYAD     COSMETIC CHANGE FOR OUTPUT OF DIAG 19.                     
                          94-009     NSINFO    USER INFORMATION MESSAGE 225 DOES NOT GO AWAY EVEN WHEN    
                                               TIME CONSTANTS ARE SUPPLIED IN THE "NASINFO" FILE TO       
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
                                                                                                                                     
 0        N A S T R A N    D I A G   4 8                                                                                             
 
@@ -223,7 +223,7 @@
                          3023).  IT IS INEFFICIENT TO ALLOCATE TOO MUCH OPEN CORE.  HOWEVER,             
                          THERE IS NO SUCH PENALTY FOR OVER-ALLOCATING MEMORY FOR THE IN-MEMORY           
                          DATA BASE.                                                                      
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
                                                                                                                                     
 0        N A S T R A N    D I A G   4 8                                                                                             
 
@@ -258,7 +258,7 @@
                          WRITTEN INSTRUCTION, EXCEPT THAT THE NASTHELP EXECUTABLE AND                    
                          THE .TXT FILES MUST BE IN THE SAME DIRECTORY.                                   
                                                                                                          
-1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-25-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -307,7 +307,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    20, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-25-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -339,7 +339,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-25-1A                                                                                            
 
                                                                                                                                     
@@ -351,7 +351,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION QUAD4    ELEMENTS (ELEMENT TYPE  64) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -1.3668427E-12
-1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-25-1A                                                                                            
 0     LAYER STRESS REQUEST                                                                                   SUBCASE 1              
  
@@ -367,7 +367,7 @@
              7      G      0.0            0.0            0.0            7.512521E-03  -1.249936E-05   0.0                           
              8      G      4.744560E-21  -1.864604E-19  -8.592691E-07   3.756645E-03  -1.249936E-05   0.0                           
              9      G      0.0            0.0            0.0            7.686622E-07  -1.249936E-05   0.0                           
-1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-25-1A                                                                                            
 0     LAYER STRESS REQUEST                                                                                   SUBCASE 1              
  
@@ -379,7 +379,7 @@
 0           2        -1.20792E-14   0.00000E+00   0.00000E+00  -1.34433E-09  -1.31445E-08  -5.00000E-01   2.74109E-02  -4.87559E-02
 0           3         0.00000E+00   0.00000E+00   0.00000E+00  -1.05184E-08  -1.02846E-07  -5.00000E-01  -2.74106E-02   4.87720E-02
 0           4         2.13163E-15  -6.82120E-14   0.00000E+00  -1.34433E-09  -1.31445E-08  -5.00000E-01  -2.48675E-02  -7.34994E-03
-1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                        / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-25-1A                                                                                            
 0     LAYER STRESS REQUEST                                                                                   SUBCASE 1              
  
@@ -410,7 +410,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  LAMINATED COMPOSITE PLATE - PURE TWIST LOADING                     
- DATE: 12/27/16
- END TIME: 13:17:10
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

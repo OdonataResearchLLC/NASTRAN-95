@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -57,7 +57,7 @@
      APP   DISP                                                                      
      TIME  100                                                                       
      CEND                                                                            
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                                                
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -109,7 +109,7 @@
                  44      PLOT SET 1                                                                      
                  45      PLOT SET 1, HIDD                                                                
                  46      BEGIN BULK                                                                      
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -121,7 +121,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   283, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                                                
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -174,7 +174,7 @@
                    45-        CQUAD4  43      2       57      73      75      59                              
                    46-        CQUAD4  44      2       59      75      77      61                              
                    47-        CQUAD4  45      2       64      80      78      62                              
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -229,7 +229,7 @@
                    92-        CQUAD4  90      2       103     101     117     119                             
                    93-        CQUAD4  91      2       105     121     123     107                             
                    94-        CQUAD4  92      2       107     123     125     109                             
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -284,7 +284,7 @@
                   139-        GRID    9       1       50.000  90.000  0.000                                   
                   140-        GRID    10      1       50.000  292.500 0.000                                   
                   141-        GRID    11      1       50.000  67.500  0.000                                   
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -339,7 +339,7 @@
                   186-        GRID    56      1       50.000  270.000 30.000                                  
                   187-        GRID    57      1       50.000  90.000  30.000                                  
                   188-        GRID    58      1       50.000  292.500 30.000                                  
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -394,7 +394,7 @@
                   233-        GRID    103     1       50.000  112.500 60.000                                  
                   234-        GRID    104     1       50.000  270.000 60.000                                  
                   235-        GRID    105     1       50.000  90.000  60.000                                  
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -449,7 +449,7 @@
                   280-        PLOAD4  1       1       10.5                            THRU    128             
                   281-        SPC1    1       3       1       9       16      24                              
                   282-        SPC1    1       145     9       24      136     137                             
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -459,7 +459,7 @@
                      COUNT        ---1--- +++2+++ ---3--- +++4+++ ---5--- +++6+++ ---7--- +++8+++ ---9--- +++10+++                  
                   283-        SPC1    1       245     1       16      129     144                             
                               ENDDATA
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                                                
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -510,7 +510,7 @@
                                BANDIT FINDS GRID POINT RE-SEQUENCING NOT NECESSARY
 0         **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE, PLOT FILE GOES TO PLT2
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                                                
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -550,7 +550,7 @@
                                                                                                                                     
                                                  PLOT        1  UNDEFORMED SHAPE                                                    
                                                  ORIGIN      0  USED IN THIS PLOT                                                   
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                                                
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -590,7 +590,7 @@
                                                                                                                                     
                                                  PLOT        2  UNDEFORMED SHAPE                                                    
                                                  ORIGIN      0  USED IN THIS PLOT                                                   
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -621,7 +621,7 @@
 0*** USER WARNING MESSAGE 3017
 0    ONE OR MORE POTENTIAL SINGULARITIES HAVE NOT BEEN REMOVED BY SINGLE OR MULTI-POINT CONSTRAINTS.
      (USER COULD REQUEST NASTRAN AUTOMATIC SPC GENERATION VIA A 'PARAM AUTOSPC' BULK DATA CARD)
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                                                
  
@@ -664,7 +664,7 @@
            134   G          1          6                                    4                                                       
            139   G          1          6                                    4                                                       
            142   G          1          6                                    5                                                       
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 
       TUBE UNDER CONSTANT PRESSURE P                                                                                                
@@ -674,7 +674,7 @@
 
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -5.3909848E-15
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                         SUBCASE 1              
  
@@ -685,7 +685,7 @@
             45      G      3.498916E-01   3.529612E-01  -6.149850E-02   1.693388E-04  -2.354490E-04   8.040612E-05                  
             61      G      3.480139E-01   3.510054E-01  -9.381203E-02   2.247578E-04  -1.522831E-04  -7.958213E-06                  
             77      G      3.460445E-01   3.489399E-01  -1.261243E-01   1.785456E-04  -2.306766E-04  -1.139520E-04                  
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                         SUBCASE 1              
  
@@ -695,7 +695,7 @@
         ID                FX            FY            FXY           MX            MY            MXY           VX            VY
 0           8        -1.94407E-01   5.14856E+02  -4.19790E-01   1.63009E-01   1.69312E-01   7.97282E-01   6.00325E-02   7.72557E-03
 0          24        -2.39557E-01   5.15045E+02  -4.94258E-01   2.74835E-01   2.33053E-01   9.49503E-01   1.08823E-01   5.54346E-02
-1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN TEST PROBLEM NO. T01-27-1A                                                                                            
 0     TUBE UNDER CONSTANT PRESSURE P                                                                         SUBCASE 1              
  
@@ -728,7 +728,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  QUAD4 COMPOSITE TUBE - SYMMETRIC LAYUP [45/-45/0/90]S              
- DATE: 12/27/16
- END TIME: 13:20:26
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

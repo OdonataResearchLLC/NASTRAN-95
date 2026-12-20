@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      APP   DISP                                                                      
      TIME  30                                                                        
      CEND                                                                            
-1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-26-1A                                                                                            
 0     MESH 4X4 , ASPECT RATIO 1.0 SYMM CROSS-PLY [0/90/0]                                                                           
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -95,7 +95,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    53, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-26-1A                                                                                            
 0     MESH 4X4 , ASPECT RATIO 1.0 SYMM CROSS-PLY [0/90/0]                                                                           
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -148,7 +148,7 @@
                    45-        +PC1    1       .000666 0.0     YES     1       .000666 90.0    YES     +PC2    
                    46-        +PC2    1       .000666 0.0     YES                                             
                    47-        PLOAD4  1       2       -1.0E-04                        THRU    17              
-1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-26-1A                                                                                            
 
       MESH 4X4 , ASPECT RATIO 1.0 SYMM CROSS-PLY [0/90/0]                                                                           
@@ -163,7 +163,7 @@
                    52-        SPC1    1       1245    25                                                      
                    53-        SPC1    1       12345   1                                                       
                               ENDDATA
-1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-26-1A                                                                                            
 0     MESH 4X4 , ASPECT RATIO 1.0 SYMM CROSS-PLY [0/90/0]                                                                           
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -238,7 +238,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION QUAD4    ELEMENTS (ELEMENT TYPE  64) STARTING WITH ID        2
 0*** USER INFORMATION MESSAGE 2435, AT USER'S REQUEST, ALL POTENTIAL SINGULARITIES HAVE BEEN REMOVED BY THE
      APPLICATION OF SINGLE POINT CONSTRAINTS.  REFER TO PRINTOUT OF AUTOMATICALLY GENERATED SPC1 CARDS FOR DETAILS.
-1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-26-1A                                                                                            
 0     MESH 4X4 , ASPECT RATIO 1.0 SYMM CROSS-PLY [0/90/0]                                                                           
 
@@ -254,7 +254,7 @@
                    5-        SPC1           1       6      25
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -5.3004243E-13
-1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       SIMPLE SUPPORTS, UNIFORM LOAD                                                                                                 
 0     MESH 4X4 , ASPECT RATIO 1.0 SYMM CROSS-PLY [0/90/0]                                                    SUBCASE 1              
  
@@ -286,7 +286,7 @@
             23      G      0.0            4.242933E-23  -1.394497E-03  -1.787323E-03   0.0            0.0                           
             24      G      0.0            2.606165E-23  -1.714601E-03  -7.773828E-04   0.0            0.0                           
             25      G      0.0            0.0           -1.811241E-03   0.0            0.0            0.0                           
-1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       SIMPLE SUPPORTS, UNIFORM LOAD                                                                                                 
 0     MESH 4X4 , ASPECT RATIO 1.0 SYMM CROSS-PLY [0/90/0]                                                    SUBCASE 1              
  
@@ -298,7 +298,7 @@
 0           7        -1.90544E-09  -5.95450E-11   0.00000E+00   2.05499E-05   2.24678E-06  -9.92763E-07  -2.57885E-05   5.04416E-06
 0          12        -1.90544E-09   0.00000E+00   0.00000E+00   3.97880E-05   2.92082E-06  -3.60258E-07  -2.27885E-05   1.25677E-05
 0          17        -1.90544E-09  -1.19090E-10   0.00000E+00   5.16594E-05   2.76828E-06  -3.77513E-08  -9.17540E-06   1.50271E-05
-1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       SIMPLE SUPPORTS, UNIFORM LOAD                                                                                                 
 0     MESH 4X4 , ASPECT RATIO 1.0 SYMM CROSS-PLY [0/90/0]                                                    SUBCASE 1              
  
@@ -329,7 +329,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  COMP01 **COSMIC** QUAD4 FLAT PLATE TEST                            
- DATE: 12/27/16
- END TIME: 13:19: 8
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

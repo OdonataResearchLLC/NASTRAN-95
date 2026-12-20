@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1                                                                         
      TIME  30                                                                        
      CEND                                                                            
-1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-34-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -70,7 +70,7 @@
                   7      DISP     = ALL                                                                  
                   8      STRESS   = ALL                                                                  
                   9      BEGIN BULK                                                                      
-1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-34-1A                                                                                            
 0                                                                                                                                   
 0                                             I N P U T   B U L K   D A T A   D E C K   E C H O                                     
@@ -101,7 +101,7 @@
 
                         TOTAL COUNT=     20
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-34-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -148,7 +148,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-34-1A                                                                                            
 
                                                                                                                                     
@@ -160,7 +160,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION BAR      ELEMENTS (ELEMENT TYPE  34) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -2.2697815E-18
-1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-34-1A                                                                                            
 0                                                                                                                                   
  
@@ -177,7 +177,7 @@
              8      G      0.0            0.0           -7.000000E-02   0.0            7.453077E-03   0.0                           
              9      G      0.0            0.0           -1.000000E-02   0.0            3.441978E-03   0.0                           
             10      G      0.0            0.0            0.0            0.0           -2.209891E-04   0.0                           
-1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-34-1A                                                                                            
 0                                                                                                                                   
  
@@ -194,14 +194,14 @@
              8      G      0.0            0.0           -1.382242E+05   0.0            0.0            0.0                           
              9      G      0.0            0.0            1.395561E+05   0.0            0.0            0.0                           
             10      G      0.0            0.0           -7.325934E+04   0.0            0.0            0.0                           
-1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 TESTING ENFORCE DISPLACEMENT WITH SPCD                                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-34-1A                                                                                            
 0                                                                                                                                   
  
                                  S T R E S S E S   I N   B A R   E L E M E N T S          ( C B A R )
   ELEMENT        SA1            SA2            SA3            SA4           AXIAL          SA-MAX         SA-MIN     M.S.-T
     ID.          SB1            SB2            SB3            SB4           STRESS         SB-MAX         SB-MIN     M.S.-C
-0      1    -0.0            0.0            0.0            0.0           -0.0           -0.0           -0.0                          
+0      1    -0.0            0.0            0.0            0.0           -0.0            0.0            0.0                          
             -1.905150E+04  -1.905150E+04   1.905150E+04   1.905150E+04                  1.905150E+04  -1.905150E+04                 
 0      2    -1.905140E+04  -1.905140E+04   1.905140E+04   1.905140E+04  -0.0            1.905140E+04  -1.905140E+04                 
              1.620580E+04   1.620580E+04  -1.620580E+04  -1.620580E+04                  1.620580E+04  -1.620580E+04                 
@@ -226,7 +226,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TESTING ENFORCE DISPLACEMENT WITH SPCD                             
- DATE: 12/27/16
- END TIME: 13:31:42
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  
