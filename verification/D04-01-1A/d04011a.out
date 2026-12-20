@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   4,0                                                                       
      TIME  10                                                                        
      CEND                                                                            
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     INITIAL SHAPE IS A CIRCLE, FINAL SHAPE IS A CATENARY                                                                          
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -80,7 +80,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    30, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     INITIAL SHAPE IS A CIRCLE, FINAL SHAPE IS A CATENARY                                                                          
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -122,7 +122,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 
       INITIAL SHAPE IS A CIRCLE, FINAL SHAPE IS A CATENARY                                                                          
@@ -134,7 +134,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION BAR      ELEMENTS (ELEMENT TYPE  34) STARTING WITH ID       10
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   2.4963145E-10
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     LINEAR SOLUTION                                                                                        SUBCASE 1              
  
@@ -151,7 +151,7 @@
             17      G     -7.611330E+01   3.354106E+02   0.0            0.0            0.0           -1.215579E+02                  
             18      G     -1.956326E+01   5.464589E+02   0.0            0.0            0.0           -1.278975E+02                  
             19      G      0.0            7.700712E+02   0.0            0.0            0.0           -1.292109E+02                  
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     LINEAR SOLUTION                                                                                        SUBCASE 1              
  
@@ -168,7 +168,7 @@
             17      G      0.0            2.245131E+00   0.0            0.0            0.0            0.0                           
             18      G      0.0            2.245132E+00   0.0            0.0            0.0            0.0                           
             19      G      0.0            1.122567E+00   0.0            0.0            0.0            0.0                           
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     LINEAR SOLUTION                                                                                        SUBCASE 1              
  
@@ -177,7 +177,7 @@
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
             10      G      7.375201E+00  -2.020619E+01   0.0            0.0            0.0            0.0                           
             19      G     -7.375201E+00   0.0            0.0            0.0            0.0            0.0                           
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     LINEAR SOLUTION                                                                                        SUBCASE 1              
  
@@ -193,7 +193,7 @@
            16     6.605835E+00  0.0            3.171765E+00  0.0            1.970078E+00 -0.0            9.000000E+00  -0.0         
            17     3.171783E+00  0.0            8.288348E-01  0.0            1.344116E+00 -0.0            7.500000E+00  -0.0         
            18     8.288574E-01  0.0           -3.755093E-05  0.0            4.755249E-01 -0.0            7.250000E+00  -0.0         
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     LINEAR SOLUTION                                                                                        SUBCASE 1              
  
@@ -218,7 +218,7 @@
             -0.0           -0.0           -0.0           -0.0                           7.500000E+01   7.500000E+01                 
 0     18    -0.0           -0.0           -0.0           -0.0            7.250000E+01   7.250000E+01   7.250000E+01                 
              0.0            0.0            0.0            0.0                           7.250000E+01   7.250000E+01                 
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 
       INITIAL SHAPE IS A CIRCLE, FINAL SHAPE IS A CATENARY                                                                          
@@ -231,14 +231,14 @@
                       3RD PARM =  0.000000E+00  (INPUT)
                       4TH PARM =  0.000000E+00  (INPUT)
                       DSEPSI   =  0.000000E+00  (OUTPUT)
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     INITIAL SHAPE IS A CIRCLE, FINAL SHAPE IS A CATENARY                                                                          
 0                                                                                                                                   
                                  C O N T E N T S   O F   P A R A M E T E R   T A B L E                                              
                                                                                                                                     
                     DET                 9.633987E+00
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     INITIAL SHAPE IS A CIRCLE, FINAL SHAPE IS A CATENARY                                                                          
 0                                                                                                                                   
@@ -261,7 +261,7 @@
           DONE   =        -1
           SHIFT  =         1
           DSEPSI = 3.1374153E-16
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     NONLINEAR SOLUTION                                                                                     SUBCASE 2              
  
@@ -278,7 +278,7 @@
             17      G     -8.790284E-02   7.947373E-01   0.0            0.0            0.0           -1.951161E-01                  
             18      G     -1.141128E-02   1.081174E+00   0.0            0.0            0.0           -1.235671E-01                  
             19      G      0.0            1.214275E+00   0.0            0.0            0.0           -7.343145E-02                  
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     NONLINEAR SOLUTION                                                                                     SUBCASE 2              
  
@@ -287,7 +287,7 @@
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
             10      G      7.270632E+00  -2.020619E+01   0.0            0.0            0.0            0.0                           
             19      G     -7.270632E+00   0.0            0.0            0.0            0.0            0.0                           
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     NONLINEAR SOLUTION                                                                                     SUBCASE 2              
  
@@ -303,7 +303,7 @@
            16     1.555175E-02  0.0           -2.696329E-02  0.0            2.439028E-02 -0.0            8.961914E+00  -0.0         
            17    -2.240539E-03  0.0           -4.291068E-02  0.0            2.333188E-02 -0.0            7.894531E+00  -0.0         
            18    -5.720568E-02  0.0            2.556762E-02  0.0           -4.748583E-02 -0.0            7.340820E+00  -0.0         
-1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D04-01-1A                                                                                   
 0     NONLINEAR SOLUTION                                                                                     SUBCASE 2              
  
@@ -335,7 +335,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  DIFFERENTIAL STIFFNESS ANALYSIS FOR A HANGING CABLE                
- DATE: 12/27/16
- END TIME: 10:32:41
+ DATE: 12/19/26
+ END TIME: 20:35:19
  TOTAL WALL CLOCK TIME      0 SEC.
  
