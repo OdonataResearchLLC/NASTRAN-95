@@ -35,6 +35,8 @@ for casedir in "$@"; do
     # Cleanup
     if [[ $status -eq 0 ]]; then
         rm -f "${converted}".{dic,log,nptp,plt,punch}
+        rm -f "${converted}".{ftn11,ftn15,ftn16}
+        rm -f fort.{15,16}
     fi
 
     # Return to the original directory
