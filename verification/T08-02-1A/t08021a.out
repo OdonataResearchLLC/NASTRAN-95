@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -97,7 +97,7 @@
      $ SUPORT BULK DATA IS NOT ALLOWED.                                              
      PARAM    //*NOT*/REACDATA /REACT $                                              
      COND     ERRORC3,REACDATA $                                                     
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -150,7 +150,7 @@
      $ REDEFINE BGG AND KGG.                                                         
      COND     LBL11A,NOBM1 $                                                         
      PARAMR   //*COMPLEX*// OMEGA2 /0.0/ CMPLX1 $                                    
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -203,7 +203,7 @@
      PARAM    //*MPY*/REPEATT /1 /-1 $                                               
      PARAM    //*ADD*/APPFLG /1 /0 $  INITIALIZE FOR SDR1.                           
      LABEL    TRLGLOOP $                                                             
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -256,7 +256,7 @@
      CYCT1    PDF / PXF,GCYCF1 /CTYPE /*FORE*/V,Y,NSEGS=-1 /V,Y,KMAX=-1/             
               NLOAD /S,N,NOGO $                                                      
      COND     ERRORC1,NOGO $                                                         
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -309,7 +309,7 @@
      $                                                                               
      $ INITIALIZE UXVF IF KMIN IS NOT ZERO.                                          
      $                                                                               
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -362,7 +362,7 @@
      CYCT1    PXF / PDF2,GCYCB2 / CTYPE/*BACK*/V,Y,NSEGS/V,Y,KMAX/NLOAD $            
      LABEL    LCYC4 $                                                                
      $ IF LOADS WERE TIME-DEPENDENT THEN RECOVER PPF AND PSF FROM PXF.               
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -407,7 +407,7 @@
 0*** $   END READFILE                                                                
      $                                                                               
      CEND                                                                            
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -460,7 +460,7 @@
                  45         YLOG   = NO                                                                  
                  46         TCURVE = 8(T3IP),18(T3IP)                                                    
                  47         XYPLOT,XYPRINT DISP RESPONSE 2 /8(T3IP),18(T3IP)                             
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -483,7 +483,7 @@
                         (NO. OF UNSORTED BULK DATA CARDS READ =    70, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
 0*** USER INFORMATION MESSAGE 207A, SIX CHARACTERS OF NASTRAN BCD NAME IN THE THIRD FIELD WERE USED DURING RE-ORDERING DECK
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -536,7 +536,7 @@
                    45-        PARAM   BYTID   9003                                                            
                    46-        PARAM   BZTID   9004                                                            
                    47-        PARAM   CYCIO   -1                                                              
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -568,7 +568,7 @@
                    69-        TABLED1 9004                                                            +TAB41  
                    70-        +TAB41  1000.   500.0   2000.0  500.0   ENDT                                    
                               ENDDATA
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -620,7 +620,7 @@
                    S,N,NOGPDT/ALWAYS=-1 $                                         
 
        6  ANISOP   GEOM1,EPT,BGPDT,EQEXIN,MPT/MPTA/S,N,ISOP $                     
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -675,7 +675,7 @@
                    KGGX/NOSIMP $                                                  
 
       26  PARAM    //*MPY*/NSKIP /0/0 $                                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -729,7 +729,7 @@
       28  PARAM    //*ADD*/NOKGGX/1/0 $                                           
 
       29  PARAM    //*ADD*/NOMGG/1/0 $                                            
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -784,7 +784,7 @@
       40  LABEL    LBLMGG $                                                       
 
       41  COND     LBLBGG,NOBGG $                                                 
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -838,7 +838,7 @@
       60  PARAMR   //*COMPLEX*// OMEGA2 /0.0/ CMPLX1 $                            
 
       60  PARAMR   //*SUB*/ MOMEGASQ / 0.0 / OMEGASQR $                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -892,7 +892,7 @@
       80  COND     LBLM,NOMGG $                                                   
 
       81  SMP2     USET,GO,MFF/MAA $                                              
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -947,7 +947,7 @@
      102  PARAM    //*AND*/NOM2PP/NOABFL/NOM2DPP $                                
 
      103  PARAM    //*AND*/NOK2PP/NOFL  /NOK2DPP $                                
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1002,7 +1002,7 @@
                    SINGLE/OMIT/NOUE/NOK4GG/NOBGG/KDEK2/-1 $                       
 
      118  LABEL    LBL18 $                                                        
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1057,7 +1057,7 @@
                    S,N,NORO2 $                                                    
 
      124  EQUIV    FRLZ,FRL // FOLZ,FOL $                                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1112,7 +1112,7 @@
      124  PARAM    //*DIV*/NLOAD /PDFCOLS /V,Y,NSEGS $ NLOAD = NF/NSEGS           
 
      124  CYCT1    PDF / PXF,GCYCF1 /CTYPE /*FORE*/V,Y,NSEGS=-1 /V,Y,KMAX=-1/     
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -1165,7 +1165,7 @@
      124  COND     ERRORC1,NOGO $                                                 
 
      124  EQUIV    PXTRZ2,PXTR2/NORO2 $                                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1220,7 +1220,7 @@
                    KMINV/CYCSEQ/NLOAD/S,N,NOGO $                                  
 
      124  PRTPARM  //0/*KINDEX* $                                                 
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1275,7 +1275,7 @@
      124  LABEL    LCYC2 $                                                        
 
      124  EQUIV    UXVF,UDVF / CYCIO $                                            
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1329,7 +1329,7 @@
      132  LABEL    LBL15A $                                                       
 
      133  OFP      OUDVC1,,,,,//S,N,CARDNO $                                      
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1383,7 +1383,7 @@
      152  LABEL    LBL17 $                                                        
 
      153  PURGE    PSDF/NOSORT2 $                                                 
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1437,7 +1437,7 @@
      170  PRTPARM  //-6 /*CYCSTATICS* $                                           
 
      170  LABEL    ERRORC4 $  EPOINT BULK DATA NOT ALLOWED.                       
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1469,7 +1469,7 @@
      172  PURGE    DUMMY/ALWAYS $                                                 
 
      173  END      $                                                              
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -1483,7 +1483,7 @@
  *** USER POTENTIALLY FATAL MESSAGE  45,
                               POSSIBLE ERROR IN DMAP INSTRUCTION CYCT2      INSTRUCTION NO. 124
      DATA BLOCK NAMED UXVF     ALREADY APPEARED AS OUTPUT
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -1530,7 +1530,7 @@
                                         NO. OF SEQGP CARDS GENERATED                   5
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 
@@ -1568,7 +1568,7 @@
 
      INPUT FILE CASECC   RECORD     1 WORD    14             =
 +                                                                                    1   = FREQSET 
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1609,7 +1609,7 @@
      (ALL PARAML MESSAGES CAN BE SUPPRESSED BY DIAG 37)
 
 +                                                                                  135   = PDFCOLS 
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -1649,7 +1649,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =   12     BBAR =   21
                                         C =   12     CBAR =    1
                                         R =   32
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1689,7 +1689,7 @@
                                         R =   32
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =    65)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1730,7 +1730,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =   12     BBAR =   21
                                         C =   12     CBAR =    1
                                         R =   32
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1770,7 +1770,7 @@
                                         R =   32
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =    65)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    40
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    40
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1783,7 +1783,7 @@
                                         R =   32
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =    65)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    41
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    41
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -1823,7 +1823,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =   23     BBAR =   43
                                         C =   23     CBAR =    2
                                         R =   65
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    42
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    42
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1863,7 +1863,7 @@
                                         R =   65
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =   130)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    43
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    43
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1904,7 +1904,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =   23     BBAR =   43
                                         C =   23     CBAR =    2
                                         R =   65
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    44
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    44
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1944,7 +1944,7 @@
                                         R =   65
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =   130)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    45
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    45
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -1957,7 +1957,7 @@
                                         R =   65
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =   130)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    46
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    46
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -1997,7 +1997,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =   23     BBAR =   43
                                         C =   23     CBAR =    2
                                         R =   65
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    47
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    47
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -2037,7 +2037,7 @@
                                         R =   65
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =   130)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    48
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    48
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -2078,7 +2078,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =   23     BBAR =   43
                                         C =   23     CBAR =    2
                                         R =   65
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    49
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    49
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -2118,7 +2118,7 @@
                                         R =   65
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =   130)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    50
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    50
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 
                                                                                                                                     
@@ -2131,7 +2131,7 @@
                                         R =   65
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH4 (N =   130)
      TIME ESTIMATE =        0 SECONDS
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    51
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    51
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =       8
@@ -2169,7 +2169,7 @@
                            0.0            0.0            1.848692E-01   0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0           -1.295771E+00   0.0            0.0            0.0                           
                            0.0            0.0            1.724193E-01   0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    52
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    52
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =       8
@@ -2201,7 +2201,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    53
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    53
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =      16
@@ -2239,7 +2239,7 @@
                            0.0            0.0            4.207715E-02   0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            9.326811E-01   0.0            0.0            0.0                           
                            0.0            0.0            3.924347E-02   0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    54
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    54
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =      16
@@ -2271,7 +2271,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    55
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    55
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =      18
@@ -2309,7 +2309,7 @@
                            0.0            0.0            4.207715E-02   0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            9.326811E-01   0.0            0.0            0.0                           
                            0.0            0.0            3.924347E-02   0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    56
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    56
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =      18
@@ -2341,7 +2341,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    57
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    57
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =       8
@@ -2379,7 +2379,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    58
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    58
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =       8
@@ -2411,7 +2411,7 @@
                           -2.909656E-01  -1.454828E-01   0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G     -1.454828E-01   2.909656E-01   0.0            0.0            0.0            0.0                           
                           -2.909656E-01  -1.454828E-01   0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    59
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    59
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =      16
@@ -2449,7 +2449,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    60
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    60
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =      16
@@ -2481,7 +2481,7 @@
                           -6.308724E-02  -3.875851E-02   0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G     -3.875851E-02   6.308724E-02   0.0            0.0            0.0            0.0                           
                           -6.308724E-02  -3.875851E-02   0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    61
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    61
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =      18
@@ -2519,7 +2519,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    62
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    62
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =      18
@@ -2551,7 +2551,7 @@
                           -6.885915E-02  -2.721469E-02   0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G     -2.721469E-02   6.885915E-02   0.0            0.0            0.0            0.0                           
                           -6.885915E-02  -2.721469E-02   0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    63
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    63
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =       8
@@ -2589,7 +2589,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    64
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    64
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =       8
@@ -2621,7 +2621,7 @@
                           -1.454828E-01   2.909656E-01   0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      2.909656E-01   1.454828E-01   0.0            0.0            0.0            0.0                           
                           -1.454828E-01   2.909656E-01   0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    65
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    65
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =      16
@@ -2659,7 +2659,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    66
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    66
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =      16
@@ -2691,7 +2691,7 @@
                           -3.875851E-02   6.308724E-02   0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      6.308724E-02   3.875851E-02   0.0            0.0            0.0            0.0                           
                           -3.875851E-02   6.308724E-02   0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    67
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    67
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =      18
@@ -2729,7 +2729,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    68
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    68
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =      18
@@ -2761,7 +2761,7 @@
                           -2.721469E-02   6.885915E-02   0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      6.885915E-02   2.721469E-02   0.0            0.0            0.0            0.0                           
                           -2.721469E-02   6.885915E-02   0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    69
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    69
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =       8
@@ -2799,7 +2799,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0           -1.000000E+00   0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    70
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    70
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =       8
@@ -2831,7 +2831,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    71
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    71
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =      16
@@ -2869,7 +2869,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            1.000000E+00   0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    72
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    72
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =      16
@@ -2901,7 +2901,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    73
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    73
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =      18
@@ -2939,7 +2939,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            1.000000E+00   0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    74
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    74
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =      18
@@ -2971,7 +2971,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    75
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    75
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =       8
@@ -3009,7 +3009,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    76
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    76
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =       8
@@ -3041,7 +3041,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    77
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    77
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =      16
@@ -3079,7 +3079,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    78
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    78
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =      16
@@ -3111,7 +3111,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    79
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    79
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =      18
@@ -3149,7 +3149,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    80
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    80
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =      18
@@ -3181,7 +3181,7 @@
                            0.0            0.0            0.0            0.0            0.0            0.0                           
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                            0.0            0.0            0.0            0.0            0.0            0.0                           
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    81
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    81
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =       8
@@ -3219,7 +3219,7 @@
                            248.2738       158.5622       354.4302        11.8953       359.9821         0.0                         
 0  1.832000E+03     G      1.358529E-07   4.785715E-06   4.733060E-05   1.773221E-08   3.080352E-05   0.0                           
                            243.4435       153.7159       354.8674         9.7661         0.2806         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    82
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    82
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =       8
@@ -3251,7 +3251,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    83
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    83
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =      16
@@ -3289,7 +3289,7 @@
                            177.3439       157.8354       183.3892         0.1778       177.8055         0.0                         
 0  1.832000E+03     G      1.616343E-07   8.931779E-06   3.401520E-05   9.144161E-06   2.770997E-05   0.0                           
                            157.8233       152.8255       183.5561         0.4776       178.2676         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    84
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    84
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =      16
@@ -3321,7 +3321,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    85
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    85
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =      18
@@ -3359,7 +3359,7 @@
                            279.8666       158.9263       182.3984       173.8581       178.8233         0.0                         
 0  1.832000E+03     G      6.095484E-07   8.994712E-06   3.349212E-05   6.836249E-06   2.803613E-05   0.0                           
                            258.6644       153.9924       182.6021       174.1469       179.2614         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    86
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    86
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       POINT-ID =      18
@@ -3391,7 +3391,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    87
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    87
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =       8
@@ -3429,7 +3429,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    88
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    88
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =       8
@@ -3461,7 +3461,7 @@
                            242.0432       331.0936       325.5486        77.7006       329.5899         0.0                         
 0  2.520000E+03     G      7.012131E-07   1.566765E-06   3.617205E-07   3.151700E-07   1.028869E-06   0.0                           
                            241.9726       331.4865       330.0752        66.2682       329.2840         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    89
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    89
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =      16
@@ -3476,7 +3476,7 @@
 0  1.177600E+03     G      1.053995E-06   2.332206E-06   1.695980E-06   4.644644E-07   3.222108E-07   0.0                           
                             95.4912        24.9399        36.2603       271.9565       276.6320         0.0                         
 0  1.195700E+03     G      1.058056E-06   2.343687E-06   1.718621E-06   4.815608E-07   3.133324E-07   0.0                           
-                            95.6061        24.8725        36.3435       270.6288       287.0749         0.0                         
+                            95.6061        24.8725        36.3435       270.6288       287.0748         0.0                         
 0  1.213854E+03     G      1.062395E-06   2.355533E-06   1.744492E-06   4.995598E-07   3.158023E-07   0.0                           
                             95.7015        24.8024        36.4104       269.3480       297.9216         0.0                         
 0  1.232000E+03     G      1.066999E-06   2.367717E-06   1.773763E-06   5.185238E-07   3.300233E-07   0.0                           
@@ -3499,7 +3499,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    90
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    90
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =      16
@@ -3531,7 +3531,7 @@
                            270.1738       356.7094       277.0540        81.8433       104.7636         0.0                         
 0  2.520000E+03     G      1.692193E-06   3.093079E-06   4.275271E-06   3.998537E-06   2.194666E-06   0.0                           
                            272.8422       346.4265       282.9463        70.3283        99.1536         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    91
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    91
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =      18
@@ -3569,7 +3569,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    92
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    92
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       POINT-ID =      18
@@ -3584,7 +3584,7 @@
 0  1.920000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.300000E+03     G      9.903479E-07   2.997915E-06   1.962822E-06   1.151150E-06   5.613211E-07   0.0                           
-                           204.7259       338.1962       302.8394       228.4837       121.8769         0.0                         
+                           204.7259       338.1962       302.8394       228.4836       121.8769         0.0                         
 0  2.350000E+03     G      9.422312E-07   3.258121E-06   2.386404E-06   2.080749E-06   6.093550E-07   0.0                           
                            199.8574       340.7219       288.0290       221.7683        79.6464         0.0                         
 0  2.377600E+03     G      8.537624E-07   3.565647E-06   2.821400E-06   3.204118E-06   9.013656E-07   0.0                           
@@ -3601,7 +3601,7 @@
                            223.8022       310.0979        58.3710        82.3971       233.9494         0.0                         
 0  2.520000E+03     G      1.507318E-06   3.371003E-06   3.278425E-06   3.927563E-06   2.095774E-06   0.0                           
                            211.6553       316.2438        23.6211        67.3306       215.5152         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    93
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    93
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =       8
@@ -3610,7 +3610,7 @@
  
       FREQUENCY   TYPE          T1             T2             T3             R1             R2             R3
 0  1.100000E+03     G      6.614649E-07   1.304445E-06   8.380300E-07   1.506804E-07   6.528784E-08   0.0                           
-                            25.2552       295.2497       115.0448        24.9757       108.6862         0.0                         
+                            25.2552       295.2497       115.0448        24.9758       108.6862         0.0                         
 0  1.150000E+03     G      6.680308E-07   1.318732E-06   8.610437E-07   1.544406E-07   1.022277E-07   0.0                           
                             25.2413       295.2345       114.7680        24.6905       110.2718         0.0                         
 0  1.177600E+03     G      6.718149E-07   1.326994E-06   8.819665E-07   1.580390E-07   1.250405E-07   0.0                           
@@ -3626,7 +3626,7 @@
 0  1.280000E+03     G      6.869738E-07   1.360297E-06   1.024304E-06   1.834119E-07   2.363383E-07   0.0                           
                             25.1994       295.1882       113.8382        23.7312       111.0278         0.0                         
 0  1.320000E+03     G      6.934447E-07   1.374610E-06   1.118736E-06   2.005659E-07   2.988089E-07   0.0                           
-                            25.1841       295.1711       113.4377        23.3177       110.8598         0.0                         
+                            25.1841       295.1711       113.4376        23.3177       110.8598         0.0                         
 0  1.700000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  1.750000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
@@ -3639,7 +3639,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    94
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    94
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =       8
@@ -3671,7 +3671,7 @@
                            332.0432        61.0936        55.5486       167.7006        59.5899         0.0                         
 0  2.520000E+03     G      7.012131E-07   1.566765E-06   3.617205E-07   3.151700E-07   1.028869E-06   0.0                           
                            331.9726        61.4865        60.0752       156.2682        59.2840         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    95
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    95
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =      16
@@ -3709,7 +3709,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    96
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    96
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =      16
@@ -3741,7 +3741,7 @@
                              0.1738        86.7094         7.0540       171.8432       194.7636         0.0                         
 0  2.520000E+03     G      1.692193E-06   3.093080E-06   4.275272E-06   3.998537E-06   2.194666E-06   0.0                           
                              2.8422        76.4265        12.9463       160.3283       189.1536         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    97
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    97
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =      18
@@ -3779,7 +3779,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  1.832000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    98
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    98
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       POINT-ID =      18
@@ -3811,7 +3811,7 @@
                            313.8022        40.0979       148.3710       172.3970       323.9494         0.0                         
 0  2.520000E+03     G      1.507318E-06   3.371003E-06   3.278425E-06   3.927563E-06   2.095774E-06   0.0                           
                            301.6553        46.2438       113.6211       157.3306       305.5152         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    99
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    99
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =       8
@@ -3842,14 +3842,14 @@
 0  1.750000E+03     G      1.871551E-07   1.500957E-07   1.599121E-04   1.845453E-06   7.191866E-05   0.0                           
                             74.3593       344.7120       162.9973       239.2494       161.8562         0.0                         
 0  1.777600E+03     G      2.930354E-07   2.376881E-07   2.672584E-04   4.987352E-06   1.240075E-04   0.0                           
-                            62.5079       333.4273       150.6840       214.2454       149.5418         0.0                         
+                            62.5079       333.4273       150.6840       214.2453       149.5418         0.0                         
 0  1.795700E+03     G      4.445989E-07   3.661526E-07   4.262200E-04   1.240588E-05   2.018210E-04   0.0                           
                             40.5656       313.2509       128.4020       169.6367       127.2657         0.0                         
 0  1.813854E+03     G      5.233921E-07   4.700779E-07   5.321302E-04   1.896156E-05   2.572004E-04   0.0                           
                            351.6050       265.6357        79.0191        70.0870        77.8881         0.0                         
 0  1.832000E+03     G      3.217614E-07   3.044080E-07   3.494571E-04   7.850150E-06   1.723578E-04   0.0                           
                            313.1172       223.9699        39.8597       351.4150        38.7112         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   100
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   100
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =       8
@@ -3881,7 +3881,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   101
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   101
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =      16
@@ -3919,7 +3919,7 @@
                            264.6787       263.7770       258.9039        80.8746       261.5365         0.0                         
 0  1.832000E+03     G      1.855598E-05   9.295907E-06   3.165310E-04   1.038289E-04   3.139631E-04   0.0                           
                            226.9511       218.9538       220.5060        43.9504       222.1696         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   102
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   102
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =      16
@@ -3951,7 +3951,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   103
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   103
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =      18
@@ -3984,12 +3984,12 @@
 0  1.777600E+03     G      1.582546E-05   7.455421E-06   2.424528E-04   7.783950E-05   2.700448E-04   0.0                           
                            150.6041       317.2739       331.6216       338.0650       332.4636         0.0                         
 0  1.795700E+03     G      2.497741E-05   1.001526E-05   3.932370E-04   1.258710E-04   4.127121E-04   0.0                           
-                           129.0490       292.3493       309.5670       315.9896       310.2645         0.0                         
+                           129.0490       292.3493       309.5671       315.9896       310.2645         0.0                         
 0  1.813854E+03     G      3.060975E-05   9.684344E-06   4.976650E-04   1.581157E-04   4.946743E-04   0.0                           
                             78.6041       260.0081       259.1491       261.6761       261.3323         0.0                         
 0  1.832000E+03     G      1.873961E-05   7.774793E-06   3.213101E-04   9.347103E-05   3.138980E-04   0.0                           
                             39.2113       228.6865       219.5710       220.1582       222.2901         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   104
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   104
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       POINT-ID =      18
@@ -4021,7 +4021,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   105
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   105
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =       8
@@ -4059,7 +4059,7 @@
                              3.7810       177.3228        71.8017       259.1189        68.0795         0.0                         
 0  1.832000E+03     G      1.796282E-08   2.647201E-07   2.045582E-05   1.294678E-04   1.063270E-05   0.0                           
                            218.4325       134.9222       353.0566       219.9667       349.3687         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   106
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   106
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =       8
@@ -4091,7 +4091,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   107
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   107
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =      16
@@ -4126,10 +4126,10 @@
 0  1.795700E+03     G      1.165667E-05   3.745592E-05   1.390328E-04   1.564907E-04   1.660982E-05   0.0                           
                            310.8500       126.1035       313.3394       126.7899        66.8483         0.0                         
 0  1.813854E+03     G      1.667416E-05   4.905764E-05   1.997245E-04   2.135886E-04   1.572964E-05   0.0                           
-                           253.8662        77.6617       253.7455        74.1390       186.4767         0.0                         
+                           253.8662        77.6617       253.7456        74.1390       186.4767         0.0                         
 0  1.832000E+03     G      1.062973E-05   3.465989E-05   1.211497E-04   1.425170E-04   2.634501E-05   0.0                           
                            210.4304        39.0160       209.3275        33.4590        89.1119         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   108
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   108
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =      16
@@ -4161,7 +4161,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   109
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   109
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =      18
@@ -4199,7 +4199,7 @@
                            258.1092       253.3236        78.6938        76.4493       244.9847         0.0                         
 0  1.832000E+03     G      8.907736E-06   3.540904E-05   9.326600E-05   1.338870E-04   5.101912E-05   0.0                           
                            222.5956       213.6505        45.3832        38.5989       189.9543         0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   110
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   110
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       POINT-ID =      18
@@ -4231,7 +4231,7 @@
                              0.0            0.0            0.0            0.0            0.0            0.0                         
 0  2.520000E+03     G      0.0            0.0            0.0            0.0            0.0            0.0                           
                              0.0            0.0            0.0            0.0            0.0            0.0                         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   111
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   111
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       ELEMENT-ID =      11
@@ -4271,7 +4271,7 @@
                  6.250000E-02      1.085929E+02 / 179.4023           1.480168E+01 / 181.6276           1.419090E+01 / 176.9753      
 0  1.832000E+03 -6.250000E-02      9.963435E+01 / 357.5984           1.230346E+01 / 359.0235           8.981041E+00 /   8.9686      
                  6.250000E-02      1.001739E+02 / 179.7498           1.368515E+01 / 181.7447           1.299014E+01 / 176.1965      
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   112
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   112
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
       ELEMENT-ID =      11
@@ -4305,7 +4305,7 @@
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
 0  2.520000E+03 -6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   113
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   113
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       ELEMENT-ID =      11
@@ -4345,7 +4345,7 @@
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
 0  1.832000E+03 -6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   114
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   114
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
       ELEMENT-ID =      11
@@ -4379,7 +4379,7 @@
                  6.250000E-02      3.744685E+00 / 154.8206           4.977689E-01 /  78.8906           6.235198E+00 / 280.7816      
 0  2.520000E+03 -6.250000E-02      2.292659E+00 / 298.0153           3.127081E+00 /  29.2630           4.036932E+00 /  14.5715      
                  6.250000E-02      3.067878E+00 / 153.3237           1.161663E+00 /  78.6684           4.690766E+00 / 282.8702      
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   115
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   115
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       ELEMENT-ID =      11
@@ -4396,7 +4396,7 @@
 0  1.177600E+03 -6.250000E-02      2.097738E+00 /  57.6281           1.475740E+00 / 225.6181           1.760344E+00 / 287.1007      
                  6.250000E-02      1.431958E+00 /   9.2581           1.164131E+00 / 215.8939           2.037894E+00 / 319.2054      
 0  1.195700E+03 -6.250000E-02      2.178620E+00 /  60.1933           1.476312E+00 / 224.8835           1.762326E+00 / 286.9418      
-                 6.250000E-02      1.472436E+00 /   4.8173           1.173250E+00 / 216.9389           2.064333E+00 / 319.1027      
+                 6.250000E-02      1.472436E+00 /   4.8173           1.173250E+00 / 216.9388           2.064333E+00 / 319.1027      
 0  1.213854E+03 -6.250000E-02      2.267514E+00 /  62.6535           1.477134E+00 / 224.1379           1.764339E+00 / 286.7762      
                  6.250000E-02      1.522646E+00 /   0.4610           1.183087E+00 / 217.9870           2.091779E+00 / 318.9978      
 0  1.232000E+03 -6.250000E-02      2.364960E+00 /  65.0130           1.478136E+00 / 223.3768           1.766281E+00 / 286.6037      
@@ -4419,7 +4419,7 @@
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
 0  1.832000E+03 -6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   116
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   116
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
       ELEMENT-ID =      11
@@ -4452,8 +4452,8 @@
 0  2.480000E+03 -6.250000E-02      2.876011E+00 /  38.3363           3.273559E+00 / 123.0539           4.156113E+00 / 130.1355      
                  6.250000E-02      3.744683E+00 / 244.8206           4.977681E-01 / 168.8910           6.235198E+00 /  10.7817      
 0  2.520000E+03 -6.250000E-02      2.292657E+00 /  28.0152           3.127078E+00 / 119.2629           4.036932E+00 / 104.5715      
-                 6.250000E-02      3.067879E+00 / 243.3237           1.161660E+00 / 168.6685           4.690767E+00 /  12.8702      
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   117
+                 6.250000E-02      3.067879E+00 / 243.3238           1.161660E+00 / 168.6685           4.690767E+00 /  12.8702      
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   117
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       ELEMENT-ID =      11
@@ -4493,7 +4493,7 @@
                  6.250000E-02      1.433033E+03 / 261.0794           2.182739E+02 / 261.2639           1.729657E+02 / 261.1077      
 0  1.832000E+03 -6.250000E-02      9.334911E+02 /  40.2432           1.302787E+02 /  40.6220           6.267014E+01 /  39.3142      
                  6.250000E-02      9.224543E+02 / 221.8181           1.401064E+02 / 222.0947           1.131941E+02 / 222.6774      
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   118
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   118
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
       ELEMENT-ID =      11
@@ -4527,7 +4527,7 @@
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
 0  2.520000E+03 -6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   119
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   119
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       ELEMENT-ID =      11
@@ -4567,7 +4567,7 @@
                  6.250000E-02      1.156690E+02 / 240.6218           3.205518E+01 / 240.7489           9.004471E+01 / 250.6463      
 0  1.832000E+03 -6.250000E-02      6.272584E+01 / 335.1705           1.776093E+01 /   8.4008           5.429327E+01 /  33.4020      
                  6.250000E-02      5.722831E+01 / 149.9564           1.741392E+01 / 179.8127           5.726308E+01 / 206.9608      
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   120
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   120
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2S                                                                                               SUBCASE 5             
       ELEMENT-ID =      11
@@ -4601,7 +4601,7 @@
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
 0  2.520000E+03 -6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
                  6.250000E-02      0.0          /   0.0              0.0          /   0.0              0.0          /   0.0         
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   121
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   121
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -4663,7 +4663,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   122
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   122
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -4699,7 +4699,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   123
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   123
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -4761,7 +4761,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   124
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   124
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -4797,7 +4797,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   125
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   125
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -4859,7 +4859,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   126
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   126
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -4895,7 +4895,7 @@
                                  25             2.450100E+03         3.537681E-07
                                  26             2.480000E+03         3.324643E-07
                                  27             2.520000E+03         3.617205E-07
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   127
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   127
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -4957,7 +4957,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   128
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   128
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -4993,7 +4993,7 @@
                                  25             2.450100E+03         4.900215E-06
                                  26             2.480000E+03         3.558113E-06
                                  27             2.520000E+03         3.278425E-06
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   129
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   129
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -5055,7 +5055,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   130
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   130
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -5091,7 +5091,7 @@
                                  25             2.450100E+03         3.537681E-07
                                  26             2.480000E+03         3.324643E-07
                                  27             2.520000E+03         3.617205E-07
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   131
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   131
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -5153,7 +5153,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   132
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   132
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -5189,7 +5189,7 @@
                                  25             2.450100E+03         4.900215E-06
                                  26             2.480000E+03         3.558114E-06
                                  27             2.520000E+03         3.278425E-06
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   133
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   133
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -5251,7 +5251,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   134
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   134
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -5287,7 +5287,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   135
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   135
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -5349,7 +5349,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   136
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   136
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -5385,7 +5385,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   137
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   137
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -5447,7 +5447,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   138
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   138
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -5483,7 +5483,7 @@
                                  25             2.450100E+03         3.109633E+02
                                  26             2.480000E+03         3.255486E+02
                                  27             2.520000E+03         3.300752E+02
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   139
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   139
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -5545,7 +5545,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   140
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   140
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -5581,7 +5581,7 @@
                                  25             2.450100E+03         1.186964E+02
                                  26             2.480000E+03         5.837099E+01
                                  27             2.520000E+03         2.362113E+01
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   141
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   141
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -5643,7 +5643,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   142
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   142
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -5679,7 +5679,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   143
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   143
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -5741,7 +5741,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   144
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   144
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -5777,7 +5777,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   145
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   145
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -5839,7 +5839,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   146
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   146
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -5875,7 +5875,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   147
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   147
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -5937,7 +5937,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   148
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   148
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -5973,7 +5973,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   149
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   149
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -6035,7 +6035,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   150
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   150
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -6071,7 +6071,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   151
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   151
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -6133,7 +6133,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   152
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   152
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 0                                                                                               SUBCASE  1             
 
@@ -6169,7 +6169,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   153
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   153
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6231,7 +6231,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   154
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   154
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6267,7 +6267,7 @@
                                  25             2.450100E+03         3.589900E+00
                                  26             2.480000E+03         2.876008E+00
                                  27             2.520000E+03         2.292659E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   155
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   155
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6329,7 +6329,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   156
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   156
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6365,7 +6365,7 @@
                                  25             2.450100E+03         3.433469E+00
                                  26             2.480000E+03         3.273562E+00
                                  27             2.520000E+03         3.127081E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   157
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   157
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6427,7 +6427,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   158
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   158
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6463,7 +6463,7 @@
                                  25             2.450100E+03         4.482534E+00
                                  26             2.480000E+03         4.156112E+00
                                  27             2.520000E+03         4.036932E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   159
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   159
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6525,7 +6525,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   160
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   160
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6561,7 +6561,7 @@
                                  25             2.450100E+03         5.032765E+00
                                  26             2.480000E+03         3.744685E+00
                                  27             2.520000E+03         3.067878E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   161
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   161
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6623,7 +6623,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   162
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   162
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6659,7 +6659,7 @@
                                  25             2.450100E+03         1.135846E+00
                                  26             2.480000E+03         4.977689E-01
                                  27             2.520000E+03         1.161663E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   163
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   163
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6721,7 +6721,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   164
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   164
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1C                                                                                               SUBCASE 2             
 
@@ -6757,7 +6757,7 @@
                                  25             2.450100E+03         9.475514E+00
                                  26             2.480000E+03         6.235198E+00
                                  27             2.520000E+03         4.690766E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   165
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   165
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -6819,7 +6819,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   166
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   166
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -6855,7 +6855,7 @@
                                  25             2.450100E+03         3.589900E+00
                                  26             2.480000E+03         2.876011E+00
                                  27             2.520000E+03         2.292657E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   167
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   167
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -6917,7 +6917,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   168
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   168
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -6953,7 +6953,7 @@
                                  25             2.450100E+03         3.433470E+00
                                  26             2.480000E+03         3.273559E+00
                                  27             2.520000E+03         3.127078E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   169
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   169
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -7015,7 +7015,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   170
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   170
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -7051,7 +7051,7 @@
                                  25             2.450100E+03         4.482536E+00
                                  26             2.480000E+03         4.156113E+00
                                  27             2.520000E+03         4.036932E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   171
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   171
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -7113,7 +7113,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   172
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   172
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -7149,7 +7149,7 @@
                                  25             2.450100E+03         5.032765E+00
                                  26             2.480000E+03         3.744683E+00
                                  27             2.520000E+03         3.067879E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   173
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   173
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -7211,7 +7211,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   174
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   174
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -7247,7 +7247,7 @@
                                  25             2.450100E+03         1.135843E+00
                                  26             2.480000E+03         4.977681E-01
                                  27             2.520000E+03         1.161660E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   175
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   175
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -7309,7 +7309,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   176
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   176
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 1S                                                                                               SUBCASE 3             
 
@@ -7345,7 +7345,7 @@
                                  25             2.450100E+03         9.475514E+00
                                  26             2.480000E+03         6.235198E+00
                                  27             2.520000E+03         4.690767E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   177
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   177
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7407,7 +7407,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   178
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   178
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7443,7 +7443,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   179
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   179
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7505,7 +7505,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   180
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   180
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7541,7 +7541,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   181
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   181
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7603,7 +7603,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   182
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   182
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7639,7 +7639,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   183
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   183
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7701,7 +7701,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   184
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   184
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7737,7 +7737,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   185
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   185
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7799,7 +7799,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   186
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   186
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7835,7 +7835,7 @@
                                  25             2.450100E+03         0.000000E+00
                                  26             2.480000E+03         0.000000E+00
                                  27             2.520000E+03         0.000000E+00
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   187
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   187
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7897,7 +7897,7 @@
 
 
                          P R I N T E D   D A T A   F O R   T H I S   C U R V E   F O L L O W S
-1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   188
+1 ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   188
       NASTRAN TEST PROBLEM NO. T08-02-1A                                                                                            
 0     KINDEX 2C                                                                                               SUBCASE 4             
 
@@ -7940,7 +7940,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  ROTATING CYCLIC STRUCTURE (FREQ+BASE ACCN LOADS, HARM. I/O)        
- DATE: 12/27/16
- END TIME: 15:26:32
+ DATE: 12/19/26
+ END TIME: 21:44:17
  TOTAL WALL CLOCK TIME      0 SEC.
  
