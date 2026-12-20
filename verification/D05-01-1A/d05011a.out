@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      SOL   5,1                                                                       
      TIME  26                                                                        
      CEND                                                                            
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -109,7 +109,7 @@
                  45              FIND SCALE, ORIGIN 1                                                    
                  46      PTITLE = LONGITUDINAL EDGE VIEW SHOWING BUCKLING MODES                          
                  47      PLOT MODAL DEFORMATION 0,2, RANGE 0.0, 200.0, ORIGIN 1, SHAPE                   
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -120,7 +120,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   169, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -173,7 +173,7 @@
                    45-        CTRIA1  31      200     14      15      61      .0                              
                    46-        CTRIA1  32      200     15      12      61      .0                              
                    47-        CTRIA1  33      200     13      14      63      .0                              
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 
                                                                                                                                     
@@ -228,7 +228,7 @@
                    92-        CTRIA1  78      200     29      32      79      .0                              
                    93-        CTRIA1  79      200     32      33      79      .0                              
                    94-        CTRIA1  80      200     33      30      79      .0                              
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 
                                                                                                                                     
@@ -283,7 +283,7 @@
                   139-        GRID    54      100     80.0    -1.5    -17.5   100                             
                   140-        GRID    55      100     80.0    1.5     -17.5   100                             
                   141-        GRID    57      100     80.0    -1.5    -12.5   100                             
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 
                                                                                                                                     
@@ -326,7 +326,7 @@
      THE PRESENCE OF SEQGP CARDS
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE, PLOT FILE GOES TO PLT2
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -370,7 +370,7 @@
                                                  ORIGIN      1  USED IN THIS PLOT                                                   
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 
                                                                                                                                     
@@ -388,7 +388,7 @@
      DATA BLOCK MGG      MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   2.3207091E-15
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
 0                RULV                                                                                                               
@@ -425,7 +425,7 @@
             78 R2 -6.03961E-13       30 T1 -1.16529E-12       30 T3  1.36424E-12       30 R2 -3.83693E-13       79 T1 -1.16529E-12
             79 T3  3.89955E-12       79 R2 -6.32383E-13       31 T3 -1.40965E-12       31 R2  4.26326E-14       32 T3 -3.54788E-12
             32 R2  1.63425E-13       33 T3 -9.20597E-13       33 R2  1.13687E-13
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             STATIC SOLUTION                                                                                SUBCASE 1              
  
@@ -465,7 +465,7 @@
             31      G      0.0            0.0           -4.530113E-01   0.0           -1.493624E-03   0.0                           
             32      G      0.0            0.0           -4.530113E-01   0.0           -1.493624E-03   0.0                           
             33      G      0.0            0.0           -4.530113E-01   0.0           -1.493624E-03   0.0                           
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             STATIC SOLUTION                                                                                SUBCASE 1              
  
@@ -478,7 +478,7 @@
             31      G      0.0            0.0           -9.487250E+02   0.0            0.0            0.0                           
             32      G      0.0            0.0           -1.897450E+03   0.0            0.0            0.0                           
             33      G      0.0            0.0           -9.487250E+02   0.0            0.0            0.0                           
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             STATIC SOLUTION                                                                                SUBCASE 1              
  
@@ -532,7 +532,7 @@
             67      G      0.0           -1.378621E-05   0.0           -7.340257E-10   0.0           -5.811686E-06                  
             69      G      0.0           -1.119993E-05   0.0           -2.168780E-09   0.0           -8.559026E-06                  
             70      G      0.0           -1.119993E-05   0.0           -2.168778E-09   0.0           -8.559026E-06                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             STATIC SOLUTION                                                                                SUBCASE 1              
  
@@ -545,7 +545,7 @@
             76      G      0.0            1.099298E-05   0.0           -3.089067E-09   0.0           -1.343793E-05                  
             78      G      0.0            4.635235E-05   0.0            2.691408E-09   0.0           -6.284938E-06                  
             79      G      0.0            4.635235E-05   0.0            2.691405E-09   0.0           -6.284939E-06                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             STATIC SOLUTION                                                                                SUBCASE 1              
  
@@ -572,7 +572,7 @@
               70          1.379270E+00         -6.287689E-01         -1.092657E-01         -2.707470E-01          2.000717E+00      
               74          2.861925E+00         -6.261806E-01         -1.466241E-01         -3.596336E-01          1.992546E+00      
               78          2.861925E+00         -6.261806E-01         -1.466231E-01         -3.596340E-01          1.992523E+00      
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             STATIC SOLUTION                                                                                SUBCASE 1              
  
@@ -611,7 +611,7 @@
              0.0              -1.811982E+02   4.063314E-01  -1.794434E-02   -89.9943    4.063263E-01   -1.811982E+02   9.080228E+01 
 0      58    1.510220E+00     -1.816152E+02   1.287123E+00   6.112617E-02    89.9809    1.287148E+00   -1.816152E+02   9.145118E+01 
              0.0              -1.812018E+02   5.586940E-01  -1.654053E-02   -89.9948    5.587006E-01   -1.812018E+02   9.088027E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             STATIC SOLUTION                                                                                SUBCASE 1              
  
@@ -630,7 +630,7 @@
              0.0              -1.812177E+02   3.206729E-01   7.000732E-02    89.9779    3.207016E-01   -1.812177E+02   9.076919E+01 
 0      78    1.510220E+00     -1.845371E+02   1.046943E+00   2.401295E-01    89.9259    1.047249E+00   -1.845374E+02   9.279231E+01 
              0.0              -1.812177E+02   3.206661E-01   7.006836E-02    89.9779    3.206940E-01   -1.812177E+02   9.076919E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -670,7 +670,7 @@
                                                                                                                                     
           PLOT    2   STATIC DEFORM.     1 - SUBCASE     100 - LOAD                                                                 
                                                  ORIGIN      2  USED IN THIS PLOT                                                   
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 
                                                                                                                                     
@@ -683,7 +683,7 @@
                                         R =   26
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC  REAL    DECOMPOSITION OF DATA BLOCK SCRATCH6 (N =   152)
      TIME ESTIMATE =        0 SECONDS
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
  
@@ -708,7 +708,7 @@
 
 0                                       (* NO. OF ROOTS DESIRED WERE FOUND.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
  
@@ -726,7 +726,7 @@
                     7       1.600000E+00       1.264911E+00       2.013168E-01       1.025934E+00            730                    
                     8       2.025000E+00       1.423025E+00       2.264814E-01       3.855352E+00            729                    
                     9       2.500000E+00       1.581139E+00       2.516460E-01       9.731239E+00            728                    
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
  
@@ -739,7 +739,7 @@
         2         2        1.274364E+00        1.128877E+00        1.796664E-01        0.0                 0.0                      
         3         3        2.006962E+00        1.416673E+00        2.254705E-01        0.0                 0.0                      
         4         4        2.288906E+00        1.512913E+00        2.407876E-01        0.0                 0.0                      
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.994257E+00    (CYCLIC FREQUENCY =  1.586972E-01 HZ)
@@ -780,7 +780,7 @@
             31      G      0.0            0.0            2.103515E-03   0.0            1.268178E-01   0.0                           
             32      G      0.0            0.0            2.103013E-03   0.0            1.268178E-01   0.0                           
             33      G      0.0            0.0            2.102521E-03   0.0            1.268178E-01   0.0                           
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.127436E+01    (CYCLIC FREQUENCY =  1.796664E-01 HZ)
@@ -821,7 +821,7 @@
             31      G      0.0            0.0            1.606256E-03   0.0            1.924100E-01   0.0                           
             32      G      0.0            0.0            1.605737E-03   0.0            1.924100E-01   0.0                           
             33      G      0.0            0.0            1.605133E-03   0.0            1.924100E-01   0.0                           
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.200696E+01    (CYCLIC FREQUENCY =  2.254705E-01 HZ)
@@ -862,7 +862,7 @@
             31      G      0.0            0.0           -2.032984E-05   0.0           -2.737884E-01   0.0                           
             32      G      0.0            0.0           -1.518969E-05   0.0           -2.737905E-01   0.0                           
             33      G      0.0            0.0           -1.454676E-05   0.0           -2.737876E-01   0.0                           
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.228891E+01    (CYCLIC FREQUENCY =  2.407876E-01 HZ)
@@ -903,7 +903,7 @@
             31      G      0.0            0.0           -5.283404E-04   0.0           -6.298957E-02   0.0                           
             32      G      0.0            0.0           -5.278593E-04   0.0           -6.298949E-02   0.0                           
             33      G      0.0            0.0           -5.275884E-04   0.0           -6.298959E-02   0.0                           
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.994257E+00    (CYCLIC FREQUENCY =  1.586972E-01 HZ)
@@ -957,7 +957,7 @@
             66      G      0.0           -8.175825E-04   0.0           -1.920625E-06   0.0            2.505590E-03                  
             67      G      0.0           -7.569175E-04   0.0           -3.350004E-06   0.0           -2.151549E-03                  
             69      G      0.0           -2.060980E-03   0.0           -2.621436E-06   0.0            1.648252E-03                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.994257E+00    (CYCLIC FREQUENCY =  1.586972E-01 HZ)
@@ -972,7 +972,7 @@
             76      G      0.0           -2.165102E-03   0.0            1.199233E-06   0.0            6.301309E-03                  
             78      G      0.0           -8.085474E-04   0.0            1.961059E-06   0.0            1.941548E-03                  
             79      G      0.0           -8.209177E-04   0.0            1.948887E-06   0.0            1.941683E-03                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.127436E+01    (CYCLIC FREQUENCY =  1.796664E-01 HZ)
@@ -1026,7 +1026,7 @@
             66      G      0.0            6.561042E-03   0.0           -5.598053E-06   0.0           -5.942937E-03                  
             67      G      0.0            5.030558E-03   0.0           -3.787279E-06   0.0           -2.181135E-03                  
             69      G      0.0            1.049502E-03   0.0           -1.259526E-05   0.0           -3.307767E-03                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.127436E+01    (CYCLIC FREQUENCY =  1.796664E-01 HZ)
@@ -1041,7 +1041,7 @@
             76      G      0.0           -6.547184E-03   0.0            2.004308E-06   0.0            6.861465E-03                  
             78      G      0.0           -3.244878E-03   0.0            1.187208E-05   0.0           -2.116924E-03                  
             79      G      0.0           -3.071576E-03   0.0            1.080584E-05   0.0            4.257780E-03                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.200696E+01    (CYCLIC FREQUENCY =  2.254705E-01 HZ)
@@ -1095,7 +1095,7 @@
             66      G      0.0            8.363188E-03   0.0           -1.170551E-04   0.0           -1.231006E-01                  
             67      G      0.0           -8.959696E-03   0.0           -1.620770E-04   0.0           -1.724387E-01                  
             69      G      0.0           -3.402015E-02   0.0            1.556109E-04   0.0            2.711485E-02                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.200696E+01    (CYCLIC FREQUENCY =  2.254705E-01 HZ)
@@ -1110,7 +1110,7 @@
             76      G      0.0           -7.083613E-04   0.0            3.661375E-04   0.0            9.979094E-02                  
             78      G      0.0           -5.659467E-04   0.0           -1.170169E-04   0.0            2.824205E-01                  
             79      G      0.0            1.256758E-02   0.0           -2.343780E-04   0.0            2.760761E-01                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.228891E+01    (CYCLIC FREQUENCY =  2.407876E-01 HZ)
@@ -1164,7 +1164,7 @@
             66      G      0.0            1.890914E-03   0.0           -1.789273E-06   0.0           -4.030226E-03                  
             67      G      0.0           -7.102735E-04   0.0            1.654755E-06   0.0           -3.191480E-03                  
             69      G      0.0            5.232886E-04   0.0            1.090840E-06   0.0           -3.493113E-03                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.228891E+01    (CYCLIC FREQUENCY =  2.407876E-01 HZ)
@@ -1179,7 +1179,7 @@
             76      G      0.0            2.109913E-04   0.0           -2.290887E-06   0.0            1.490172E-03                  
             78      G      0.0           -6.501492E-04   0.0           -1.614463E-06   0.0           -2.106073E-03                  
             79      G      0.0            1.058083E-05   0.0            6.213126E-07   0.0           -1.591625E-03                  
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.994257E+00    (CYCLIC FREQUENCY =  1.586972E-01 HZ)
@@ -1207,7 +1207,7 @@
               70         -1.651207E+02         -1.464844E-02         -6.340820E+00         -1.590486E+01          6.250000E-02      
               74         -6.304784E+01         -4.882812E-03         -1.025781E+01         -2.573865E+01          2.001953E-02      
               78         -6.304787E+01         -4.882812E-03         -1.025800E+01         -2.573846E+01          2.197266E-02      
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.127436E+01    (CYCLIC FREQUENCY =  1.796664E-01 HZ)
@@ -1235,7 +1235,7 @@
               70         -4.493539E+02         -2.325195E+00         -5.817856E+00         -1.437064E+01          7.419922E+00      
               74         -2.065031E+02         -1.067627E+00         -3.312256E+01         -8.186362E+01          3.406250E+00      
               78         -2.065031E+02         -1.067871E+00         -3.312268E+01         -8.186325E+01          3.408203E+00      
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    40
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    40
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.200696E+01    (CYCLIC FREQUENCY =  2.254705E-01 HZ)
@@ -1263,7 +1263,7 @@
               70          7.970693E+02          8.718262E+00         -2.888306E+01         -7.050549E+01         -2.776172E+01      
               74          4.925131E+02          5.393555E+00          7.557166E+01          1.845831E+02         -1.717383E+01      
               78          4.925155E+02          5.392578E+00          7.558496E+01          1.845690E+02         -1.717188E+01      
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    41
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    41
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.228891E+01    (CYCLIC FREQUENCY =  2.407876E-01 HZ)
@@ -1291,7 +1291,7 @@
               70          2.329524E+01         -2.265625E-01          1.078857E+00          2.862617E+00          7.109375E-01      
               74          7.989283E+00         -7.910156E-02          1.191132E+00          3.163757E+00          2.487793E-01      
               78          7.989176E+00         -7.885742E-02          1.191010E+00          3.164490E+00          2.478027E-01      
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    42
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    42
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.994257E+00    (CYCLIC FREQUENCY =  1.586972E-01 HZ)
@@ -1331,7 +1331,7 @@
              0.0               1.051565E+00  -9.865052E+01   5.544355E+00     3.1731    1.358936E+00   -9.895789E+01   5.015841E+01 
 0      58    1.510220E+00      2.380355E+02  -1.219189E+02   1.816266E-03     0.0003    2.380355E+02   -1.219189E+02   1.799772E+02 
              0.0               1.300446E+00  -1.219387E+02  -7.581711E-05    -0.0000    1.300446E+00   -1.219387E+02   6.161958E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    43
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    43
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.994257E+00    (CYCLIC FREQUENCY =  1.586972E-01 HZ)
@@ -1351,7 +1351,7 @@
              0.0               4.016304E-01  -3.767989E+01  -8.969388E+00   -12.6117    2.408447E+00   -3.968670E+01   2.104757E+01 
 0      78    1.510220E+00      7.352763E+01  -3.767405E+01   2.927037E+00     1.5067    7.360461E+01   -3.775104E+01   5.567783E+01 
              0.0               4.014387E-01  -3.767971E+01  -8.970718E+00   -12.6134    2.408840E+00   -3.968711E+01   2.104798E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    44
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    44
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.127436E+01    (CYCLIC FREQUENCY =  1.796664E-01 HZ)
@@ -1391,7 +1391,7 @@
              0.0              -4.565325E-01   1.849574E+01   1.358628E+01    62.4475    2.558414E+01   -7.544939E+00   1.656454E+01 
 0      58    1.510220E+00      3.751966E+02  -8.165939E+01  -2.075877E+01    -2.5963    3.761379E+02   -8.260069E+01   2.293693E+02 
              0.0               2.063310E+00  -8.359058E+01   9.725282E+00     6.3970    3.153652E+00   -8.468092E+01   4.391729E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    45
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    45
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.127436E+01    (CYCLIC FREQUENCY =  1.796664E-01 HZ)
@@ -1411,7 +1411,7 @@
              0.0               1.324320E+00  -5.366747E+01  -1.225402E+01   -12.0105    3.931335E+00   -5.627448E+01   3.010291E+01 
 0      78    1.510220E+00      2.408370E+02  -5.242835E+01   2.616147E+01     5.0580    2.431525E+02   -5.474386E+01   1.489482E+02 
              0.0               1.323927E+00  -5.366692E+01  -1.225594E+01   -12.0123    3.931761E+00   -5.627476E+01   3.010326E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    46
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    46
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.200696E+01    (CYCLIC FREQUENCY =  2.254705E-01 HZ)
@@ -1451,7 +1451,7 @@
              0.0               5.169165E+00  -1.128750E+02  -5.719757E+00    -2.7676    5.445667E+00   -1.131515E+02   5.929860E+01 
 0      58    1.510220E+00     -4.228090E-02   5.281875E-02   8.979506E+01    45.0152    8.980035E+01   -8.978980E+01   8.979507E+01 
              0.0               4.596710E-04   5.627344E-02  -1.851348E+01   -45.0432    1.854186E+01   -1.848513E+01   1.851350E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    47
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    47
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.200696E+01    (CYCLIC FREQUENCY =  2.254705E-01 HZ)
@@ -1471,7 +1471,7 @@
              0.0              -3.204375E+00   6.981228E+01   1.498430E+01    78.8425    7.276770E+01   -6.159794E+00   3.946375E+01 
 0      78    1.510220E+00     -5.744471E+02   6.355659E+01  -7.268759E+01   -83.5819    7.173306E+01   -5.826237E+02   3.271783E+02 
              0.0              -3.202138E+00   6.981119E+01   1.497977E+01    78.8451    7.276501E+01   -6.155964E+00   3.946049E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    48
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    48
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.228891E+01    (CYCLIC FREQUENCY =  2.407876E-01 HZ)
@@ -1511,7 +1511,7 @@
              0.0              -2.944418E-01   1.106924E+02   2.193352E+00    88.8683    1.107357E+02   -3.377686E-01   5.553675E+01 
 0      58    1.510220E+00     -4.236049E+01   8.825817E+01   2.425261E+00    88.9367    8.830318E+01   -4.240550E+01   6.535434E+01 
              0.0              -2.338928E-01   8.784814E+01   3.416876E+00    87.7818    8.798050E+01   -3.662453E-01   4.417337E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    49
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    49
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0             BUCKLING SOLUTION                                                                              SUBCASE 2              
       EIGENVALUE =  0.228891E+01    (CYCLIC FREQUENCY =  2.407876E-01 HZ)
@@ -1531,7 +1531,7 @@
              0.0              -5.148113E-02   1.943248E+01   4.772472E+00    76.9502    2.053866E+01   -1.157665E+00   1.084816E+01 
 0      78    1.510220E+00     -9.317472E+00   1.952392E+01   3.391609E+00    83.3826    1.991739E+01   -9.710941E+00   1.481416E+01 
              0.0              -5.121076E-02   1.943245E+01   4.773004E+00    76.9487    2.053889E+01   -1.157644E+00   1.084827E+01 
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    50
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    50
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -1574,7 +1574,7 @@
           PLOT    5   MODAL  DEFORM.     2 - SUBCASE       3 - MODE   2.006962E+00 - EIGENVALUE                                     
           PLOT    6   MODAL  DEFORM.     2 - SUBCASE       4 - MODE   2.288906E+00 - EIGENVALUE                                     
                                                  ORIGIN      2  USED IN THIS PLOT                                                   
-1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    51
+1 SYMMETRIC BUCKLING OF A CYLINDER                                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    51
       NASTRAN DEMONSTRATION PROBLEM NO. D05-01-1A                                                                                   
 0                                                                                                                                   
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -1625,7 +1625,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  SYMMETRIC BUCKLING OF A CYLINDER                                   
- DATE: 12/27/16
- END TIME: 10:35:31
+ DATE: 12/19/26
+ END TIME: 20:35:20
  TOTAL WALL CLOCK TIME      0 SEC.
  
