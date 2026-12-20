@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      SOL   3,1                                                                       
      TIME  10                                                                        
      CEND                                                                            
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -76,7 +76,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    25, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -108,7 +108,7 @@
                    24-        +T200   .0      1.0     100.0   2.0     ENDT                                    
                    25-        TEMPD   201     .0                                                              
                               ENDDATA
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -123,7 +123,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 
                                                                                                                                     
@@ -168,7 +168,7 @@
     21       4.578402E-03      1.399533E+00      1.044450E-03
     22       3.442797E-03      1.398797E+00      7.424342E-04
 0*** USER INFORMATION MESSAGE 3086, ENTERING SSGHT EXIT MODE BY REASON NUMBER  1 ( NORMAL CONVERGENCE )
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
 0                HRULV                                                                                                              
@@ -205,7 +205,7 @@
 0COLUMN      15 (      15- H).
              1  S  1.40919E+00        2  S -2.84363E-01        3  S -1.04790E+00        4  S -7.68738E-02
 0COLUMN      16 (      16- H).
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
 0                HRULV                                                                                                              
@@ -224,7 +224,7 @@
              1  S  2.65610E-01        2  S -1.32492E-01        3  S -1.30180E-01        4  S -2.94495E-03
 0COLUMN      22 (      22- H).
              1  S -1.99371E-01        2  S  1.06476E-01        3  S  9.11942E-02        4  S  1.70898E-03
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -232,7 +232,7 @@
  
       POINT ID.   TYPE      ID   VALUE     ID+1 VALUE    ID+2 VALUE     ID+3 VALUE     ID+4 VALUE     ID+5 VALUE
              1      S      7.316550E+01   6.954588E+01   5.811366E+01   3.693061E+01   0.0                                          
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -240,7 +240,7 @@
  
       POINT ID.   TYPE      ID   VALUE     ID+1 VALUE    ID+2 VALUE     ID+3 VALUE     ID+4 VALUE     ID+5 VALUE
              1      S      1.963494E+01   3.926987E+01   3.926987E+01   3.926989E+01   1.963495E+01                                 
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -248,7 +248,7 @@
  
       POINT ID.   TYPE      ID   VALUE     ID+1 VALUE    ID+2 VALUE     ID+3 VALUE     ID+4 VALUE     ID+5 VALUE
              5      S     -1.570795E+02                                                                                             
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -256,7 +256,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    BAR         -3.619629E+00                                       3.619629E+00
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -265,7 +265,7 @@
  
                           ELEMENT-ID      APPLIED-LOAD       CONVECTION       RADIATION           TOTAL
                                    5      0.000000E+00      0.000000E+00      0.000000E+00      0.000000E+00
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -273,7 +273,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              3    CONROD      -1.143221E+01                                       1.143221E+01
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -281,7 +281,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    ROD         -2.118305E+01                                       2.118305E+01
-1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D03-05-1A                                                                                   
 0                                                                                                                                   
  
@@ -296,7 +296,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  NONLINEAR HEAT TRANSFER IN AN INFINITE SLAB                        
- DATE: 12/27/16
- END TIME: 10:22: 0
+ DATE: 12/19/26
+ END TIME: 19:26:52
  TOTAL WALL CLOCK TIME      0 SEC.
  
