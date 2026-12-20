@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,1                                                                       
      TIME  5                                                                         
      CEND                                                                            
-1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     5
+1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-06-1A                                                                                   
 0     TRAPEZOIDAL RING ELEMENTS                                                                                                     
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -75,7 +75,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    50, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     6
+1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-06-1A                                                                                   
 0     TRAPEZOIDAL RING ELEMENTS                                                                                                     
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -128,7 +128,7 @@
                    45-        TEMP    16      10      96.0    11      91.0    12      91.0                    
                    46-        TEMP    16      13      84.0    14      84.0    15      75.0                    
                    47-        TEMP    16      16      75.0    17      64.0    18      64.0                    
-1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     7
+1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-06-1A                                                                                   
 
       TRAPEZOIDAL RING ELEMENTS                                                                                                     
@@ -140,7 +140,7 @@
                    49-        TEMP    16      22      36.0    23      19.0    24      19.0                    
                    50-        TEMP    16      25      .0      26      .0                                      
                               ENDDATA
-1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     8
+1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-06-1A                                                                                   
 0     TRAPEZOIDAL RING ELEMENTS                                                                                                     
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -199,7 +199,7 @@
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK ONRGY1   MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     9
+1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-06-1A                                                                                   
 0     TRAPEZOIDAL RING ELEMENTS                                                                                                     
  
@@ -220,7 +220,7 @@
             23      G      5.042711E-07   0.0            5.237277E-08   0.0            0.0            0.0                           
             25      G      4.983839E-07   0.0            6.487526E-08   0.0            0.0            0.0                           
             26      G      4.983834E-07   0.0            4.975327E-08   0.0            0.0            0.0                           
-1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    10
+1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-06-1A                                                                                   
 0     TRAPEZOIDAL RING ELEMENTS                                                                                                     
  
@@ -262,7 +262,7 @@
                 3              -1.291962E+01             -3.759506E+00              2.531174E+00             -2.243397E+00          
                 4              -2.697202E+01             -1.552182E+01             -2.547653E+00             -2.243336E+00          
                 5              -2.004109E+01             -9.863205E+00             -1.035767E-01              1.335144E-05          
-1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    11
+1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-06-1A                                                                                   
 0     TRAPEZOIDAL RING ELEMENTS                                                                                                     
  
@@ -294,7 +294,7 @@
                 3               1.210394E+01              5.496951E+01              4.999997E+00             -4.808365E+00          
                 4              -1.739891E+01              3.022968E+01             -5.268974E+00             -4.808443E+00          
                 5              -2.741629E+00              4.238025E+01             -2.285194E-01             -8.583069E-06          
-1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    12
+1 SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-06-1A                                                                                   
 
       TRAPEZOIDAL RING ELEMENTS                                                                                                     
@@ -312,7 +312,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  SOLID DISC WITH RADIALLY VARYING THERMAL LOAD                      
- DATE: 10/ 2/16
- END TIME: 18:15:35
+ DATE:  4/27/25
+ END TIME: 10:57:28
  TOTAL WALL CLOCK TIME      0 SEC.
  
