@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      SOL   9,1                                                                       
      TIME  20                                                                        
      CEND                                                                            
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -107,7 +107,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    36, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -151,7 +151,7 @@
                    36-        +S1             100     .015    5                                               
                               ENDDATA
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 
                                                                                                                                     
@@ -179,7 +179,7 @@
                                         R =    3
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC  REAL    DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =     4)
      TIME ESTIMATE =        0 SECONDS
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      10
@@ -228,7 +228,7 @@
    2.350001E+00     E     -1.088531E+00                                                                                             
    2.425001E+00     E      5.980478E+00                                                                                             
    2.500002E+00     E      9.857328E+00                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      11
@@ -277,7 +277,7 @@
    2.350001E+00     E      9.999985E-02                                                                                             
    2.425001E+00     E      9.999993E-02                                                                                             
    2.500002E+00     E      9.999996E-02                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      12
@@ -326,7 +326,7 @@
    2.350001E+00     E     -3.544156E-03                                                                                             
    2.425001E+00     E     -2.060800E-03                                                                                             
    2.500002E+00     E     -8.839135E-04                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      13
@@ -375,7 +375,7 @@
    2.350001E+00     E     -1.385867E-03                                                                                             
    2.425001E+00     E      1.096407E-03                                                                                             
    2.500002E+00     E     -8.451193E-04                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 
                                                                                                                                     
@@ -386,7 +386,7 @@
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK BGPDP    MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      10
@@ -435,7 +435,7 @@
    2.350001E+00     E     -1.500000E+00                                                                                             
    2.425001E+00     E     -1.500000E+00                                                                                             
    2.500002E+00     E     -1.500000E+00                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      11
@@ -484,7 +484,7 @@
    2.350001E+00     E     -1.000000E+00                                                                                             
    2.425001E+00     E     -1.000000E+00                                                                                             
    2.500002E+00     E     -1.000000E+00                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      12
@@ -533,7 +533,7 @@
    2.350001E+00     E     -1.350000E+01                                                                                             
    2.425001E+00     E     -1.350000E+01                                                                                             
    2.500002E+00     E     -1.350000E+01                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      13
@@ -582,7 +582,7 @@
    2.350001E+00     E      3.600000E+01                                                                                             
    2.425001E+00     E      3.600000E+01                                                                                             
    2.500002E+00     E      3.600000E+01                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      10
@@ -631,7 +631,7 @@
    2.350001E+00     E     -1.003225E+00                                                                                             
    2.425001E+00     E     -8.099996E-01                                                                                             
    2.500002E+00     E     -1.844260E-01                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      11
@@ -680,7 +680,7 @@
    2.350001E+00     E      1.755001E-01                                                                                             
    2.425001E+00     E      1.830001E-01                                                                                             
    2.500002E+00     E      1.905001E-01                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      12
@@ -729,7 +729,7 @@
    2.350001E+00     E      3.998773E-02                                                                                             
    2.425001E+00     E      3.977942E-02                                                                                             
    2.500002E+00     E      3.967119E-02                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
       POINT-ID =      13
@@ -778,7 +778,7 @@
    2.350001E+00     E      9.995797E-01                                                                                             
    2.425001E+00     E      1.000325E+00                                                                                             
    2.500002E+00     E      9.997458E-01                                                                                             
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
 
@@ -836,7 +836,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
 
@@ -894,7 +894,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
 
@@ -952,7 +952,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D09-01-1A                                                                                   
 0                                                                                                                                   
 
@@ -1017,7 +1017,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TRANSIENT ANALYSIS WITH DIRECT MATRIX INPUT                        
- DATE: 12/27/16
- END TIME: 11: 4:35
+ DATE: 12/19/26
+ END TIME: 20:44:14
  TOTAL WALL CLOCK TIME      0 SEC.
  
