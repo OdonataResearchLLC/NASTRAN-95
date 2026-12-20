@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   3,3                                                                       
      TIME  20                                                                        
      CEND                                                                            
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -76,7 +76,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   289, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -129,7 +129,7 @@
                    45-        CFLUID3 30      4090    4072    3090                                            
                    46-        CFLUID3 31      4108    4090    3090                                            
                    47-        CFLUID3 32      3090    3112    4108                                            
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 
                                                                                                                                     
@@ -184,7 +184,7 @@
                    92-        CFLUID3 81      6167    6154    5165                                            
                    93-        CFLUID3 84      7022    7011    6012                                            
                    94-        CFLUID3 85      6012    6025    7022                                            
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 
                                                                                                                                     
@@ -239,7 +239,7 @@
                   139-        CFLUID3 132     7112    7123    8120                                            
                   140-        CFLUID3 133     8130    8120    7123                                            
                   141-        CFLUID3 134     7123    7135    8130                                            
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 
                                                                                                                                     
@@ -294,7 +294,7 @@
                   186-        CFLUID3 183     9018    9027    10024                                           
                   187-        CFLUID3 184     10032   10024   9027                                            
                   188-        CFLUID3 185     9027    9036    10032                                           
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 
                                                                                                                                     
@@ -349,7 +349,7 @@
                   233-        RINGFL  3157    3.00000 157.500                                                 
                   234-        RINGFL  4018    4.00000 18.0000         4036    4.00000 36.0000                 
                   235-        RINGFL  4054    4.00000 54.0000         4072    4.00000 72.0000                 
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 
                                                                                                                                     
@@ -404,7 +404,7 @@
                   280-        RINGFL  10024   10.0000 24.5455         10032   10.0000 32.7273                 
                   281-        RINGFL  10040   10.0000 40.9091         10049   10.0000 49.0909                 
                   282-        RINGFL  10057   10.0000 57.2727         10065   10.0000 65.4545                 
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 
                                                                                                                                     
@@ -425,7 +425,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 
                                                                                                                                     
@@ -445,7 +445,7 @@
                         4 ROOTS BELOW   1.123079E+05
                         5 ROOTS BELOW   1.128807E+05
                         6 ROOTS BELOW   1.130724E+05
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
  
@@ -469,7 +469,7 @@
 
 0                                       (* 3X EST.ROOTS IN RANGE SPECIFIED.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
  
@@ -494,7 +494,7 @@
         4         3        1.123020E+05        3.351149E+02        5.333519E+01        7.769185E-01        8.724948E+04             
         5         5        1.125953E+05        3.355523E+02        5.340480E+01        7.691594E-01        8.660377E+04             
         6         4        1.130695E+05        3.362581E+02        5.351714E+01        6.095798E-01        6.892491E+04             
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE = -0.994159E-06    (CYCLIC FREQUENCY =  1.586894E-04 HZ)
@@ -532,7 +532,7 @@
            2     10073  -3.326305E-13   10081  -1.610116E-13   10089   2.668502E-14   10098   2.076726E-13   10106   3.565302E-13
            2     10114   4.540413E-13   10122   4.912864E-13   10130   4.695992E-13   10139   3.994467E-13   10147   2.981793E-13
            2     10155   1.870944E-13   10163   8.819979E-14   10171   2.153377E-14
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.435305E+05    (CYCLIC FREQUENCY =  3.320601E+01 HZ)
@@ -570,7 +570,7 @@
            2     10073  -2.647293E-26   10081  -2.811828E-26   10089  -2.847128E-26   10098  -2.811827E-26   10106  -2.647282E-26
            2     10114  -2.380287E-26   10122  -2.035647E-26   10130  -1.642059E-26   10139  -1.231321E-26   10147  -8.364523E-27
            2     10155  -4.895045E-27   10163  -2.194556E-27   10171  -5.157964E-28
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.436150E+05    (CYCLIC FREQUENCY =  3.323825E+01 HZ)
@@ -608,7 +608,7 @@
            2     10073   2.205485E-28   10081   2.342560E-28   10089   2.371969E-28   10098   2.342560E-28   10106   2.205475E-28
            2     10114   1.983039E-28   10122   1.695917E-28   10130   1.368015E-28   10139   1.025825E-28   10147   6.968565E-29
            2     10155   4.078109E-29   10163   1.828306E-29   10171   4.297150E-30
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.112302E+06    (CYCLIC FREQUENCY =  5.333519E+01 HZ)
@@ -646,7 +646,7 @@
            2     10073   9.298117E-01   10081   9.876014E-01   10089   1.000000E+00   10098   9.876013E-01   10106   9.298078E-01
            2     10114   8.360308E-01   10122   7.149829E-01   10130   5.767422E-01   10139   4.324783E-01   10147   2.937882E-01
            2     10155   1.719293E-01   10163   7.707966E-02   10171   1.811638E-02
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.112595E+06    (CYCLIC FREQUENCY =  5.340480E+01 HZ)
@@ -684,7 +684,7 @@
            2     10073  -2.077339E-10   10081  -2.207732E-10   10089  -2.236770E-10   10098  -2.210346E-10   10106  -2.082215E-10
            2     10114  -1.873264E-10   10122  -1.602885E-10   10130  -1.293600E-10   10139  -9.704466E-11   10147  -6.594853E-11
            2     10155  -3.860609E-11   10163  -1.731218E-11   10171  -4.069755E-12
-1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.            / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D03-02-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.113070E+06    (CYCLIC FREQUENCY =  5.351714E+01 HZ)
@@ -729,7 +729,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  VIBRATION OF A COMPRESSIBLE GAS IN A RIGID SPHERICAL TANK.         
- DATE: 12/27/16
- END TIME: 10: 8:59
+ DATE:  7/11/25
+ END TIME: 17:34:39
  TOTAL WALL CLOCK TIME      0 SEC.
  
