@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      APP   DISP                                                                      
      SOL   9,1                                                                       
      CEND                                                                            
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -75,7 +75,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =  1022, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -128,7 +128,7 @@
                    45-        CELAS3  89      101     89      90      90      101     90      91              
                    46-        CELAS3  91      101     91      92      92      101     92      93              
                    47-        CELAS3  93      101     93      94      94      101     94      95              
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -183,7 +183,7 @@
                    92-        CELAS3  183     101     183     184     184     101     184     185             
                    93-        CELAS3  185     101     185     186     186     101     186     187             
                    94-        CELAS3  187     101     187     188     188     101     188     189             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -238,7 +238,7 @@
                   139-        CELAS3  277     101     277     278     278     101     278     279             
                   140-        CELAS3  279     101     279     280     280     101     280     281             
                   141-        CELAS3  281     101     281     282     282     101     282     283             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -293,7 +293,7 @@
                   186-        CELAS3  371     101     371     372     372     101     372     373             
                   187-        CELAS3  373     101     373     374     374     101     374     375             
                   188-        CELAS3  375     101     375     376     376     101     376     377             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -348,7 +348,7 @@
                   233-        CELAS3  465     101     465     466     466     101     466     467             
                   234-        CELAS3  467     101     467     468     468     101     468     469             
                   235-        CELAS3  469     101     469     470     470     101     470     471             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -403,7 +403,7 @@
                   280-        CELAS3  559     101     559     560     560     101     560     561             
                   281-        CELAS3  561     101     561     562     562     101     562     563             
                   282-        CELAS3  563     101     563     564     564     101     564     565             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -458,7 +458,7 @@
                   327-        CELAS3  653     101     653     654     654     101     654     655             
                   328-        CELAS3  655     101     655     656     656     101     656     657             
                   329-        CELAS3  657     101     657     658     658     101     658     659             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -513,7 +513,7 @@
                   374-        CELAS3  747     101     747     748     748     101     748     749             
                   375-        CELAS3  749     101     749     750     750     101     750     751             
                   376-        CELAS3  751     101     751     752     752     101     752     753             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -568,7 +568,7 @@
                   421-        CELAS3  841     101     841     842     842     101     842     843             
                   422-        CELAS3  843     101     843     844     844     101     844     845             
                   423-        CELAS3  845     101     845     846     846     101     846     847             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -623,7 +623,7 @@
                   468-        CELAS3  935     101     935     936     936     101     936     937             
                   469-        CELAS3  937     101     937     938     938     101     938     939             
                   470-        CELAS3  939     101     939     940     940     101     940     941             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -678,7 +678,7 @@
                   515-        CMASS3  40029   301     29      0       40030   301     30      0               
                   516-        CMASS3  40031   301     31      0       40032   301     32      0               
                   517-        CMASS3  40033   301     33      0       40034   301     34      0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -733,7 +733,7 @@
                   562-        CMASS3  40123   301     123     0       40124   301     124     0               
                   563-        CMASS3  40125   301     125     0       40126   301     126     0               
                   564-        CMASS3  40127   301     127     0       40128   301     128     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -788,7 +788,7 @@
                   609-        CMASS3  40217   301     217     0       40218   301     218     0               
                   610-        CMASS3  40219   301     219     0       40220   301     220     0               
                   611-        CMASS3  40221   301     221     0       40222   301     222     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -843,7 +843,7 @@
                   656-        CMASS3  40311   301     311     0       40312   301     312     0               
                   657-        CMASS3  40313   301     313     0       40314   301     314     0               
                   658-        CMASS3  40315   301     315     0       40316   301     316     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -898,7 +898,7 @@
                   703-        CMASS3  40405   301     405     0       40406   301     406     0               
                   704-        CMASS3  40407   301     407     0       40408   301     408     0               
                   705-        CMASS3  40409   301     409     0       40410   301     410     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -953,7 +953,7 @@
                   750-        CMASS3  40499   301     499     0       40500   301     500     0               
                   751-        CMASS3  40501   301     501     0       40502   301     502     0               
                   752-        CMASS3  40503   301     503     0       40504   301     504     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -1008,7 +1008,7 @@
                   797-        CMASS3  40593   301     593     0       40594   301     594     0               
                   798-        CMASS3  40595   301     595     0       40596   301     596     0               
                   799-        CMASS3  40597   301     597     0       40598   301     598     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -1063,7 +1063,7 @@
                   844-        CMASS3  40687   301     687     0       40688   301     688     0               
                   845-        CMASS3  40689   301     689     0       40690   301     690     0               
                   846-        CMASS3  40691   301     691     0       40692   301     692     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -1118,7 +1118,7 @@
                   891-        CMASS3  40781   301     781     0       40782   301     782     0               
                   892-        CMASS3  40783   301     783     0       40784   301     784     0               
                   893-        CMASS3  40785   301     785     0       40786   301     786     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -1173,7 +1173,7 @@
                   938-        CMASS3  40875   301     875     0       40876   301     876     0               
                   939-        CMASS3  40877   301     877     0       40878   301     878     0               
                   940-        CMASS3  40879   301     879     0       40880   301     880     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -1228,7 +1228,7 @@
                   985-        CMASS3  40969   301     969     0       40970   301     970     0               
                   986-        CMASS3  40971   301     971     0       40972   301     972     0               
                   987-        CMASS3  40973   301     973     0       40974   301     974     0               
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -1275,7 +1275,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 
       TRAVELING WAVE PROBLEM                                                                                                        
@@ -1311,7 +1311,7 @@
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK CSTM     MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       2
@@ -1365,7 +1365,7 @@
    2.199999E-02     S     -4.766349E-02                                                                                             
    2.249999E-02     S     -3.473721E-02                                                                                             
    2.299999E-02     S     -8.517647E-03                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       2
@@ -1376,7 +1376,7 @@
    2.399999E-02     S      5.909642E-02                                                                                             
    2.449999E-02     S      7.426479E-02                                                                                             
    2.499999E-02     S      6.447019E-02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       4
@@ -1430,7 +1430,7 @@
    2.199999E-02     S     -1.172585E-01                                                                                             
    2.249999E-02     S     -6.266554E-02                                                                                             
    2.299999E-02     S     -2.661881E-02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       4
@@ -1441,7 +1441,7 @@
    2.399999E-02     S      4.815150E-03                                                                                             
    2.449999E-02     S      1.147075E-02                                                                                             
    2.499999E-02     S      1.676299E-02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       5
@@ -1495,7 +1495,7 @@
    2.199999E-02     S     -2.525902E-01                                                                                             
    2.249999E-02     S     -2.084266E-01                                                                                             
    2.299999E-02     S     -1.523059E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       5
@@ -1506,7 +1506,7 @@
    2.399999E-02     S     -4.307547E-02                                                                                             
    2.449999E-02     S     -9.814604E-03                                                                                             
    2.499999E-02     S      6.520586E-03                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       6
@@ -1560,7 +1560,7 @@
    2.199999E-02     S     -3.221437E-01                                                                                             
    2.249999E-02     S     -2.929160E-01                                                                                             
    2.299999E-02     S     -2.615582E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       6
@@ -1571,7 +1571,7 @@
    2.399999E-02     S     -1.720253E-01                                                                                             
    2.449999E-02     S     -1.105208E-01                                                                                             
    2.499999E-02     S     -4.634988E-02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      10
@@ -1625,7 +1625,7 @@
    2.199999E-02     S     -8.090271E-01                                                                                             
    2.249999E-02     S     -7.385848E-01                                                                                             
    2.299999E-02     S     -6.556048E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      10
@@ -1636,7 +1636,7 @@
    2.399999E-02     S     -4.970895E-01                                                                                             
    2.449999E-02     S     -4.357861E-01                                                                                             
    2.499999E-02     S     -3.866993E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      12
@@ -1690,7 +1690,7 @@
    2.199999E-02     S     -9.330769E-01                                                                                             
    2.249999E-02     S     -9.136242E-01                                                                                             
    2.299999E-02     S     -8.824862E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    40
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    40
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      12
@@ -1701,7 +1701,7 @@
    2.399999E-02     S     -8.008913E-01                                                                                             
    2.449999E-02     S     -7.461870E-01                                                                                             
    2.499999E-02     S     -6.764216E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    41
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    41
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      14
@@ -1755,7 +1755,7 @@
    2.199999E-02     S     -8.580109E-01                                                                                             
    2.249999E-02     S     -8.767303E-01                                                                                             
    2.299999E-02     S     -8.897819E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    42
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    42
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      14
@@ -1766,7 +1766,7 @@
    2.399999E-02     S     -9.186167E-01                                                                                             
    2.449999E-02     S     -9.247617E-01                                                                                             
    2.499999E-02     S     -9.110588E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    43
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    43
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      16
@@ -1820,7 +1820,7 @@
    2.199999E-02     S     -6.676880E-01                                                                                             
    2.249999E-02     S     -7.111528E-01                                                                                             
    2.299999E-02     S     -7.571254E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    44
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    44
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      16
@@ -1831,7 +1831,7 @@
    2.399999E-02     S     -8.471164E-01                                                                                             
    2.449999E-02     S     -8.818358E-01                                                                                             
    2.499999E-02     S     -9.051509E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    45
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    45
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      18
@@ -1885,7 +1885,7 @@
    2.199999E-02     S     -4.578297E-01                                                                                             
    2.249999E-02     S     -5.209293E-01                                                                                             
    2.299999E-02     S     -5.851241E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    46
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    46
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      18
@@ -1896,7 +1896,7 @@
    2.399999E-02     S     -6.821428E-01                                                                                             
    2.449999E-02     S     -7.148568E-01                                                                                             
    2.499999E-02     S     -7.473989E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    47
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    47
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      20
@@ -1950,7 +1950,7 @@
    2.199999E-02     S     -2.812855E-01                                                                                             
    2.249999E-02     S     -3.399476E-01                                                                                             
    2.299999E-02     S     -3.897291E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    48
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    48
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      20
@@ -1961,7 +1961,7 @@
    2.399999E-02     S     -4.668834E-01                                                                                             
    2.449999E-02     S     -5.078064E-01                                                                                             
    2.499999E-02     S     -5.585265E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    49
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    49
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      22
@@ -2015,7 +2015,7 @@
    2.199999E-02     S     -6.839571E-02                                                                                             
    2.249999E-02     S     -1.103272E-01                                                                                             
    2.299999E-02     S     -1.605586E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    50
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    50
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      22
@@ -2026,7 +2026,7 @@
    2.399999E-02     S     -2.768478E-01                                                                                             
    2.449999E-02     S     -3.338889E-01                                                                                             
    2.499999E-02     S     -3.858312E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    51
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    51
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      24
@@ -2080,7 +2080,7 @@
    2.199999E-02     S      1.326146E-01                                                                                             
    2.249999E-02     S      6.193501E-02                                                                                             
    2.299999E-02     S     -1.255329E-03                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    52
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    52
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      24
@@ -2091,7 +2091,7 @@
    2.399999E-02     S     -8.683186E-02                                                                                             
    2.449999E-02     S     -1.181399E-01                                                                                             
    2.499999E-02     S     -1.546051E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    53
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    53
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      26
@@ -2145,7 +2145,7 @@
    2.199999E-02     S      3.225475E-01                                                                                             
    2.249999E-02     S      2.864743E-01                                                                                             
    2.299999E-02     S      2.468962E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    54
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    54
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      26
@@ -2156,7 +2156,7 @@
    2.399999E-02     S      1.442204E-01                                                                                             
    2.449999E-02     S      8.024967E-02                                                                                             
    2.499999E-02     S      1.355148E-02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    55
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    55
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      28
@@ -2210,7 +2210,7 @@
    2.199999E-02     S      4.907136E-01                                                                                             
    2.249999E-02     S      4.332642E-01                                                                                             
    2.299999E-02     S      3.893180E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    56
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    56
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      28
@@ -2221,7 +2221,7 @@
    2.399999E-02     S      3.213845E-01                                                                                             
    2.449999E-02     S      2.859658E-01                                                                                             
    2.499999E-02     S      2.448725E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    57
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    57
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      30
@@ -2275,7 +2275,7 @@
    2.199999E-02     S      8.036714E-01                                                                                             
    2.249999E-02     S      7.377344E-01                                                                                             
    2.299999E-02     S      6.596111E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    58
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    58
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      30
@@ -2286,7 +2286,7 @@
    2.399999E-02     S      4.973155E-01                                                                                             
    2.449999E-02     S      4.301952E-01                                                                                             
    2.499999E-02     S      3.788729E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    59
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    59
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      40
@@ -2340,7 +2340,7 @@
    2.199999E-02     S      2.385010E-01                                                                                             
    2.249999E-02     S      2.975496E-01                                                                                             
    2.299999E-02     S      3.602812E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    60
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    60
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      40
@@ -2351,7 +2351,7 @@
    2.399999E-02     S      4.855189E-01                                                                                             
    2.449999E-02     S      5.426449E-01                                                                                             
    2.499999E-02     S      5.937552E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    61
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    61
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      50
@@ -2405,7 +2405,7 @@
    2.199999E-02     S      2.274210E-05                                                                                             
    2.249999E-02     S      4.524950E-05                                                                                             
    2.299999E-02     S      8.783948E-05                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    62
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    62
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      50
@@ -2416,7 +2416,7 @@
    2.399999E-02     S      3.077034E-04                                                                                             
    2.449999E-02     S      5.554855E-04                                                                                             
    2.499999E-02     S      9.791619E-04                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    63
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    63
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     100
@@ -2470,7 +2470,7 @@
    2.199999E-02     S      4.203895E-45                                                                                             
    2.249999E-02     S      2.382207E-44                                                                                             
    2.299999E-02     S      1.177091E-43                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    64
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    64
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     100
@@ -2481,7 +2481,7 @@
    2.399999E-02     S      2.829222E-42                                                                                             
    2.449999E-02     S      1.344686E-41                                                                                             
    2.499999E-02     S      6.267307E-41                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    65
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    65
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     200
@@ -2535,7 +2535,7 @@
    2.199999E-02     S      0.0                                                                                                      
    2.249999E-02     S      0.0                                                                                                      
    2.299999E-02     S      0.0                                                                                                      
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    66
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    66
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     200
@@ -2546,7 +2546,7 @@
    2.399999E-02     S      0.0                                                                                                      
    2.449999E-02     S      0.0                                                                                                      
    2.499999E-02     S      0.0                                                                                                      
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    67
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    67
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     500
@@ -2600,7 +2600,7 @@
    2.199999E-02     S      0.0                                                                                                      
    2.249999E-02     S      0.0                                                                                                      
    2.299999E-02     S      0.0                                                                                                      
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    68
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    68
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     500
@@ -2611,7 +2611,7 @@
    2.399999E-02     S      0.0                                                                                                      
    2.449999E-02     S      0.0                                                                                                      
    2.499999E-02     S      0.0                                                                                                      
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    69
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    69
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       2
@@ -2665,7 +2665,7 @@
    2.199999E-02     S      1.807646E+01                                                                                             
    2.249999E-02     S      3.914585E+01                                                                                             
    2.299999E-02     S      6.158339E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    70
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    70
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       2
@@ -2676,7 +2676,7 @@
    2.399999E-02     S      4.741862E+01                                                                                             
    2.449999E-02     S      5.373764E+00                                                                                             
    2.499999E-02     S     -4.150204E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    71
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    71
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       4
@@ -2730,7 +2730,7 @@
    2.199999E-02     S      1.247906E+02                                                                                             
    2.249999E-02     S      9.063966E+01                                                                                             
    2.299999E-02     S      5.656911E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    72
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    72
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       4
@@ -2741,7 +2741,7 @@
    2.399999E-02     S      1.756719E+01                                                                                             
    2.449999E-02     S      1.194785E+01                                                                                             
    2.499999E-02     S      9.805065E+00                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    73
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    73
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       5
@@ -2795,7 +2795,7 @@
    2.199999E-02     S      7.545905E+01                                                                                             
    2.249999E-02     S      1.002843E+02                                                                                             
    2.299999E-02     S      1.151913E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    74
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    74
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       5
@@ -2806,7 +2806,7 @@
    2.399999E-02     S      8.342061E+01                                                                                             
    2.449999E-02     S      4.959605E+01                                                                                             
    2.499999E-02     S      2.273301E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    75
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    75
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       6
@@ -2860,7 +2860,7 @@
    2.199999E-02     S      6.002999E+01                                                                                             
    2.249999E-02     S      6.058546E+01                                                                                             
    2.299999E-02     S      7.023552E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    76
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    76
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =       6
@@ -2871,7 +2871,7 @@
    2.399999E-02     S      1.121597E+02                                                                                             
    2.449999E-02     S      1.256754E+02                                                                                             
    2.499999E-02     S      1.178821E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    77
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    77
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      10
@@ -2925,7 +2925,7 @@
    2.199999E-02     S      1.205334E+02                                                                                             
    2.249999E-02     S      1.534222E+02                                                                                             
    2.299999E-02     S      1.667831E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    78
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    78
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      10
@@ -2936,7 +2936,7 @@
    2.399999E-02     S      1.360156E+02                                                                                             
    2.449999E-02     S      1.103902E+02                                                                                             
    2.499999E-02     S      8.969443E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    79
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    79
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      12
@@ -2990,7 +2990,7 @@
    2.199999E-02     S      2.104925E+01                                                                                             
    2.249999E-02     S      5.059069E+01                                                                                             
    2.299999E-02     S      6.877804E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    80
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    80
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      12
@@ -3001,7 +3001,7 @@
    2.399999E-02     S      9.865917E+01                                                                                             
    2.449999E-02     S      1.244697E+02                                                                                             
    2.499999E-02     S      1.531320E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    81
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    81
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      14
@@ -3055,7 +3055,7 @@
    2.199999E-02     S     -5.167252E+01                                                                                             
    2.249999E-02     S     -3.177096E+01                                                                                             
    2.299999E-02     S     -2.728356E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    82
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    82
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      14
@@ -3066,7 +3066,7 @@
    2.399999E-02     S     -2.074787E+01                                                                                             
    2.449999E-02     S      7.557844E+00                                                                                             
    2.499999E-02     S      5.373360E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    83
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    83
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      16
@@ -3120,7 +3120,7 @@
    2.199999E-02     S     -8.605090E+01                                                                                             
    2.249999E-02     S     -8.943742E+01                                                                                             
    2.299999E-02     S     -9.276853E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    84
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    84
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      16
@@ -3131,7 +3131,7 @@
    2.399999E-02     S     -7.791452E+01                                                                                             
    2.449999E-02     S     -5.803454E+01                                                                                             
    2.499999E-02     S     -3.510950E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    85
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    85
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      18
@@ -3185,7 +3185,7 @@
    2.199999E-02     S     -1.155918E+02                                                                                             
    2.249999E-02     S     -1.272944E+02                                                                                             
    2.299999E-02     S     -1.193325E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    86
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    86
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      18
@@ -3196,7 +3196,7 @@
    2.399999E-02     S     -7.459489E+01                                                                                             
    2.449999E-02     S     -6.525615E+01                                                                                             
    2.499999E-02     S     -7.211802E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    87
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    87
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      20
@@ -3250,7 +3250,7 @@
    2.199999E-02     S     -1.206534E+02                                                                                             
    2.249999E-02     S     -1.084436E+02                                                                                             
    2.299999E-02     S     -9.028031E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    88
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    88
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      20
@@ -3261,7 +3261,7 @@
    2.399999E-02     S     -7.757847E+01                                                                                             
    2.449999E-02     S     -9.164309E+01                                                                                             
    2.499999E-02     S     -1.102674E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    89
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    89
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      22
@@ -3315,7 +3315,7 @@
    2.199999E-02     S     -7.847427E+01                                                                                             
    2.249999E-02     S     -9.216285E+01                                                                                             
    2.299999E-02     S     -1.072010E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    90
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    90
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      22
@@ -3326,7 +3326,7 @@
    2.399999E-02     S     -1.163607E+02                                                                                             
    2.449999E-02     S     -1.089834E+02                                                                                             
    2.499999E-02     S     -9.853654E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    91
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    91
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      24
@@ -3380,7 +3380,7 @@
    2.199999E-02     S     -1.384491E+02                                                                                             
    2.249999E-02     S     -1.338699E+02                                                                                             
    2.299999E-02     S     -1.124320E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    92
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    92
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      24
@@ -3391,7 +3391,7 @@
    2.399999E-02     S     -6.764285E+01                                                                                             
    2.449999E-02     S     -6.777320E+01                                                                                             
    2.499999E-02     S     -8.485841E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    93
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    93
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      26
@@ -3445,7 +3445,7 @@
    2.199999E-02     S     -7.208267E+01                                                                                             
    2.249999E-02     S     -7.565134E+01                                                                                             
    2.299999E-02     S     -8.628249E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    94
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    94
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      26
@@ -3456,7 +3456,7 @@
    2.399999E-02     S     -1.199421E+02                                                                                             
    2.449999E-02     S     -1.306689E+02                                                                                             
    2.499999E-02     S     -1.286256E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    95
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    95
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      28
@@ -3510,7 +3510,7 @@
    2.199999E-02     S     -1.291691E+02                                                                                             
    2.249999E-02     S     -1.013955E+02                                                                                             
    2.299999E-02     S     -7.916584E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    96
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    96
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      28
@@ -3521,7 +3521,7 @@
    2.399999E-02     S     -6.813251E+01                                                                                             
    2.449999E-02     S     -7.651194E+01                                                                                             
    2.499999E-02     S     -8.873295E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    97
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    97
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      30
@@ -3575,7 +3575,7 @@
    2.199999E-02     S     -1.163932E+02                                                                                             
    2.249999E-02     S     -1.440603E+02                                                                                             
    2.299999E-02     S     -1.613001E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    98
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    98
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      30
@@ -3586,7 +3586,7 @@
    2.399999E-02     S     -1.462391E+02                                                                                             
    2.449999E-02     S     -1.184426E+02                                                                                             
    2.499999E-02     S     -8.851847E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    99
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    99
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      40
@@ -3640,7 +3640,7 @@
    2.199999E-02     S      1.121654E+02                                                                                             
    2.249999E-02     S      1.217802E+02                                                                                             
    2.299999E-02     S      1.263557E+02                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   100
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   100
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      40
@@ -3651,7 +3651,7 @@
    2.399999E-02     S      1.187395E+02                                                                                             
    2.449999E-02     S      1.082362E+02                                                                                             
    2.499999E-02     S      9.597374E+01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   101
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   101
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      50
@@ -3705,7 +3705,7 @@
    2.199999E-02     S      3.410091E-02                                                                                             
    2.249999E-02     S      6.509738E-02                                                                                             
    2.299999E-02     S      1.211549E-01                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   102
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   102
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =      50
@@ -3716,7 +3716,7 @@
    2.399999E-02     S      3.890812E-01                                                                                             
    2.449999E-02     S      6.714585E-01                                                                                             
    2.499999E-02     S      1.130033E+00                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   103
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   103
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     100
@@ -3770,7 +3770,7 @@
    2.199999E-02     S      2.246842E-41                                                                                             
    2.249999E-02     S      1.133636E-40                                                                                             
    2.299999E-02     S      5.601116E-40                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   104
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   104
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     100
@@ -3781,7 +3781,7 @@
    2.399999E-02     S      1.286378E-38                                                                                             
    2.449999E-02     S      5.984403E-38                                                                                             
    2.499999E-02     S      2.730881E-37                                                                                             
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   105
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   105
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     200
@@ -3835,7 +3835,7 @@
    2.199999E-02     S      0.0                                                                                                      
    2.249999E-02     S      0.0                                                                                                      
    2.299999E-02     S      0.0                                                                                                      
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   106
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   106
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     200
@@ -3846,7 +3846,7 @@
    2.399999E-02     S      0.0                                                                                                      
    2.449999E-02     S      0.0                                                                                                      
    2.499999E-02     S      0.0                                                                                                      
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   107
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   107
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     500
@@ -3900,7 +3900,7 @@
    2.199999E-02     S      0.0                                                                                                      
    2.249999E-02     S      0.0                                                                                                      
    2.299999E-02     S      0.0                                                                                                      
-1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   108
+1 TRANSIENT ANALYSIS OF A 1000 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   108
       NASTRAN DEMONSTRATION PROBLEM NO. D09-02-1A                                                                                   
 0     TRAVELING WAVE PROBLEM                                                                                                        
       POINT-ID =     500
@@ -3918,7 +3918,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TRANSIENT ANALYSIS OF A 1000 CELL STRING                           
- DATE: 12/27/16
- END TIME: 11: 5:56
+ DATE: 12/19/26
+ END TIME: 20:44:14
  TOTAL WALL CLOCK TIME      0 SEC.
  

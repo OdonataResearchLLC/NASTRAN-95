@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      APP   DISP                                                                      
      TIME  30                                                                        
      CEND                                                                            
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-28-1A                                                                                            
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                                                
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -109,7 +109,7 @@
                  45      $                                                                               
                  46      $        --------------------------------------                                 
                  47      $                                                                               
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-28-1A                                                                                            
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                                                
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -137,7 +137,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    29, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-28-1A                                                                                            
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                                                
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -176,7 +176,7 @@
 0*** USER INFORMATION MESSAGE -  GRID-POINT RESEQUENCING PROCESSOR BANDIT IS NOT USED DUE TO
      SMALL PROBLEM SIZE
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-28-1A                                                                                            
 
       REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                                                
@@ -206,7 +206,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION QUAD4    ELEMENTS (ELEMENT TYPE  64) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 2435, AT USER'S REQUEST, ALL POTENTIAL SINGULARITIES HAVE BEEN REMOVED BY THE
      APPLICATION OF SINGLE POINT CONSTRAINTS.  REFER TO PRINTOUT OF AUTOMATICALLY GENERATED SPC1 CARDS FOR DETAILS.
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-28-1A                                                                                            
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                                                
 
@@ -221,7 +221,7 @@
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -7.6380146E-15
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     2, EPSILON SUB E =   4.6450030E-10
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       EXTENSION                                                                                                                     
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                         SUBCASE 1              
  
@@ -242,7 +242,7 @@
             12      G      2.486371E-05  -1.501431E-07   8.112150E-18   8.451565E-20  -2.855712E-18   0.0                           
             13      G      2.986382E-05   1.499336E-07   1.101250E-17   1.004409E-19  -2.985302E-18   0.0                           
             14      G      2.986382E-05  -1.499336E-07   1.103208E-17   9.533790E-20  -2.984058E-18   0.0                           
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       OUT-OF-PLANE SHEAR                                                                                                            
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                         SUBCASE 2              
  
@@ -263,7 +263,7 @@
             12      G     -2.256928E-17   1.106962E-15   3.167124E-01  -2.247507E-04  -1.039986E-01   0.0                           
             13      G      4.464473E-17   1.441258E-15   4.221351E-01   5.391156E-05  -1.070726E-01   0.0                           
             14      G     -2.260016E-17   1.441244E-15   4.221345E-01  -5.407363E-05  -1.070654E-01   0.0                           
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       EXTENSION                                                                                                                     
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                         SUBCASE 1              
  
@@ -277,7 +277,7 @@
 0           4         5.00000E+00   2.03876E-03   6.83214E-07   3.17891E-09   0.00000E+00   0.00000E+00  -1.65827E-18   9.13937E-18
 0           5         5.00000E+00  -3.83854E-04  -1.01116E-06   0.00000E+00  -1.94026E-13  -7.57912E-16  -2.19296E-18   1.14089E-17
 0           6         5.00000E+00   5.65553E-01   1.55773E-07   0.00000E+00   3.97364E-10   9.47390E-17   1.31617E-18  -7.26755E-18
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       OUT-OF-PLANE SHEAR                                                                                                            
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                         SUBCASE 2              
  
@@ -291,7 +291,7 @@
 0           4        -6.10352E-06  -3.81470E-07  -1.49012E-09   7.50000E+00   5.43181E-02   7.34167E-04  -8.02099E+00   8.00446E+01
 0           5        -1.52588E-06   0.00000E+00   0.00000E+00   2.50000E+00  -1.73445E-01  -1.34425E-04  -9.92666E-01   4.15731E+01
 0           6         0.00000E+00   0.00000E+00   0.00000E+00   2.75000E+01   3.39351E+00  -1.85093E-03  -2.14368E+00   4.79180E+01
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       EXTENSION                                                                                                                     
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                         SUBCASE 1              
  
@@ -329,7 +329,7 @@
               3   5.00000E+01   5.65553E+00   1.55773E-06       0.000       1.48069E-17  -8.17600E-17     0.000    
               4   5.00000E+01   5.65553E+00   1.55773E-06       0.000       0.00000E+00  -0.00000E+00     0.000    
                                                                                                                           0.000
-1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       OUT-OF-PLANE SHEAR                                                                                                            
 0     REGULAR SHAPE ELEMENTS ( ISOTROPIC PROPERTIES)                                                         SUBCASE 2              
  
@@ -374,7 +374,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  COMP04 ***COSMIS*** QUAD4 4-NODE STRAIGHT BEAM TEST                
- DATE: 12/27/16
- END TIME: 13:22:16
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

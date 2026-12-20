@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+#
+
+set -u
+
+function usage {
+    echo ""
+    echo "USAGE: update <casedir>+"
+    echo ""
+    echo "  Mandatory argument"
+    echo "    casedir : Verification case or cases to update."
+    exit
+}
+
+if [[ $# -lt 1 ]]; then
+    echo usage
+    exit 1
+fi
+
+for casedir in "$@"; do
+    # Remove dashes, then convert to lower case
+    converted="${casedir//-/}"
+    converted="${converted,,}"
+
+    # Enter the directory (remembers where we started)
+    pushd "$casedir" > /dev/null || { echo "Cannot cd to '$casedir'" >&2; exit 1; }
+
+    # Remove existing output files
+    rm "${converted}.out"
+
+    # Execute the Nastran command
+    nastran "${converted}.inp"
+    status=$?
+
+    # Cleanup
+    if [[ $status -eq 0 ]]; then
+        rm -f "${converted}".{dic,log,nptp,plt,punch}
+        rm -f "${converted}".{ftn11,ftn15,ftn16}
+        rm -f fort.{15,16}
+    fi
+
+    # Return to the original directory
+    popd > /dev/null
+
+    # Stop at the first failure
+    if [[ $status -ne 0 ]]; then
+        echo "Command failed for '$casedir' (status $status); stopping." >&2
+        exit "$status"
+    fi
+done

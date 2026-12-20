@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      SOL   1,0                                                                       
      TIME  10                                                                        
      CEND                                                                            
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     5
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 0     RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -76,7 +76,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    48, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     6
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 0     RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -129,7 +129,7 @@
                    45-        SPC1    351     1       11      22                                              
                    46-        SPCADD  350     351     352                                                     
                    47-        SPOINT  23                                                                      
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     7
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 
       RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
@@ -139,7 +139,7 @@
                      COUNT        ---1--- +++2+++ ---3--- +++4+++ ---5--- +++6+++ ---7--- +++8+++ ---9--- +++10+++                  
                    48-        TEMPD   201     .0                                                              
                               ENDDATA
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     8
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 0     RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -191,7 +191,7 @@
       19  PRTMSG   PLOTX1// $                                                     
 
       20  LABEL    HP1 $                                                          
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     9
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 
       RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
@@ -245,7 +245,7 @@
                    HASET,OGPST/HLUSET/S,N,MPCF1/S,N,MPCF2/S,N,SINGLE/S,N,OMIT/    
                    S,N,REACT/S,N,NSKIP/S,N,HREPEAT/S,N,NOSET/S,N,NOL/S,N,NOA/     
                    C,Y,ASETOUT/C,Y,AUTOSPC $                                      
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    10
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 
       RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
@@ -300,7 +300,7 @@
       63  RBMG2    HKLL/HLLL $                                                    
 
       64  COND     HLBL7,REACT $                                                  
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    11
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 
       RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
@@ -355,7 +355,7 @@
                    *STATICS* $                                                    
 
       85  OFP      HOUGV1,HOPG1,HOQG1,HOEF1,,//S,N,CARDNO $                       
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    12
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 
       RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
@@ -402,7 +402,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    13
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 
       RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
@@ -418,7 +418,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION TRIARG   ELEMENTS (ELEMENT TYPE  36) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -9.5293695E-16
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    14
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 0     RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
  
@@ -429,7 +429,7 @@
              7      S      6.437527E+01   4.688614E+01   3.039657E+01   1.479833E+01   0.0            2.000835E+02                  
             13      S      1.724639E+02   1.473435E+02   1.242162E+02   1.028848E+02   8.299084E+01   6.437479E+01                  
             19      S      4.688606E+01   3.039655E+01   1.479832E+01   0.0            4.885000E+02                                 
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    15
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 0     RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
  
@@ -438,7 +438,7 @@
       POINT ID.   TYPE      ID   VALUE     ID+1 VALUE    ID+2 VALUE     ID+3 VALUE     ID+4 VALUE     ID+5 VALUE
             11      S     -9.065610E+01                                                                                             
             22      S     -9.065608E+01   1.813122E+02                                                                              
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    16
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 0     RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
  
@@ -447,7 +447,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
             14    HBDY        -2.885673E+02                                       1.813122E+02
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    17
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 0     RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
  
@@ -461,7 +461,7 @@
             11    TRAPRG      -1.648956E+02    -4.730225E-04                      1.648956E+02     4.730225E-04
             12    TRAPRG      -1.559823E+02    -7.629395E-05                      1.559823E+02     7.629395E-05
             13    TRAPRG      -1.479832E+02    -7.629395E-06                      1.479832E+02     7.629395E-06
-1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    18
+1 LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-12-2A                                                                                   
 0     RING ELEMENTS, FILM HEAT TRANSFER                                                                                             
  
@@ -481,7 +481,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  LINEAR STEADY STATE CONDUCTION THROUGH A WASHER                    
- DATE: 10/ 8/16
- END TIME: 18:58:37
+ DATE:  4/27/25
+ END TIME: 11:32: 0
  TOTAL WALL CLOCK TIME      0 SEC.
  

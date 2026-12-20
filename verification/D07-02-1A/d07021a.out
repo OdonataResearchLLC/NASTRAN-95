@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   7,3                                                                       
      TIME  100                                                                       
      CEND                                                                            
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 0     HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -77,7 +77,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   293, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 0     HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -130,7 +130,7 @@
                    45-        CFLUID4 4005    69      53      52      68                                      
                    46-        CFLUID4 4006    70      54      53      69                                      
                    47-        CFLUID4 4007    71      55      54      70                                      
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 
       HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
@@ -185,7 +185,7 @@
                    92-        CFLUID4 9007    151     135     134     150                                     
                    93-        CFLUID4 9008    152     136     135     151                                     
                    94-        CFLUID4 9009    153     137     136     152                                     
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 
       HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
@@ -240,7 +240,7 @@
                   139-        CQUAD1  7013    1       125     126     110     109                             
                   140-        CQUAD1  7014    1       126     127     111     110                             
                   141-        CQUAD1  7015    1       127     128     112     111                             
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 
       HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
@@ -295,7 +295,7 @@
                   186-        GRIDB   63                      24.0000         1               58              
                   187-        GRIDB   64                      30.0000         1               58              
                   188-        GRIDB   75                      .00             1               74              
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 
       HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
@@ -350,7 +350,7 @@
                   233-        RINGFL  1       1.00000         10.0000 2       2.00000         10.0000         
                   234-        RINGFL  3       3.00000         10.0000 4       4.00000         10.0000         
                   235-        RINGFL  5       5.00000         10.0000 6       6.00000         10.0000         
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 
       HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
@@ -405,7 +405,7 @@
                   280-        RINGFL  149     5.00000         1.00000 150     6.00000         1.00000         
                   281-        RINGFL  151     7.00000         1.00000 152     8.00000         1.00000         
                   282-        RINGFL  153     9.00000         1.00000 154     10.0000         1.00000         
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 
       HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
@@ -430,7 +430,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 
       HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
@@ -484,7 +484,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =   26     BBAR =   41
                                         C =   25     CBAR =    9
                                         R =   66
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 
       HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
@@ -519,7 +519,7 @@
                                         R =   66
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =   390)
      TIME ESTIMATE =        0 SECONDS
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 0     HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
  
@@ -538,7 +538,7 @@
 
 0                                       (* NO. OF ROOTS DESIRED WERE FOUND.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.7.3)
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 0     HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
  
@@ -551,7 +551,7 @@
                     2          1.000000E-01    1.017500E+01              7.744371E+00         3.4323        394                     
                     3          1.000000E-01    1.042500E+01              6.645852E+00         3.5820        394                     
                     4          1.000000E-01    1.067500E+01              0.0                  0.0                                   
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 0     HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
  
@@ -559,7 +559,7 @@
 0                ROOT     EXTRACTION                  EIGENVALUE                     FREQUENCY              DAMPING
                   NO.        ORDER             (REAL)           (IMAG)                (CYCLES)            COEFFICIENT
                       1           1         -1.371727E-16     1.002093E+01          1.594880E+00          2.737725E-17              
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 0     HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
       COMPLEX EIGENVALUE = -1.371727E-16,  1.002093E+01    (CYCLIC FREQUENCY =  1.594880E+00HZ)
@@ -597,7 +597,7 @@
                            1.644255E-15   0.0           -4.404255E-17   0.0            4.612603E-15   0.0                           
 0          155      G      7.085057E-02   0.0           -1.104535E-02   0.0            6.835061E-02   0.0                           
                            4.743426E-16   0.0           -3.481784E-17   0.0            1.411234E-14   0.0                           
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 0     HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
       COMPLEX EIGENVALUE = -1.371727E-16,  1.002093E+01    (CYCLIC FREQUENCY =  1.594880E+00HZ)
@@ -607,7 +607,7 @@
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
 0          171      G      0.0            0.0           -1.161377E-02   0.0            7.186808E-02   0.0                           
                            0.0            0.0           -3.248837E-17   0.0           -1.173242E-14   0.0                           
-1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER             / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D07-02-1A                                                                                   
 0     HARMONIC 3 USING 1/12 SYMMETRY.                                                                                               
       COMPLEX EIGENVALUE = -1.371727E-16,  1.002093E+01    (CYCLIC FREQUENCY =  1.594880E+00HZ)
@@ -630,7 +630,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  COMPLEX EIGENVALUE ANALYSIS OF A GAS FILLED THIN CYLINDER          
- DATE: 12/27/16
- END TIME: 10:53:23
+ DATE: 12/19/26
+ END TIME: 20:39:32
  TOTAL WALL CLOCK TIME      0 SEC.
  

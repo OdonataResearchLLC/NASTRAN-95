@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -61,7 +61,7 @@
      EXIT $                                                                          
      ENDALTER $                                                                      
      CEND                                                                            
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -74,7 +74,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    65, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -127,7 +127,7 @@
                    45-        GRID    25              0.      0.      4.                                      
                    46-        GRID    26              2.      0.      4.                                      
                    47-        GRID    27              2.      3.      4.                                      
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -154,7 +154,7 @@
                    64-        GRID    48              0.      3.      4.                                      
                    65-        MAT1    1       3.+7            .3                                              
                               ENDDATA
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -205,7 +205,7 @@
       20  PRTMSG   PLTSETX// $                                                    
 
       21  PARAM    //*MPY*/PLTFLG/1/1 $                                           
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -259,7 +259,7 @@
       40  COND     JMPKGG,NOKGGX $                                                
 
       41  EMA      GPECT,KDICT,KELM/KGGX $                                        
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -314,7 +314,7 @@
                    C,Y,ASETOUT/C,Y,AUTOSPC $                                      
 
       61  OFP      OGPST,,,,,//S,N,CARDNO $                                       
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -369,7 +369,7 @@
       83  COND     LBL7,REACT $                                                   
 
       84  RBMG3    LLL,KLR,KRR/DM $                                               
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -423,7 +423,7 @@
      104  PURGE    KDICT,KELM/REPEAT $                                            
 
      105  OFP      ONRGY1,OGPFB1,,,,//S,N,CARDNO $                                
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -477,7 +477,7 @@
      124  COND     LBLSORT1,PRTSORT2 $                                            
 
      125  OFP      OUGV2,OPG2,OQG2,OEF2,OES2,//S,N,CARDNO $                       
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -531,7 +531,7 @@
      146  OFP      OUGV1,OPG1,OQG1,OEF1,OES1,//S,N,CARDNO $                       
 
      147  OFP      OEF1L,OES1L,,,,//S,N,CARDNO $                                  
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -586,7 +586,7 @@
      169  PRTPARM  //-5/*STATICS* $                                               
 
      170  LABEL    FINIS $                                                        
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 
                                                                                                                                     
@@ -602,7 +602,7 @@
      173  COMPON   LBLINT01,SYS21 $                                               
 
      228  END      $                                                              
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 2,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -658,7 +658,7 @@
                                         NO. OF SEQGP CARDS GENERATED                  10
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 
@@ -696,7 +696,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION TETRA    ELEMENTS (ELEMENT TYPE  39) STARTING WITH ID        3
 0*** USER INFORMATION MESSAGE 3113,
      EMG MODULE PROCESSING DOUBLE PRECISION WEDGE    ELEMENTS (ELEMENT TYPE  40) STARTING WITH ID        2
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0      MATRIX KGGX     (GINO NAME 101 ) IS A D.P.REAL    240 COLUMN X    240 ROW SYMMETRC MATRIX.
@@ -746,7 +746,7 @@
    5.769231D+06 -3.846154D+06  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -5.128205D+06
    0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  1.666667D+07  0.000000D+00  0.000000D+00  0.000000D+00
   -5.769231D+06  3.846154D+06 -1.153846D+07
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -790,7 +790,7 @@
 0COLUMNS      28 THRU      30 ARE NULL.
 0COLUMN     31      ROWS     25 THRU     57     --------------------------------------------------
  
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -835,7 +835,7 @@
 0COLUMN     43      ROWS     25 THRU     57     --------------------------------------------------
  
   -9.807694D+07  1.923077D+07  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  3.525642D+07  3.846153D+06 -1.730769D+07
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -880,7 +880,7 @@
  
    4.551283D+07 -3.461539D+07 -2.596154D+07  0.000000D+00  0.000000D+00  0.000000D+00 -3.525642D+07  1.538462D+07 -4.326924D+07
    0.000000D+00  0.000000D+00  0.000000D+00 -2.756410D+07  1.923077D+07 -8.653849D+06  0.000000D+00  0.000000D+00  0.000000D+00
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -925,7 +925,7 @@
   -1.356838D+07  1.474359D+07  4.326924D+06  0.000000D+00  0.000000D+00  0.000000D+00  7.115386D+07 -2.564103D+07  7.211539D+06
    0.000000D+00  0.000000D+00  0.000000D+00 -5.470086D+07  1.089744D+07  1.442308D+06  0.000000D+00  0.000000D+00  0.000000D+00
    5.876069D+06  2.564103D+06 -4.326924D+06  0.000000D+00  0.000000D+00  0.000000D+00 -2.884616D+06 -3.205129D+06 -1.442308D+06
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -970,7 +970,7 @@
    0.000000D+00  0.000000D+00  0.000000D+00  7.585471D+06 -3.846154D+06  2.884616D+06  0.000000D+00  0.000000D+00  0.000000D+00
    2.403846D+07 -3.205129D+06  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -1.356838D+07  1.089744D+07 -2.884616D+06
    0.000000D+00  0.000000D+00  0.000000D+00 -7.585471D+06 -7.692308D+06  2.884616D+06
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1016,7 +1016,7 @@
    0.000000D+00  0.000000D+00  0.000000D+00  6.517095D+07 -3.205129D+06  7.211539D+06
 0COLUMN     92      ROWS     61 THRU     92     --------------------------------------------------
  
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1061,7 +1061,7 @@
 0COLUMN    104      ROWS     97 THRU    129     --------------------------------------------------
  
   -3.205129D+06 -2.884616D+06 -9.615388D+05  0.000000D+00  0.000000D+00  0.000000D+00 -2.564103D+07  4.711539D+07  4.807693D+06
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1108,7 +1108,7 @@
   -1.356838D+07  1.089744D+07 -2.884616D+06  0.000000D+00  0.000000D+00  0.000000D+00  5.876069D+06  6.410255D+05 -2.884616D+06
 0COLUMN    116      ROWS     97 THRU    141     --------------------------------------------------
  
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1154,7 +1154,7 @@
   -5.876069D+06  2.564103D+06 -7.211539D+06  0.000000D+00  0.000000D+00  0.000000D+00 -5.470086D+07  1.474359D+07  1.442308D+06
    0.000000D+00  0.000000D+00  0.000000D+00  1.517094D+07 -9.615386D+06 -7.211539D+06  0.000000D+00  0.000000D+00  0.000000D+00
   -2.094017D+07  6.410257D+06 -1.442308D+06  0.000000D+00  0.000000D+00  0.000000D+00 -1.517094D+07 -1.923077D+07  1.442308D+06
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1199,7 +1199,7 @@
 0COLUMN    139      ROWS    109 THRU    141     --------------------------------------------------
  
   -5.876069D+06  6.410255D+05 -7.211539D+06  0.000000D+00  0.000000D+00  0.000000D+00  5.876069D+06  2.564103D+06 -4.326924D+06
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1245,7 +1245,7 @@
 0COLUMNS     148 THRU     150 ARE NULL.
 0COLUMN    151      ROWS    145 THRU    183     --------------------------------------------------
  
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1292,7 +1292,7 @@
   -1.442308D+06  0.000000D+00 -1.153846D+07  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00
    0.000000D+00  0.000000D+00  0.000000D+00  7.211541D+05  7.211539D+06 -9.214747D+05  0.000000D+00  0.000000D+00  0.000000D+00
    1.442308D+06 -9.615388D+05 -1.009616D+07  0.000000D+00  0.000000D+00  0.000000D+00 -1.081731D+07 -4.807694D+05 -4.126603D+06
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1337,7 +1337,7 @@
   -6.650642D+06 -4.807694D+05  0.000000D+00  0.000000D+00  0.000000D+00 -1.923078D+06 -1.794872D+07 -9.615388D+05
 0COLUMN    171      ROWS    145 THRU    189     --------------------------------------------------
  
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1383,7 +1383,7 @@
   -9.615388D+05 -2.323719D+06 -7.211539D+06  0.000000D+00  0.000000D+00  0.000000D+00  0.000000D+00 -2.884616D+06 -9.615388D+05
    0.000000D+00  0.000000D+00  0.000000D+00  9.615388D+05  8.814108D+05 -4.807694D+05  0.000000D+00  0.000000D+00  0.000000D+00
    1.442308D+07 -6.650642D+06  4.807694D+05  0.000000D+00  0.000000D+00  0.000000D+00 -1.923078D+06 -1.794872D+07  9.615388D+05
-1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 WEDGE ELEMENT PROBLEM                                                 / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN TEST PROBLEM NO. T01-21-1A                                                                                            
 0                                                                                                                                   
 0    MATRIX  KGGX        CONTINUED                                                                                                  
@@ -1430,7 +1430,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  WEDGE ELEMENT PROBLEM                                              
- DATE: 12/27/16
- END TIME: 13: 3:47
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

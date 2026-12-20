@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -61,7 +61,7 @@
      EQUIV   G2,GEOM2/TRUE $                                                         
      ENDALTER $                                                                      
      CEND                                                                            
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -78,7 +78,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =     5, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -90,7 +90,7 @@
                     4-        +EIGC7  -.5     5.0     -.9     16.0    10.0    2       2                       
                     5-        PARAM   G       .10                                                             
                               ENDDATA
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -142,7 +142,7 @@
       16  PRTMSG   PLTSETX// $                                                    
 
       17  PARAM    //*MPY*/PLTFLG/1/1 $                                           
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 
                                                                                                                                     
@@ -196,7 +196,7 @@
       35  EMA      GPECT,KDICT,KELM/KGGX $                                        
 
       36  LABEL    LBLKGGX $                                                      
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 
                                                                                                                                     
@@ -250,7 +250,7 @@
       58  SMA3     GEI,KGGX/KGG/LUSET/NOGENL/NOSIMP $                             
 
       59  LABEL    LBL11 $                                                        
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 
                                                                                                                                     
@@ -305,7 +305,7 @@
       80  COND     LBLB,NOBGG $                                                   
 
       81  SMP2     USET,GO,BFF/BAA $                                              
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 
                                                                                                                                     
@@ -359,7 +359,7 @@
      100  PARAM    //*AND*/NOM2PP/NOABFL/NOM2DPP $                                
 
      101  PARAM    //*AND*/NOK2PP/NOFL  /NOK2DPP $                                
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 
                                                                                                                                     
@@ -413,7 +413,7 @@
 
      121  VDR      CASEXX,EQDYN,USETD,PHID,CLAMA,,/OPHID,/*CEIGN*/*DIRECT*/       
                    0/S,N,NOD/S,N,NOP/0 $                                          
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 
                                                                                                                                     
@@ -461,7 +461,7 @@
 
      143  END      $                                                              
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
 
@@ -512,7 +512,7 @@
      MINIMUM OPEN CORE NOT USED BY FEER  1956994 WORDS (     7827K BYTES).
 
 
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
  
@@ -530,7 +530,7 @@
 
 0                                       (* NORMAL TERMINATION              
                                          SEE NASTRAN U.M. VOL II, SECTION 2.7.3)
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
  
@@ -540,7 +540,7 @@
                       1           2         -6.291608E-01     6.283134E+00          9.999918E-01          2.002697E-01              
                       2           1         -9.427287E-01     1.257801E+01          2.001853E+00          1.499010E-01              
                       3           3         -1.256423E+00     1.887015E+01          3.003278E+00          1.331652E-01              
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
       COMPLEX EIGENVALUE = -6.291608E-01,  6.283134E+00    (CYCLIC FREQUENCY =  9.999918E-01HZ)
@@ -566,7 +566,7 @@
                           -1.072315E-07                                                                                             
 0          451      S      3.090167E-01                                                                                             
                            3.164662E-07                                                                                             
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
       COMPLEX EIGENVALUE = -9.427287E-01,  1.257801E+01    (CYCLIC FREQUENCY =  2.001853E+00HZ)
@@ -592,7 +592,7 @@
                            1.725220E-08                                                                                             
 0          451      S      5.877852E-01                                                                                             
                            2.228849E-08                                                                                             
-1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 COMPLEX EIGENVALUES OF A 500 CELL STRING                              / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D07-01-2A                                                                                   
 0                                                                                                                                   
       COMPLEX EIGENVALUE = -1.256423E+00,  1.887015E+01    (CYCLIC FREQUENCY =  3.003278E+00HZ)
@@ -625,7 +625,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  COMPLEX EIGENVALUES OF A 500 CELL STRING                           
- DATE: 12/27/16
- END TIME: 10:51: 5
+ DATE: 12/19/26
+ END TIME: 20:39:32
  TOTAL WALL CLOCK TIME      0 SEC.
  

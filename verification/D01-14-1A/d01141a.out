@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,0                                                                       
      TIME  5                                                                         
      CEND                                                                            
-1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     5
+1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-14-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -76,7 +76,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    33, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     6
+1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-14-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -119,7 +119,7 @@
 0*** USER INFORMATION MESSAGE -  GRID-POINT RESEQUENCING PROCESSOR BANDIT IS NOT USED DUE TO
      SMALL PROBLEM SIZE
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     7
+1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-14-1A                                                                                   
 
                                                                                                                                     
@@ -160,7 +160,7 @@
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK CSTM     MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     8
+1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-14-1A                                                                                   
 0     AXIAL LOAD                                                                                             SUBCASE 1              
  
@@ -174,7 +174,7 @@
              5      G      6.666667E-01   0.0            0.0            0.0            0.0            0.0                           
              6      G      8.333327E-01   0.0            0.0            0.0            0.0            0.0                           
              7      G      9.999993E-01   0.0            0.0            0.0            0.0            0.0                           
-1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     9
+1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-14-1A                                                                                   
 0     BENDING LOAD                                                                                           SUBCASE 2              
  
@@ -188,7 +188,7 @@
              5      G      0.0            7.466666E+01   0.0            0.0            0.0            3.200000E+01                  
              6      G      0.0            1.083333E+02   0.0            0.0            0.0            3.500000E+01                  
              7      G      0.0            1.440000E+02   0.0            0.0            0.0            3.600000E+01                  
-1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    10
+1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-14-1A                                                                                   
 0     AXIAL LOAD                                                                                             SUBCASE 1              
  
@@ -196,7 +196,7 @@
 0    ELEMENT         BEND-MOMENT END-A            BEND-MOMENT END-B                - SHEAR -               AXIAL
        ID.         PLANE 1       PLANE 2        PLANE 1       PLANE 2        PLANE 1       PLANE 2         FORCE         TORQUE
             6    -0.0           0.0            0.0           0.0           -0.0          -0.0            1.000000E+00  -0.0         
-1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    11
+1 STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-14-1A                                                                                   
 0     BENDING LOAD                                                                                           SUBCASE 2              
  
@@ -211,7 +211,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  STATIC ANALYSIS OF A BEAM USING GENERAL ELEMENTS                   
- DATE: 10/ 8/16
- END TIME: 20:23:42
+ DATE:  4/27/25
+ END TIME: 11:42:51
  TOTAL WALL CLOCK TIME      0 SEC.
  

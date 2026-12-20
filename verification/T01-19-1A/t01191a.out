@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -73,7 +73,7 @@
      TABPT   PROCOF,,,,// $                                                          
      ENDALTER $                                                                      
      CEND                                                                            
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -105,7 +105,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   108, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -158,7 +158,7 @@
                    45-        GRID    8               2.82842 2.82842                                         
                    46-        GRID    9               1.41421 1.41421 2.                                      
                    47-        GRID    10              0.      0.                      1                       
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 
                                                                                                                                     
@@ -213,7 +213,7 @@
                    92-        SPCFLD  5               17.5    25.     31.     210                             
                    93-        SPCFLD  5               25.     30.     32.     2       11      111             
                    94-        SPCFLD  5               41.     44.     53.     212                             
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 
                                                                                                                                     
@@ -236,7 +236,7 @@
                   107-        SPCFLD  100             10.     20.     30.     10      THRU    13              
                   108-        SPCFLD  100             10.     20.     30.     110     THRU    113             
                               ENDDATA
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -288,7 +288,7 @@
       19  PRTMSG   PLOTX1// $                                                     
 
       20  LABEL    HP1 $                                                          
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 
                                                                                                                                     
@@ -342,7 +342,7 @@
                    HASET,OGPST/HLUSET/S,N,MPCF1/S,N,MPCF2/S,N,SINGLE/S,N,OMIT/    
                    S,N,REACT/S,N,NSKIP/S,N,HREPEAT/S,N,NOSET/S,N,NOL/S,N,NOA/     
                    C,Y,ASETOUT/C,Y,AUTOSPC $                                      
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 
                                                                                                                                     
@@ -397,7 +397,7 @@
       63  RBMG2    HKLL/HLLL $                                                    
 
       64  COND     HLBL7,REACT $                                                  
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 
                                                                                                                                     
@@ -452,7 +452,7 @@
       81  PARAM    //*NOT*/HTEST/HREPEAT $                                        
 
       82  COND     ERROR2,HTEST $                                                 
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 
                                                                                                                                     
@@ -507,7 +507,7 @@
       97  LABEL    ERROR4 $                                                       
 
       98  PRTPARM  //-4/*HSTA* $                                                  
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 
                                                                                                                                     
@@ -521,7 +521,7 @@
      100  PURGE    DUMMY/MINUS1 $                                                 
 
      101  END      $                                                              
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -531,7 +531,7 @@
  *** USER POTENTIALLY FATAL MESSAGE  22,
                               POSSIBLE ERROR IN DMAP INSTRUCTION MAGBDY     INSTRUCTION NO.  67
      DATA BLOCK NAMED HEQEXIN  APPEARS AS INPUT BEFORE BEING DEFINED
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -621,7 +621,7 @@
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK HEQEXIN  MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -635,7 +635,7 @@
             25      S     -8.400000E+01   0.0           -1.602771E+02  -1.568052E+02                                                
            110      S      0.0           -1.803118E+02  -2.643117E+02  -8.399998E+01                                                
            210      S     -9.015587E+01  -2.223118E+02  -1.741559E+02  -4.199999E+01                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -649,7 +649,7 @@
             25      S     -7.972639E+01   0.0           -1.602771E+02  -1.568052E+02                                                
            110      S      0.0           -1.671576E+02  -2.580859E+02  -6.528661E+01                                                
            210      S     -7.473998E+01  -2.073717E+02  -1.616862E+02  -2.689331E+01                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -663,7 +663,7 @@
             25      S     -1.637264E+02   0.0           -3.205543E+02  -3.136104E+02                                                
            110      S      0.0           -3.474694E+02  -5.223976E+02  -1.492866E+02                                                
            210      S     -1.648958E+02  -4.296835E+02  -3.358421E+02  -6.889330E+01                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -677,7 +677,7 @@
             25      S     -8.186319E+01   0.0           -1.602771E+02  -1.568052E+02                                                
            110      S      0.0           -1.737347E+02  -2.611988E+02  -7.464330E+01                                                
            210      S     -8.244792E+01  -2.148418E+02  -1.679211E+02  -3.444665E+01                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -691,7 +691,7 @@
             25      S     -1.256972E+00   0.0           -2.876360E-01  -1.594545E+00                                                
            110      S      0.0           -8.759369E-02  -1.690579E+00  -1.217009E+00                                                
            210      S      8.366556E-02  -1.126326E+00  -1.206402E+00  -6.304914E-01                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -705,7 +705,7 @@
             25      S     -1.253651E+00   0.0           -2.846147E-01  -1.587854E+00                                                
            110      S      0.0           -8.631366E-02  -1.685932E+00  -1.214901E+00                                                
            210      S      8.181333E-02  -1.120497E+00  -1.203998E+00  -6.294569E-01                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -719,7 +719,7 @@
             25      S      2.341378E-02   0.0            5.141344E-02   5.421922E-02                                                
            110      S      0.0            4.194599E-02   6.114474E-02   1.281794E-02                                                
            210      S     -2.405571E-03   5.656438E-02   2.613910E-02   4.891117E-03                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -733,7 +733,7 @@
             25      S      0.0            0.0            0.0            0.0                                                         
            110      S      0.0           -8.485259E+01  -1.448526E+02  -5.999996E+01                                                
            210      S     -4.242628E+01  -1.148526E+02  -1.024263E+02  -2.999998E+01                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -747,7 +747,7 @@
             25      S     -1.946086E+04   3.920130E+04  -8.680740E+02  -3.833323E+04                                                
            110      S      2.151297E+04   6.486952E+03  -2.151297E+04  -6.486957E+03                                                
            210      S      5.599986E+04  -3.005203E+04  -5.599986E+04   3.005204E+04                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -761,7 +761,7 @@
             25      S     -1.678986E+04   3.920130E+04  -8.680759E+02  -3.833323E+04                                                
            110      S      9.433347E+03  -2.843848E+01  -3.238828E+04  -1.224247E+04                                                
            210      S      5.992823E+04  -1.560762E+04  -5.403566E+04   4.494089E+04                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -775,7 +775,7 @@
             25      S     -3.625072E+04   7.840261E+04  -1.736150E+03  -7.666647E+04                                                
            110      S      3.094631E+04   6.458514E+03  -5.390125E+04  -1.872943E+04                                                
            210      S      1.159281E+05  -4.565966E+04  -1.100355E+05   7.499293E+04                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -789,7 +789,7 @@
             25      S     -1.812536E+04   3.920130E+04  -8.680750E+02  -3.833323E+04                                                
            110      S      1.547316E+04   3.229257E+03  -2.695062E+04  -9.364715E+03                                                
            210      S      5.796404E+04  -2.282983E+04  -5.501776E+04   3.749646E+04                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -803,7 +803,7 @@
             25      S     -5.646142E+02   3.986355E+02   3.267263E+02  -7.253619E+02                                                
            110      S      2.683082E+02   4.090473E+02  -1.280367E+02  -1.079526E+02                                                
            210      S      9.983201E+02  -5.119836E+02  -7.484164E+02  -1.792863E+02                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -817,7 +817,7 @@
             25      S     -5.634706E+02   3.969626E+02   3.258087E+02  -7.227712E+02                                                
            110      S      2.670606E+02   4.065747E+02  -1.291658E+02  -1.083812E+02                                                
            210      S      9.944961E+02  -5.062684E+02  -7.469031E+02  -1.774130E+02                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -831,7 +831,7 @@
             25      S      5.493481E+00  -1.355480E+01  -7.014090E-01   1.425621E+01                                                
            110      S      5.990481E-02  -5.015969E-02   8.008190E+00   5.459590E+00                                                
            210      S     -2.904379E+01   1.582254E+01   6.229857E+00  -6.486140E+00                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -841,7 +841,7 @@
             10      S      4.060652E+04   1.939332E+04  -4.060652E+04  -1.939332E+04                                                
            110      S      1.353550E+04   6.464438E+03  -1.353551E+04  -6.464438E+03                                                
            210      S      3.999990E+04  -1.414214E+04  -3.999989E+04   1.414214E+04                                                
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -850,7 +850,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    QDMEM       -4.507807E+01    -4.200001E+01                      1.126952E+04     1.050000E+04
              3    QDMEM        4.200000E+01    -4.507807E+01                     -1.050000E+04     1.126952E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -858,7 +858,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    QUAD1        4.507806E+01    -4.200000E+01                     -1.126952E+04     1.050000E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -866,7 +866,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              4    QUAD2        4.507806E+01     4.200000E+01                     -1.126952E+04    -1.050000E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -874,7 +874,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              5    TRIA1        4.006938E+01    -3.833334E+01                     -1.001735E+04     9.583335E+03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -883,7 +883,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              6    TRIA2        5.543909E+01    -1.227642E+00                     -1.385977E+04     3.069105E+02
              7    TRIA2        1.227501E+00     5.543909E+01                     -3.068752E+02    -1.385977E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -891,7 +891,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              8    TRMEM       -4.006938E+01    -3.833333E+01                      1.001735E+04     9.583333E+03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -900,7 +900,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    QDMEM       -4.507806E+01    -4.200000E+01                      1.126951E+04     1.050000E+04
              3    QDMEM        4.200000E+01    -4.507806E+01                     -1.050000E+04     1.126952E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    40
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    40
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -908,7 +908,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    QUAD1        4.507806E+01    -4.200000E+01                     -1.126952E+04     1.050000E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    41
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    41
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -916,7 +916,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              4    QUAD2        4.507806E+01     4.200001E+01                     -1.126952E+04    -1.050000E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    42
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    42
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -924,7 +924,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              5    TRIA1        4.006938E+01    -3.833333E+01                     -1.001735E+04     9.583333E+03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    43
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    43
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -933,7 +933,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              6    TRIA2        5.543909E+01    -1.227638E+00                     -1.385977E+04     3.069095E+02
              7    TRIA2        1.227501E+00     5.543909E+01                     -3.068752E+02    -1.385977E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    44
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    44
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -941,7 +941,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              8    TRMEM       -4.006938E+01    -3.833332E+01                      1.001735E+04     9.583331E+03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    45
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    45
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -950,7 +950,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    QDMEM       -9.015613E+01    -8.400001E+01                      2.253903E+04     2.100000E+04
              3    QDMEM        8.400000E+01    -9.015613E+01                     -2.100000E+04     2.253903E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    46
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    46
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -958,7 +958,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    QUAD1        9.015613E+01    -8.400000E+01                     -2.253903E+04     2.100000E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    47
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    47
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -966,7 +966,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              4    QUAD2        9.015613E+01     8.400000E+01                     -2.253903E+04    -2.100000E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    48
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    48
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -974,7 +974,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              5    TRIA1        8.013877E+01    -7.666667E+01                     -2.003469E+04     1.916667E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    49
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    49
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -983,7 +983,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              6    TRIA2        1.108782E+02    -2.455292E+00                     -2.771954E+04     6.138229E+02
              7    TRIA2        2.455009E+00     1.108782E+02                     -6.137524E+02    -2.771954E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    50
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    50
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -991,7 +991,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              8    TRMEM       -8.013877E+01    -7.666666E+01                      2.003469E+04     1.916666E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    51
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    51
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1000,7 +1000,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    QDMEM       -4.507806E+01    -4.200000E+01                      1.126952E+04     1.050000E+04
              3    QDMEM        4.199999E+01    -4.507806E+01                     -1.050000E+04     1.126952E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    52
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    52
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1008,7 +1008,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    QUAD1        4.507806E+01    -4.200000E+01                     -1.126952E+04     1.050000E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    53
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    53
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1016,7 +1016,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              4    QUAD2        4.507806E+01     4.200000E+01                     -1.126952E+04    -1.050000E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    54
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    54
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1024,7 +1024,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              5    TRIA1        4.006938E+01    -3.833333E+01                     -1.001735E+04     9.583333E+03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    55
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    55
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1033,7 +1033,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              6    TRIA2        5.543909E+01    -1.227638E+00                     -1.385977E+04     3.069095E+02
              7    TRIA2        1.227501E+00     5.543909E+01                     -3.068752E+02    -1.385977E+04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    56
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    56
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1041,7 +1041,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              8    TRMEM       -4.006938E+01    -3.833332E+01                      1.001735E+04     9.583331E+03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    57
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    57
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1050,7 +1050,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    QDMEM       -1.123791E-01    -6.592081E-01                      2.809479E+01     1.648020E+02
              3    QDMEM        6.592080E-01    -1.123792E-01                     -1.648020E+02     2.809479E+01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    58
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    58
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1058,7 +1058,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    QUAD1        1.123792E-01    -6.592081E-01                     -2.809479E+01     1.648020E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    59
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    59
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1066,7 +1066,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              4    QUAD2        1.123791E-01     6.592081E-01                     -2.809479E+01    -1.648020E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    60
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    60
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1074,7 +1074,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              5    TRIA1        7.190918E-02    -7.253638E-01                     -1.797729E+01     1.813409E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    61
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    61
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1083,7 +1083,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              6    TRIA2        5.637577E-01     4.620614E-01                     -1.409394E+02    -1.155154E+02
              7    TRIA2       -4.620629E-01     5.637565E-01                      1.155157E+02    -1.409391E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    62
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    62
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1091,7 +1091,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              8    TRMEM       -7.190918E-02    -7.253638E-01                      1.797729E+01     1.813409E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    63
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    63
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1100,7 +1100,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    QDMEM       -1.113596E-01    -6.575208E-01                      2.783990E+01     1.643802E+02
              3    QDMEM        6.575207E-01    -1.113596E-01                     -1.643802E+02     2.783991E+01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    64
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    64
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1108,7 +1108,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    QUAD1        1.113596E-01    -6.575207E-01                     -2.783989E+01     1.643802E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    65
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    65
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1116,7 +1116,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              4    QUAD2        1.113596E-01     6.575208E-01                     -2.783991E+01    -1.643802E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    66
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    66
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1124,7 +1124,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              5    TRIA1        7.115387E-02    -7.227731E-01                     -1.778847E+01     1.806933E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    67
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    67
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1133,7 +1133,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              6    TRIA2        5.613917E-01     4.607636E-01                     -1.403479E+02    -1.151909E+02
              7    TRIA2       -4.607651E-01     5.613905E-01                      1.151913E+02    -1.403476E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    68
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    68
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1141,7 +1141,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              8    TRMEM       -7.115387E-02    -7.227731E-01                      1.778847E+01     1.806933E+02
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    69
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    69
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1150,7 +1150,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    QDMEM        1.222538E-02     1.210966E-02                     -3.056344E+00    -3.027415E+00
              3    QDMEM       -1.210966E-02     1.222538E-02                      3.027415E+00    -3.056344E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    70
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    70
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1158,7 +1158,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    QUAD1       -1.222537E-02     1.210966E-02                      3.056344E+00    -3.027415E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    71
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    71
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1166,7 +1166,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              4    QUAD2       -1.222538E-02    -1.210966E-02                      3.056344E+00     3.027415E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    72
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    72
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1174,7 +1174,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              5    TRIA1       -1.285339E-02     1.425625E-02                      3.213349E+00    -3.564062E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    73
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    73
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1183,7 +1183,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              6    TRIA2       -1.916941E-02    -9.919442E-04                      4.792353E+00     2.479860E-01
              7    TRIA2        9.919908E-04    -1.916941E-02                     -2.479977E-01     4.792352E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    74
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    74
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1191,7 +1191,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              8    TRMEM        1.285339E-02     1.425625E-02                     -3.213349E+00    -3.564061E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    75
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    75
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1200,7 +1200,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              1    QDMEM       -2.121320E+01    -3.000000E+01                      5.303300E+03     7.500000E+03
              3    QDMEM        0.000000E+00     0.000000E+00                     -0.000000E+00    -0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    76
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    76
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1208,7 +1208,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              2    QUAD1        0.000000E+00     0.000000E+00                     -0.000000E+00    -0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    77
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    77
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1216,7 +1216,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              4    QUAD2        0.000000E+00     0.000000E+00                     -0.000000E+00    -0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    78
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    78
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1224,7 +1224,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              5    TRIA1        0.000000E+00     0.000000E+00                     -0.000000E+00    -0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    79
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    79
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1233,7 +1233,7 @@
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              6    TRIA2        0.000000E+00     0.000000E+00                     -0.000000E+00    -0.000000E+00
              7    TRIA2        0.000000E+00     0.000000E+00                     -0.000000E+00    -0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    80
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    80
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1241,7 +1241,7 @@
  
     ELEMENT-ID   EL-TYPE        X-GRADIENT       Y-GRADIENT       Z-GRADIENT        X-FLUX           Y-FLUX           Z-FLUX
              8    TRMEM        0.000000E+00     0.000000E+00                     -0.000000E+00    -0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    81
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    81
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -1251,7 +1251,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              1    QDMEM       -3.187501E+01    -3.187501E+01    -4.200001E+01     6.562480E+02     6.562520E+02    -1.953125E-03
              3    QDMEM       -3.187501E+01    -3.187501E+01    -4.200000E+01     6.562476E+02     6.562524E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    82
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    82
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -1260,7 +1260,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              2    QUAD1       -3.187500E+01    -3.187500E+01    -4.200000E+01     6.562490E+02     6.562510E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    83
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    83
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -1269,7 +1269,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              4    QUAD2       -3.187500E+01    -3.187500E+01    -4.200000E+01     6.562510E+02    -6.562490E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    84
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    84
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -1278,7 +1278,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              5    TRIA1       -2.833333E+01    -2.833333E+01    -3.833334E+01     7.500005E+02     7.499995E+02    -1.953125E-03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    85
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    85
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -1288,7 +1288,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              6    TRIA2       -2.833333E+01    -2.833333E+01    -3.833333E+01    -7.499995E+02     7.500005E+02     0.000000E+00
              7    TRIA2       -2.833333E+01    -2.833333E+01    -3.833333E+01    -7.500000E+02     7.500000E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    86
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    86
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 1              
  
@@ -1297,7 +1297,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              8    TRMEM       -2.833333E+01    -2.833333E+01    -3.833333E+01    -7.499995E+02     7.500005E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    87
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    87
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -1307,7 +1307,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              1    QDMEM       -2.625002E+00     2.624998E+00    -3.814697E-06     6.562495E+02     6.562505E+02    -9.536743E-04
              3    QDMEM       -2.625008E+00     2.624992E+00     0.000000E+00     6.562481E+02     6.562519E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    88
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    88
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -1316,7 +1316,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              2    QUAD1       -2.625004E+00     2.624996E+00    -3.814697E-06     6.562490E+02     6.562510E+02    -9.536743E-04
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    89
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    89
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -1325,7 +1325,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              4    QUAD2       -2.625004E+00     2.624996E+00    -7.629395E-06     6.562510E+02    -6.562490E+02    -1.907349E-03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    90
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    90
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -1334,7 +1334,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              5    TRIA1       -2.999996E+00     3.000004E+00     0.000000E+00     7.500010E+02     7.499990E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    91
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    91
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -1344,7 +1344,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              6    TRIA2       -2.999996E+00     3.000004E+00    -3.814697E-06    -7.499990E+02     7.500010E+02    -9.536743E-04
              7    TRIA2       -2.999998E+00     3.000002E+00     0.000000E+00    -7.499995E+02     7.500005E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    92
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    92
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 2              
  
@@ -1353,7 +1353,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              8    TRMEM       -2.999996E+00     3.000004E+00     7.629395E-06    -7.499990E+02     7.500010E+02     1.907349E-03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    93
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    93
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -1363,7 +1363,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              1    QDMEM       -3.450001E+01    -2.925001E+01    -4.200001E+01     1.312498E+03     1.312502E+03    -1.953125E-03
              3    QDMEM       -3.450002E+01    -2.925002E+01    -4.200000E+01     1.312496E+03     1.312504E+03     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    94
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    94
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -1372,7 +1372,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              2    QUAD1       -3.450001E+01    -2.925001E+01    -4.200000E+01     1.312498E+03     1.312502E+03     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    95
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    95
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -1381,7 +1381,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              4    QUAD2       -3.450001E+01    -2.925001E+01    -4.200000E+01     1.312502E+03    -1.312498E+03     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    96
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    96
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -1390,7 +1390,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              5    TRIA1       -3.133333E+01    -2.533333E+01    -3.833334E+01     1.500000E+03     1.500000E+03    -1.953125E-03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    97
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    97
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -1400,7 +1400,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              6    TRIA2       -3.133333E+01    -2.533333E+01    -3.833332E+01    -1.500000E+03     1.500000E+03     1.953125E-03
              7    TRIA2       -3.133333E+01    -2.533333E+01    -3.833333E+01    -1.500000E+03     1.500000E+03     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    98
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    98
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 3              
  
@@ -1409,7 +1409,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              8    TRMEM       -3.133333E+01    -2.533333E+01    -3.833332E+01    -1.500000E+03     1.500000E+03     1.953125E-03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    99
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    99
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1419,7 +1419,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              1    QDMEM       -1.725000E+01    -1.462500E+01    -2.100000E+01     6.562490E+02     6.562510E+02     0.000000E+00
              3    QDMEM       -1.725001E+01    -1.462501E+01    -2.099999E+01     6.562480E+02     6.562520E+02     1.953125E-03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   100
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   100
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1428,7 +1428,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              2    QUAD1       -1.725000E+01    -1.462500E+01    -2.100000E+01     6.562490E+02     6.562510E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   101
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   101
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1437,7 +1437,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              4    QUAD2       -1.725000E+01    -1.462500E+01    -2.100000E+01     6.562510E+02    -6.562490E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   102
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   102
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1446,7 +1446,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              5    TRIA1       -1.566666E+01    -1.266666E+01    -1.916667E+01     7.500007E+02     7.499993E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   103
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   103
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1456,7 +1456,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              6    TRIA2       -1.566666E+01    -1.266666E+01    -1.916667E+01    -7.499993E+02     7.500007E+02    -9.765625E-04
              7    TRIA2       -1.566667E+01    -1.266667E+01    -1.916667E+01    -7.499998E+02     7.500002E+02     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   104
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   104
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCOM  4              
  
@@ -1465,7 +1465,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              8    TRMEM       -1.566666E+01    -1.266666E+01    -1.916666E+01    -7.499993E+02     7.500007E+02     1.953125E-03
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   105
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   105
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1475,7 +1475,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              1    QDMEM       -6.715304E-02     2.720498E-02    -1.488525E-02     6.801246E+00     1.678826E+01    -3.721312E+00
              3    QDMEM       -6.715306E-02     2.720497E-02    -1.488519E-02     6.801242E+00     1.678827E+01    -3.721297E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   106
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   106
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1484,7 +1484,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              2    QUAD1       -6.715305E-02     2.720498E-02    -1.488525E-02     6.801244E+00     1.678826E+01    -3.721312E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   107
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   107
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1493,7 +1493,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              4    QUAD2       -6.715304E-02     2.720498E-02    -1.488525E-02     1.678826E+01    -6.801246E+00    -3.721312E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   108
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   108
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1502,7 +1502,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              5    TRIA1       -4.148611E-02     3.028449E-02    -2.495229E-02     7.571124E+00     1.037153E+01    -6.238073E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   109
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   109
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1512,7 +1512,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              6    TRIA2       -4.148609E-02     3.028451E-02    -2.495223E-02    -1.037152E+01     7.571127E+00    -6.238058E+00
              7    TRIA2       -4.148608E-02     3.028452E-02    -2.495223E-02    -1.037152E+01     7.571131E+00    -6.238058E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   110
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   110
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 5              
  
@@ -1521,7 +1521,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              8    TRMEM       -4.148611E-02     3.028449E-02    -2.495229E-02    -1.037153E+01     7.571124E+00    -6.238073E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   111
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   111
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1531,7 +1531,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              1    QDMEM       -6.646805E-02     2.697241E-02    -1.485234E-02     6.743102E+00     1.661701E+01    -3.713086E+00
              3    QDMEM       -6.646807E-02     2.697239E-02    -1.485229E-02     6.743098E+00     1.661702E+01    -3.713071E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   112
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   112
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1540,7 +1540,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              2    QUAD1       -6.646802E-02     2.697244E-02    -1.485229E-02     6.743111E+00     1.661700E+01    -3.713071E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   113
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   113
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1549,7 +1549,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              4    QUAD2       -6.646806E-02     2.697240E-02    -1.485234E-02     1.661702E+01    -6.743100E+00    -3.713086E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   114
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   114
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1558,7 +1558,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              5    TRIA1       -4.098652E-02     3.001150E-02    -2.461004E-02     7.502874E+00     1.024663E+01    -6.152511E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   115
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   115
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1568,7 +1568,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              6    TRIA2       -4.098652E-02     3.001150E-02    -2.460998E-02    -1.024663E+01     7.502874E+00    -6.152496E+00
              7    TRIA2       -4.098650E-02     3.001151E-02    -2.460998E-02    -1.024663E+01     7.502878E+00    -6.152496E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   116
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   116
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 6              
  
@@ -1577,7 +1577,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              8    TRMEM       -4.098652E-02     3.001150E-02    -2.461004E-02    -1.024663E+01     7.502874E+00    -6.152511E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   117
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   117
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1587,7 +1587,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              1    QDMEM        6.058245E-03    -7.906745E-03    -3.284845E-03    -1.976686E+00    -1.514561E+00    -8.212112E-01
              3    QDMEM        6.058245E-03    -7.906745E-03    -3.284846E-03    -1.976686E+00    -1.514561E+00    -8.212114E-01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   118
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   118
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1596,7 +1596,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              2    QUAD1        6.058243E-03    -7.906747E-03    -3.284845E-03    -1.976687E+00    -1.514561E+00    -8.212112E-01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   119
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   119
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1605,7 +1605,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              4    QUAD2        6.058244E-03    -7.906746E-03    -3.284845E-03    -1.514561E+00     1.976686E+00    -8.212112E-01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   120
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   120
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1614,7 +1614,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              5    TRIA1        9.858947E-03    -9.752034E-03    -1.652496E-03    -2.438009E+00    -2.464737E+00    -4.131240E-01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   121
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   121
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1624,7 +1624,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              6    TRIA2        9.858945E-03    -9.752036E-03    -1.652497E-03     2.464736E+00    -2.438009E+00    -4.131242E-01
              7    TRIA2        9.858947E-03    -9.752034E-03    -1.652497E-03     2.464737E+00    -2.438009E+00    -4.131242E-01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   122
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   122
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 7              
  
@@ -1633,7 +1633,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              8    TRMEM        9.858947E-03    -9.752034E-03    -1.652499E-03     2.464737E+00    -2.438009E+00    -4.131247E-01
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   123
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   123
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1643,7 +1643,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              1    QDMEM       -4.999997E+00     5.000003E+00     0.000000E+00     1.250001E+03     1.249999E+03     0.000000E+00
              3    QDMEM        0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   124
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   124
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1652,7 +1652,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              2    QUAD1        0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   125
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   125
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1661,7 +1661,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              4    QUAD2        0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   126
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   126
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1670,7 +1670,7 @@
  
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              5    TRIA1        0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   127
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   127
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1680,7 +1680,7 @@
     ELEMENT-ID   EL-TYPE         X-FIELD          Y-FIELD          Z-FIELD        X-INDUCTION      Y-INDUCTION      Z-INDUCTION
              6    TRIA2        0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00
              7    TRIA2        0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00     0.000000E+00
-1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE   128
+1 ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE   128
       NASTRAN TEST PROBLEM NO. T01-19-1A                                                                                            
 0                                                                                                            SUBCASE 100            
  
@@ -1697,7 +1697,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  ELECTRIC AND MAGNETOSTATICS PROBLEM USING 2-D ELEMENTS             
- DATE: 12/27/16
- END TIME: 12:59: 7
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   3,0                                                                       
      TIME  60                                                                        
      CEND                                                                            
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -72,7 +72,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   115, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -125,7 +125,7 @@
                    45-        GRID    10              .625    0.0     0.0                                     
                    46-        GRID    11              1.25    0.0     0.0                                     
                    47-        GRID    12              1.25    .625    0.0                                     
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 
                                                                                                                                     
@@ -180,7 +180,7 @@
                    92-        +TP6                                                                            
                    93-        PTRPLT1 11      4       1.0E-10         4.3877-5                        +TP7    
                    94-        +TP7                                                                            
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 
                                                                                                                                     
@@ -210,7 +210,7 @@
                   114-        +TP17                                                                           
                   115-        SPC1    2       345     1       2       3       4       5                       
                               ENDDATA
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -257,7 +257,7 @@
                                         NO. OF SEQGP CARDS GENERATED                  12
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 0                                                                                                                                   
 
@@ -283,7 +283,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION TRPLT1   ELEMENTS (ELEMENT TYPE  74) STARTING WITH ID        1
                         0 ROOTS BELOW   1.579137E+08
                         1 ROOTS BELOW   2.960192E+09
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 0                                                                                                                                   
  
@@ -307,7 +307,7 @@
 
 0                                       (* 1 OR MORE ROOT OUTSIDE FR.RANGE.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 0                                                                                                                                   
  
@@ -327,7 +327,7 @@
                                      ****************************************************************
 
         1         1        2.957193E+09        5.438008E+04        8.654858E+03        1.943292E-09        5.746690E+00             
-1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D03-07-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.295719E+10    (CYCLIC FREQUENCY =  8.654858E+03 HZ)
@@ -387,7 +387,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  VIBRATIONS OF A LINEARLY TAPERED CANTILEVER PLATE                  
- DATE: 12/27/16
- END TIME: 10:25:52
+ DATE: 12/19/26
+ END TIME: 19:28:52
  TOTAL WALL CLOCK TIME      0 SEC.
  

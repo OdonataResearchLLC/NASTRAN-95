@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,0                                                                       
      TIME  15                                                                        
      CEND                                                                            
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     5
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -77,7 +77,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    57, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     6
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -130,7 +130,7 @@
                    45-        +SPC-A2 17      18      21      22      23      24      7       8       +SPC-B2 
                    46-        +SPC-B2 9       10      15      16      19      20      27      28      +SPC-C2 
                    47-        +SPC-C2 29      30                                                              
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     7
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 
                                                                                                                                     
@@ -149,7 +149,7 @@
                    56-        TEMP    90      32      100.0   31      100.0   30      100.0                   
                    57-        TEMPD   90      .0                                                              
                               ENDDATA
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     8
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -207,7 +207,7 @@
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   2.2671276E-14
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     2, EPSILON SUB E =   4.9858604E-15
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE     9
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0     PRESSURE LOAD                                                                                          SUBCASE  1             
  
@@ -246,7 +246,7 @@
             30      G      6.050779E-06   0.0            0.0            0.0            0.0            0.0                           
             31      G      6.047971E-06   8.276606E-09   0.0            0.0            0.0            0.0                           
             32      G      6.047975E-06  -8.281077E-09   0.0            0.0            0.0            0.0                           
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    10
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0     THERMAL  LOAD                                                                                          SUBCASE  2             
  
@@ -285,7 +285,7 @@
             30      G      3.444288E-03   0.0            0.0            0.0            0.0            0.0                           
             31      G      3.446012E-03   2.039085E-06   0.0            0.0            0.0            0.0                           
             32      G      3.446012E-03  -2.039559E-06   0.0            0.0            0.0            0.0                           
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    11
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0     PRESSURE LOAD                                                                                          SUBCASE  1             
  
@@ -325,7 +325,7 @@
 0      10        7  X  5.874769E+00  XY -1.502334E+01  A  3.624067E+01  LX  0.44 0.90 0.0   -1.502918E+01   1.577386E+01            
                 27  Y  2.880795E+01  YZ  0.0           B -1.557940E+00  LY -0.90 0.44 0.0                                           
                     Z  1.040482E+01  ZX  0.0           C  1.040482E+01  LZ  0.0 -0.0  1.00                                          
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    12
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0     PRESSURE LOAD                                                                                          SUBCASE  1             
  
@@ -362,7 +362,7 @@
 0      10        0  X -1.747660E+00  XY -9.958098E+00  A  3.973084E+01  LX  0.23 0.97 0.0   -1.542340E+01   1.822120E+01            
              CENTER Y  3.734011E+01  YZ  0.0           B -4.138386E+00  LY -0.97 0.23 0.0                                           
                     Z  1.067774E+01  ZX  0.0           C  1.067775E+01  LZ  0.0 -0.0  1.00                                          
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    13
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0     THERMAL  LOAD                                                                                          SUBCASE  2             
  
@@ -395,14 +395,14 @@
                     Z -5.811288E+04  ZX  0.0           C -3.674298E+04  LZ  0.0  1.00 0.0                                           
 0      10        1  X -3.541281E+03  XY  3.426451E+02  A -3.537927E+03  LX  1.00 0.0  0.01   3.338212E+04   2.257163E+04            
                 21  Y -3.849213E+04  YZ  0.0           B -5.811293E+04  LY  0.01-0.0 -1.00                                          
-                    Z -5.811294E+04  ZX  0.0           C -3.849549E+04  LZ  0.0  1.00 0.0                                           
+                    Z -5.811294E+04  ZX  0.0           C -3.849550E+04  LZ  0.0  1.00 0.0                                           
 0      10        4  X  1.002236E+03  XY -2.316260E+02  A  3.121971E+04  LX  0.01 1.00 0.0   -1.375729E+04   1.277778E+04            
                 24  Y  3.121793E+04  YZ  0.0           B  1.000461E+03  LY -1.00 0.01 0.0                                           
                     Z  9.051707E+03  ZX  0.0           C  9.051707E+03  LZ  0.0 -0.0  1.00                                          
 0      10        7  X  7.042712E+03  XY -1.208634E+04  A  3.121982E+04  LX  0.45 0.89 0.0   -1.375743E+04   1.277776E+04            
                 27  Y  2.517775E+04  YZ  0.0           B  1.000652E+03  LY -0.89 0.45 0.0                                           
                     Z  9.051811E+03  ZX  0.0           C  9.051810E+03  LZ  0.0 -0.0  1.00                                          
-1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / OCT  8, 16 / PAGE    14
+1 LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS              / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-13-3A                                                                                   
 0     THERMAL  LOAD                                                                                          SUBCASE  2             
  
@@ -446,7 +446,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  LOADS ON A LONG PIPE USING CUBIC  ISOPARAMETRIC ELEMENTS           
- DATE: 10/ 8/16
- END TIME: 20:19:22
+ DATE:  4/27/25
+ END TIME: 11:41: 6
  TOTAL WALL CLOCK TIME      0 SEC.
  

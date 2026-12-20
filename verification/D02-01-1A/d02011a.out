@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      APP   DISPLACEMENT                                                              
      SOL   2,1                                                                       
      CEND                                                                            
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     5
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -77,7 +77,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    86, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     6
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -130,7 +130,7 @@
                    45-        +B22                    -1.0    .0      .0      -1.0    .0      .0              
                    46-        CBAR    23              23      24                              1       +B23    
                    47-        +B23                    -1.0    .0      .0      -1.0    .0      .0              
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     7
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 
       CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
@@ -178,7 +178,7 @@
                    85-        RFORCE  2       25      2       .159155 .0      .0      1.0                     
                    86-        SUPORT  1       2       1       1       13      2                               
                               ENDDATA
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     8
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -234,7 +234,7 @@
 
 0*** USER INFORMATION MESSAGE 3113,
      EMG MODULE PROCESSING DOUBLE PRECISION BAR      ELEMENTS (ELEMENT TYPE  34) STARTING WITH ID        1
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     9
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
  
@@ -282,7 +282,7 @@
                                       *  0.000000000D+00  1.000000000D+00  0.000000000D+00  *
                                       *  0.000000000D+00  0.000000000D+00  1.000000000D+00  *
                                       ***                                                 ***
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    10
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 
       CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
@@ -294,7 +294,7 @@
      FOR SUBCASE NUMBER     0, EPSILON SUB E =   6.9275717E-16
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   1.2960218E-15
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    11
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
  
@@ -326,7 +326,7 @@
             23      G     -3.096606E-02  -3.055954E-01   0.0            0.0            0.0           -3.581496E-02                  
             24      G     -9.236000E-03  -1.527956E-01   0.0            0.0            0.0           -1.994708E-02                  
             25      G      0.0            0.0            0.0            0.0            0.0            0.0                           
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    12
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
  
@@ -357,7 +357,7 @@
             22      G      1.305262E+04   0.0            0.0            0.0            0.0            0.0                           
             23      G      1.305263E+04   6.223975E-04   0.0            0.0            0.0            0.0                           
             24      G      1.305263E+04   3.111989E-04   0.0            0.0            0.0            0.0                           
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    13
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
  
@@ -366,7 +366,7 @@
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
              1      G      9.999944E+01  -3.029712E-03   0.0            0.0            0.0            0.0                           
             13      G      0.0            3.331374E-03   0.0            0.0            0.0            0.0                           
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    14
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
  
@@ -381,7 +381,7 @@
            18     1.033936E+02  0.0            9.175837E+01  0.0            4.457031E+00 -0.0            5.002794E+04  -0.0         
            19     9.175867E+01  0.0            6.311644E+01  0.0            1.097183E+01 -0.0            5.002173E+04  -0.0         
            24    -7.235044E+01  0.0           -8.047080E+01  0.0            3.110624E+00 -0.0            4.999234E+04  -0.0         
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    15
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
  
@@ -418,7 +418,7 @@
              1.725673E+00  -1.725673E+00   0.0            0.0                           5.174992E+01   4.829858E+01                 
 0     15     1.726269E+00  -1.726269E+00   0.0            0.0            5.003051E+01   5.175678E+01   4.830424E+01  8.1E-01        
             -5.194039E+00   5.194039E+00  -0.0           -0.0                           5.522455E+01   4.483648E+01                 
-1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    16
+1 INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D02-01-1A                                                                                   
 0     CONCENTRATED AND CENTRIFUGAL LOADS                                                                                            
  
@@ -450,7 +450,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  INERTIA RELIEF ANALYSIS OF A CIRCULAR RING                         
- DATE: 12/11/16
- END TIME: 13:56:16
+ DATE:  4/27/25
+ END TIME: 12:13:22
  TOTAL WALL CLOCK TIME      0 SEC.
  

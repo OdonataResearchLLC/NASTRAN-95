@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      TIME  20                                                                        
      APP   DISP                                                                      
      CEND                                                                            
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -75,7 +75,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    94, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -128,7 +128,7 @@
                    45-        RINGAX  3               5.8333  2.0000                  2456                    
                    46-        RINGAX  4               6.2500  2.0000                  2456                    
                    47-        RINGAX  5               5.0000  2.2917                  2456                    
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 
                                                                                                                                     
@@ -183,7 +183,7 @@
                    92-        RINGAX  50              5.4167  5.5000                  2456                    
                    93-        RINGAX  51              5.8333  5.5000                  2456                    
                    94-        RINGAX  52              6.2500  5.5000                  2456                    
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 
                                                                                                                                     
@@ -197,7 +197,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 
                                                                                                                                     
@@ -214,7 +214,7 @@
                         1 ROOTS BELOW   3.811508E+07
                         2 ROOTS BELOW   4.690468E+07
                         7 ROOTS BELOW   1.156938E+09
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                                                   
  
@@ -238,7 +238,7 @@
 
 0                                       (* 1 OR MORE ROOT OUTSIDE FR.RANGE.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                                                   
  
@@ -264,7 +264,7 @@
         5         2        1.561220E+08        1.249488E+04        1.988622E+03        2.121759E-01        3.312532E+07             
         6         1        1.694655E+08        1.301789E+04        2.071862E+03        5.580937E-01        9.457763E+07             
         7         7        1.154310E+09        3.397514E+04        5.407312E+03        3.974966E-01        4.588343E+08             
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE = -0.475855E+00    (CYCLIC FREQUENCY =  1.097886E-01 HZ)
@@ -319,7 +319,7 @@
             44      0      2.131194E-06   0.0            9.999976E-01   0.0            0.0            0.0                           
             45      0      2.854774E-06   0.0            9.999999E-01   0.0            0.0            0.0                           
             46      0      2.787544E-06   0.0            9.999992E-01   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE = -0.475855E+00    (CYCLIC FREQUENCY =  1.097886E-01 HZ)
@@ -334,7 +334,7 @@
             50      0      3.354399E-06   0.0            9.999991E-01   0.0            0.0            0.0                           
             51      0      3.283783E-06   0.0            9.999982E-01   0.0            0.0            0.0                           
             52      0      3.218461E-06   0.0            9.999974E-01   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.469045E+08    (CYCLIC FREQUENCY =  1.090003E+03 HZ)
@@ -389,7 +389,7 @@
             44      0      6.222529E-05   0.0           -3.362897E-05   0.0            0.0            0.0                           
             45      0      8.304563E-05   0.0            3.464297E-05   0.0            0.0            0.0                           
             46      0      8.110348E-05   0.0            1.106402E-05   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.469045E+08    (CYCLIC FREQUENCY =  1.090003E+03 HZ)
@@ -404,7 +404,7 @@
             50      0      9.736842E-05   0.0            9.606859E-06   0.0            0.0            0.0                           
             51      0      9.531625E-05   0.0           -1.342217E-05   0.0            0.0            0.0                           
             52      0      9.340864E-05   0.0           -3.591328E-05   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.108819E+09    (CYCLIC FREQUENCY =  1.660250E+03 HZ)
@@ -459,7 +459,7 @@
             44      0     -6.243801E-01   0.0            3.374393E-01   0.0            0.0            0.0                           
             45      0     -8.332952E-01   0.0           -3.476140E-01   0.0            0.0            0.0                           
             46      0     -8.138073E-01   0.0           -1.110184E-01   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.108819E+09    (CYCLIC FREQUENCY =  1.660250E+03 HZ)
@@ -474,7 +474,7 @@
             50      0     -9.770127E-01   0.0           -9.639699E-02   0.0            0.0            0.0                           
             51      0     -9.564208E-01   0.0            1.346806E-01   0.0            0.0            0.0                           
             52      0     -9.372795E-01   0.0            3.603605E-01   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.122293E+09    (CYCLIC FREQUENCY =  1.760034E+03 HZ)
@@ -529,7 +529,7 @@
             44      0      9.291136E-01   0.0           -5.391906E-02   0.0            0.0            0.0                           
             45      0      9.860328E-01   0.0           -9.072367E-02   0.0            0.0            0.0                           
             46      0      9.632818E-01   0.0           -8.267042E-02   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.122293E+09    (CYCLIC FREQUENCY =  1.760034E+03 HZ)
@@ -544,7 +544,7 @@
             50      0      9.571791E-01   0.0           -9.849149E-02   0.0            0.0            0.0                           
             51      0      9.370077E-01   0.0           -8.924261E-02   0.0            0.0            0.0                           
             52      0      9.182331E-01   0.0           -8.006150E-02   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.156122E+09    (CYCLIC FREQUENCY =  1.988622E+03 HZ)
@@ -599,7 +599,7 @@
             44      0     -1.410992E-08   0.0            6.731854E-10   0.0            0.0            0.0                           
             45      0     -1.489179E-08   0.0            1.575346E-09   0.0            0.0            0.0                           
             46      0     -1.454832E-08   0.0            1.336019E-09   0.0            0.0            0.0                           
-1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN TEST PROBLEM NO. T03-09-1A                                                                                            
 0                                                                                                            SUBCASE  1             
       EIGENVALUE =  0.156122E+09    (CYCLIC FREQUENCY =  1.988622E+03 HZ)
@@ -621,7 +621,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TRAPEZOIDAL (TRAPAX) ELEMENT PROBLEM                               
- DATE: 12/27/16
- END TIME: 13:32:55
+ DATE: 12/19/26
+ END TIME: 21:15:19
  TOTAL WALL CLOCK TIME      0 SEC.
  

@@ -192,6 +192,7 @@ C
       else
          pthsep = char(47)      ! /
       end if
+      pthsep = char(47)
 C
       I  = MACH + NMACH
       INTP   = MCONST(I)/100

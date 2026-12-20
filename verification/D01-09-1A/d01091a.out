@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,3                                                                       
      TIME  15                                                                        
      CEND                                                                            
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     5
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     TWO PLANES OF SYMMETRY                                                                                                        
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -81,7 +81,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   206, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     6
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     TWO PLANES OF SYMMETRY                                                                                                        
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -134,7 +134,7 @@
                    45-        CHEXA2  23      1       49      50      53      52      58      59      +HEX  23
                    46-        +HEX  2362      61                                                              
                    47-        CHEXA2  24      1       50      51      54      53      59      60      +HEX  24
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     7
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 
       TWO PLANES OF SYMMETRY                                                                                                        
@@ -189,7 +189,7 @@
                    92-        GRID    2               0.0     0.0     1.00000         456                     
                    93-        GRID    3               0.0     0.0     2.00000         456                     
                    94-        GRID    4               0.0     1.00000 0.0             456                     
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     8
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 
       TWO PLANES OF SYMMETRY                                                                                                        
@@ -244,7 +244,7 @@
                   139-        GRID    49              -10.00001.00000 0.0             456                     
                   140-        GRID    50              -10.00001.00000 1.00000         456                     
                   141-        GRID    51              -10.00001.00000 2.00000         456                     
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     9
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 
       TWO PLANES OF SYMMETRY                                                                                                        
@@ -299,7 +299,7 @@
                   186-        GRID    96              -20.00001.00000 2.00000         456                     
                   187-        GRID    97              -20.00002.00000 0.0             456                     
                   188-        GRID    98              -20.00002.00000 1.00000         456                     
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    10
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 
       TWO PLANES OF SYMMETRY                                                                                                        
@@ -326,7 +326,7 @@
                   205-        SPCADD  2       100     104     103                                             
                   206-        TEMPD   30      60.0                                                            
                               ENDDATA
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    11
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     TWO PLANES OF SYMMETRY                                                                                                        
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -387,7 +387,7 @@
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK ONRGY1   MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    12
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM STRESS.                                                                                        SUBCASE 1              
  
@@ -441,7 +441,7 @@
             45      G     -4.000000E-03  -2.000000E-04  -2.000000E-04   0.0            0.0            0.0                           
             46      G     -5.000000E-03   0.0            0.0            0.0            0.0            0.0                           
             47      G     -5.000000E-03   0.0           -1.000000E-04   0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    13
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM STRESS.                                                                                        SUBCASE 1              
  
@@ -495,7 +495,7 @@
             92      G     -1.000000E-02   0.0           -1.000000E-04   0.0            0.0            0.0                           
             93      G     -1.000000E-02   0.0           -2.000000E-04   0.0            0.0            0.0                           
             94      G     -1.000000E-02  -1.000000E-04   0.0            0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    14
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM STRESS.                                                                                        SUBCASE 1              
  
@@ -507,7 +507,7 @@
             97      G     -1.000000E-02  -2.000000E-04   0.0            0.0            0.0            0.0                           
             98      G     -1.000000E-02  -2.000000E-04  -1.000000E-04   0.0            0.0            0.0                           
             99      G     -1.000000E-02  -2.000000E-04  -2.000000E-04   0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    15
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM TEMPERATURE LOAD.                                                                              SUBCASE 2              
  
@@ -561,7 +561,7 @@
             45      G     -4.000000E-01   1.000000E-01   1.000000E-01   0.0            0.0            0.0                           
             46      G     -5.000000E-01   0.0            0.0            0.0            0.0            0.0                           
             47      G     -5.000000E-01   0.0            5.000001E-02   0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    16
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM TEMPERATURE LOAD.                                                                              SUBCASE 2              
  
@@ -615,7 +615,7 @@
             92      G     -1.000000E+00   0.0            5.000002E-02   0.0            0.0            0.0                           
             93      G     -1.000000E+00   0.0            1.000000E-01   0.0            0.0            0.0                           
             94      G     -1.000000E+00   5.000002E-02   0.0            0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    17
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM TEMPERATURE LOAD.                                                                              SUBCASE 2              
  
@@ -627,7 +627,7 @@
             97      G     -1.000000E+00   1.000000E-01   0.0            0.0            0.0            0.0                           
             98      G     -1.000000E+00   1.000000E-01   5.000002E-02   0.0            0.0            0.0                           
             99      G     -1.000000E+00   1.000000E-01   1.000000E-01   0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    18
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM STRESS.                                                                                        SUBCASE 1              
  
@@ -643,7 +643,7 @@
             97      G     -3.750000E+02   0.0            0.0            0.0            0.0            0.0                           
             98      G     -7.500000E+02   0.0            0.0            0.0            0.0            0.0                           
             99      G     -3.750000E+02   0.0            0.0            0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    19
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM TEMPERATURE LOAD.                                                                              SUBCASE 2              
  
@@ -697,7 +697,7 @@
             45      G     -5.859375E-03   2.500000E+05   2.500000E+05   0.0            0.0            0.0                           
             46      G     -1.171875E-02  -2.500000E+05  -2.500000E+05   0.0            0.0            0.0                           
             47      G     -9.765625E-03  -5.000001E+05  -7.812500E-03   0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    20
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM TEMPERATURE LOAD.                                                                              SUBCASE 2              
  
@@ -751,7 +751,7 @@
             92      G     -1.250000E+05  -2.500000E+05   0.0            0.0            0.0            0.0                           
             93      G     -6.250000E+04  -1.250000E+05   1.250000E+05   0.0            0.0            0.0                           
             94      G     -1.250000E+05   7.812500E-03  -2.500001E+05   0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    21
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM TEMPERATURE LOAD.                                                                              SUBCASE 2              
  
@@ -763,7 +763,7 @@
             97      G     -6.250000E+04   1.250000E+05  -1.250000E+05   0.0            0.0            0.0                           
             98      G     -1.250000E+05   2.500000E+05   0.0            0.0            0.0            0.0                           
             99      G     -6.250001E+04   1.250000E+05   1.250000E+05   0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    22
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM STRESS.                                                                                        SUBCASE 1              
  
@@ -817,7 +817,7 @@
             73      G      0.0           -3.339551E-13   7.238654E-14   0.0            0.0            0.0                           
             74      G      0.0           -6.892265E-13   0.0            0.0            0.0            0.0                           
             75      G      0.0           -7.034373E-13   0.0            0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    23
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM STRESS.                                                                                        SUBCASE 1              
  
@@ -836,7 +836,7 @@
             93      G      0.0            4.849454E-13   0.0            0.0            0.0            0.0                           
             94      G      0.0            0.0            9.450218E-13   0.0            0.0            0.0                           
             97      G      0.0            0.0           -6.110668E-13   0.0            0.0            0.0                           
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    24
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 0     UNIFORM STRESS.                                                                                        SUBCASE 1              
  
@@ -884,7 +884,7 @@
               38      1.500000E+03  0.0          -1.220703E-04  0.0           0.0           0.0           7.071069E+02 -5.000000E+02
               39      1.500001E+03  1.220703E-04  1.831055E-04 -7.629395E-06  0.0           0.0           7.071072E+02 -5.000004E+02
               40      1.500000E+03  0.0           0.0           3.814697E-06  0.0           0.0           7.071069E+02 -5.000001E+02
-1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    25
+1 2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS         / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-1A                                                                                   
 
       TWO PLANES OF SYMMETRY                                                                                                        
@@ -902,7 +902,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  2 X 2 X 10  FIXED-FREE BEAM USING RECTANGULAR CHEXA2 ELEMENTS      
- DATE: 10/ 2/16
- END TIME: 18:27:52
+ DATE:  4/27/25
+ END TIME: 11: 9: 1
  TOTAL WALL CLOCK TIME      0 SEC.
  

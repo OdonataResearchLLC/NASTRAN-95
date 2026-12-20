@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -54,7 +54,7 @@
      ID    D01011C,RESTART                                                           
      $ INSERT THE RESTART DICTIONARY HERE                                            
 0*** $   ... READFILE FROM-  RSCARDS                                                 
-     RESTART  D01011A ,NASTRAN , 9/ 4/16,   77015,                                   
+     RESTART  D01011A ,NASTRAN , 4/27/25,   30035,                                   
               1,   XVPS    ,   FLAGS = 0,   REEL =  1,   FILE =      5               
               2,   REENTER AT DMAP SEQUENCE NUMBER    12                             
               3,   GPL     ,   FLAGS = 0,   REEL =  1,   FILE =      6               
@@ -97,7 +97,7 @@
              40,   EPTX    ,   FLAGS = 0,   REEL =  0,   FILE =      0               
              41,   REENTER AT DMAP SEQUENCE NUMBER    31                             
              42,   MPT     ,   FLAGS = 0,   REEL =  1,   FILE =     26               
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     5
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -150,7 +150,7 @@
              87,   GM      ,   FLAGS = 0,   REEL =  0,   FILE =      0               
              88,   GO      ,   FLAGS = 0,   REEL =  0,   FILE =      0               
              89,   KOO     ,   FLAGS = 0,   REEL =  0,   FILE =      0               
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     6
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -203,7 +203,7 @@
             134,   UGV     ,   FLAGS = 0,   REEL =  1,   FILE =     64               
             135,   PGG     ,   FLAGS = 0,   REEL =  1,   FILE =     65               
             136,   QG      ,   FLAGS = 0,   REEL =  1,   FILE =     66               
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     7
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -251,7 +251,7 @@
      APP   DISPLACEMENT                                                              
      CEND                                                                            
 0*** SWITCHED SOLUTION FOR RESTART - OLD SOLUTION =   1, NEW SOLUTION =   3, BIT NUMBER = 187
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     8
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -274,7 +274,7 @@
                  15              SPCFORCE      = ALL                                                     
                  16              ELSTRESS      = 2                                                       
                  17      BEGIN BULK                                                                      
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE     9
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
 0                                             I N P U T   B U L K   D A T A   D E C K   E C H O                                     
@@ -287,7 +287,7 @@
 
                         TOTAL COUNT=      2
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    10
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -340,7 +340,7 @@
                    45-        CQDMEM  9       1       34      35      55      54                              
                    46-        CQDMEM  11      1       51      52      72      71                              
                    47-        CQDMEM  12      1       52      53      73      72                              
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    11
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 
       RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
@@ -395,7 +395,7 @@
                    92-        CSHEAR  47      2       44      64      74      54                              
                    93-        CSHEAR  48      2       5       25      35      15                              
                    94-        CSHEAR  49      2       25      45      55      35                              
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    12
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 
       RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
@@ -450,7 +450,7 @@
                   139-        GRID    54              50.     40.     1.795                                   
                   140-        GRID    55              70.     40.     .754                                    
                   141-        GRID    61              .0      60.     .0                                      
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    13
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 
       RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
@@ -489,7 +489,7 @@
                   170-        +SPC-B  43      44      45      61      62      63      64      81      +SPC-C  
                   171-        +SPC-C  82      83                                                              
                               ENDDATA
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    14
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
 0*** USER INFORMATION MESSAGE 4145, THIS IS A MODIFIED RESTART INVOLVING RIGID FORMAT SWITCH.
@@ -512,7 +512,7 @@
 
      3
                   23           EIGR                   61
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    15
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -568,7 +568,7 @@
 
       20  LABEL    P1 $                                                           
 +  +
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    16
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 
       RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
@@ -629,7 +629,7 @@
       40  COND     LBL11,NOGENL $                                                 
 
       41  SMA3     GEI,KGGX/KGG/LUSET/NOGENL/NOSIMP $                             
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    17
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 
       RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
@@ -688,7 +688,7 @@
 
       63  LABEL    LBL5 $                                                         
 +  +
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    18
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 
       RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
@@ -756,7 +756,7 @@
 
       83  OFP      OPHIG,OQG1,OEF1,OES1,OEF1L,OES1L//S,N,CARDNO $                 
 +  *
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    19
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 
       RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
@@ -824,7 +824,7 @@
 
      104  END      $                                                              
 +  *
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    20
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 
       RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
@@ -835,7 +835,7 @@
 0
 0  + INDICATES DMAP INSTRUCTIONS THAT ARE PROCESSED ONLY AT DMAP COMPILATION TIME.
 0  * INDICATES DMAP INSTRUCTIONS THAT ARE FLAGGED FOR EXECUTION IN THIS MODIFIED RESTART.
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    21
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
 0*** USER INFORMATION MESSAGE 4147
@@ -865,7 +865,7 @@
 0TO GENERATE DATA BLOCK MLL      - TURN ON THE EXECUTE FLAG FOR THE FOLLOWING DMAP INSTRUCTIONS
 
    65  RBMG1   
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    22
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
 0THE FOLLOWING FILES FROM THE OLD PROBLEM TAPE WERE USED TO INITIATE RESTART
@@ -912,7 +912,7 @@
                         2 ROOTS BELOW   5.589985E+05
                         1 ROOTS BELOW   6.745796E+04
                         3 ROOTS BELOW   9.642877E+05
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    23
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
  
@@ -936,7 +936,7 @@
 
 0                                       (* NO. OF ROOTS DESIRED WERE FOUND.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    24
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
  
@@ -958,7 +958,7 @@
         1         2        6.723435E+04        2.592959E+02        4.126822E+01        2.152179E-02        1.447004E+03             
         2         1        5.589962E+05        7.476605E+02        1.189939E+02        1.856427E-02        1.037735E+04             
         3         3        9.642718E+05        9.819734E+02        1.562859E+02        3.232702E-02        3.117204E+04             
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    25
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.672344E+05    (CYCLIC FREQUENCY =  4.126822E+01 HZ)
@@ -990,7 +990,7 @@
             91      G      0.0            7.165898E-04  -5.378563E-02   0.0            0.0            0.0                           
             92      G     -1.182996E-03   2.574043E-05  -4.584268E-02   0.0            0.0            0.0                           
             93      G     -2.268033E-03  -1.039788E-04   0.0            0.0            0.0            0.0                           
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    26
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.558996E+06    (CYCLIC FREQUENCY =  1.189939E+02 HZ)
@@ -1022,7 +1022,7 @@
             91      G      0.0           -2.759459E-03   2.533924E-01   0.0            0.0            0.0                           
             92      G      5.215575E-03  -2.044188E-03   2.123284E-01   0.0            0.0            0.0                           
             93      G      1.088235E-02  -1.810756E-03   0.0            0.0            0.0            0.0                           
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    27
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.964272E+06    (CYCLIC FREQUENCY =  1.562859E+02 HZ)
@@ -1054,7 +1054,7 @@
             91      G      0.0            8.840285E-04   5.518759E-02   0.0            0.0            0.0                           
             92      G      1.162031E-03   1.440580E-03   4.504700E-02   0.0            0.0            0.0                           
             93      G      3.081811E-03   2.352253E-05   0.0            0.0            0.0            0.0                           
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    28
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.672344E+05    (CYCLIC FREQUENCY =  4.126822E+01 HZ)
@@ -1096,7 +1096,7 @@
             83      G      5.755834E+02  -2.438110E+03   0.0            0.0            0.0            0.0                           
             91      G      2.021386E+03   0.0            0.0            0.0            0.0            0.0                           
             93      G      0.0            0.0            4.499806E+02   0.0            0.0            0.0                           
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    29
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.558996E+06    (CYCLIC FREQUENCY =  1.189939E+02 HZ)
@@ -1138,7 +1138,7 @@
             83      G      4.236636E+03   3.280403E+03   0.0            0.0            0.0            0.0                           
             91      G     -1.107349E+04   0.0            0.0            0.0            0.0            0.0                           
             93      G      0.0            0.0           -1.071045E+03   0.0            0.0            0.0                           
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    30
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.964272E+06    (CYCLIC FREQUENCY =  1.562859E+02 HZ)
@@ -1180,7 +1180,7 @@
             83      G      2.396662E+02  -4.271332E+03   0.0            0.0            0.0            0.0                           
             91      G     -2.033889E+03   0.0            0.0            0.0            0.0            0.0                           
             93      G      0.0            0.0            9.083665E+02   0.0            0.0            0.0                           
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    31
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.672344E+05    (CYCLIC FREQUENCY =  4.126822E+01 HZ)
@@ -1195,14 +1195,14 @@
         5       -1.052740E+03   1.261035E+02   9.382007E+02       61.0695       6.446702E+02  -1.571307E+03   1.107989E+03          
         6       -5.340443E+03  -9.320784E+02   1.138890E+02       88.5211      -9.291382E+02  -5.343383E+03   2.207123E+03          
         7       -5.436640E+03  -1.207941E+03   9.447131E+02       77.9622      -1.006485E+03  -5.638096E+03   2.315806E+03          
-        8       -4.849608E+03  -1.170777E+03   1.827735E+03       67.5912      -4.171121E+02  -5.603272E+03   2.593080E+03          
+        8       -4.849608E+03  -1.170777E+03   1.827735E+03       67.5913      -4.171121E+02  -5.603272E+03   2.593080E+03          
         9       -2.983321E+03  -4.737026E+02   1.781780E+03       62.5775       4.507734E+02  -3.907797E+03   2.179285E+03          
        11       -4.450100E+03  -1.112152E+03  -2.036215E+01      -89.6505      -1.112028E+03  -4.450224E+03   1.669098E+03          
        12       -4.197533E+03  -1.249820E+03   8.220730E+02       75.4243      -1.036057E+03  -4.411295E+03   1.687619E+03          
        13       -3.126933E+03  -1.044303E+03   1.649810E+03       61.1295      -1.346666E+02  -4.036569E+03   1.950951E+03          
        15       -2.438235E+03  -6.136851E+02  -2.179548E+02      -83.2816      -5.880102E+02  -2.463909E+03   9.379496E+02          
        16       -1.882334E+03  -7.000887E+02   3.151963E+02       75.9664      -6.213049E+02  -1.961118E+03   6.699066E+02          
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    32
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.672344E+05    (CYCLIC FREQUENCY =  4.126822E+01 HZ)
@@ -1218,7 +1218,7 @@
               36        7.505029E+02   7.505029E+02                       41        1.835925E+03  -1.069231E+03                     
               42        1.119157E+03   9.494607E+02                       43        1.379390E+03   1.170235E+03                     
               44        1.428467E+03   8.319305E+02                       50        9.914922E+02  -9.914922E+02                     
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    33
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.672344E+05    (CYCLIC FREQUENCY =  4.126822E+01 HZ)
@@ -1226,10 +1226,10 @@
                       S T R E S S E S   I N   T R I A N G U L A R   M E M B R A N E S      ( C T R M E M )
   ELEMENT           STRESSES IN ELEMENT COORD SYSTEM            PRINCIPAL           PRINCIPAL STRESSES            MAX
     ID.           NORMAL-X       NORMAL-Y       SHEAR-XY      STRESS ANGLE         MAJOR          MINOR          SHEAR
-       10       -1.572674E+03   5.980713E+01   6.329380E+02       71.1044       2.764553E+02  -1.789322E+03   1.032889E+03          
+       10       -1.572674E+03   5.980713E+01   6.329380E+02       71.1045       2.764553E+02  -1.789322E+03   1.032889E+03          
        14       -2.727710E+03  -8.951207E+02   7.321182E+02       70.6876      -6.385586E+02  -2.984272E+03   1.172857E+03          
        17       -1.695275E+03  -8.327285E+02   2.747162E+02       73.7517      -7.526647E+02  -1.775339E+03   5.113371E+02          
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    34
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    34
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.558996E+06    (CYCLIC FREQUENCY =  1.189939E+02 HZ)
@@ -1251,7 +1251,7 @@
        13        5.006688E+03  -1.951134E+03   2.815582E+03       19.4921       6.003302E+03  -2.947748E+03   4.475525E+03          
        15        8.687808E+03   1.800749E+03   5.299089E+02        4.3742       8.728342E+03   1.760215E+03   3.484063E+03          
        16        6.688317E+03   1.206742E+03   3.529723E+02        3.6692       6.710952E+03   1.184106E+03   2.763423E+03          
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    35
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    35
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.558996E+06    (CYCLIC FREQUENCY =  1.189939E+02 HZ)
@@ -1267,7 +1267,7 @@
               36        3.198342E+03  -3.198342E+03                       41        1.814234E+04   1.056599E+04                     
               42        6.324479E+03   5.365504E+03                       43        2.988593E+03   2.535436E+03                     
               44        5.347997E+03  -3.114640E+03                       50        9.669737E+03  -9.669737E+03                     
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    36
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    36
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.558996E+06    (CYCLIC FREQUENCY =  1.189939E+02 HZ)
@@ -1278,7 +1278,7 @@
        10       -5.626766E+03  -6.640203E+03   4.620318E+03       41.8706      -1.485462E+03  -1.078151E+04   4.648022E+03          
        14       -5.415364E+02  -5.902617E+03   2.529035E+03       21.6671       4.632068E+02  -6.907360E+03   3.685283E+03          
        17        6.637785E+03   9.103848E+02   6.071995E+02        5.9857       6.701450E+03   8.467192E+02   2.927365E+03          
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    37
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    37
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.964272E+06    (CYCLIC FREQUENCY =  1.562859E+02 HZ)
@@ -1293,14 +1293,14 @@
         5       -1.479050E+04   4.395424E+03   1.516180E+03       85.5093       4.514502E+03  -1.490957E+04   9.712038E+03          
         6        1.709962E+04  -7.319297E+02  -1.635386E+02       -0.5254       1.710112E+04  -7.334297E+02   8.917277E+03          
         7        4.238005E+03  -1.463993E+03  -8.100152E+03      -35.3048       9.974244E+03  -7.200232E+03   8.587238E+03          
-        8       -1.389741E+04   1.574491E+03  -8.228191E+03      -66.6169       5.132258E+03  -1.745518E+04   1.129372E+04          
+        8       -1.389741E+04   1.574491E+03  -8.228191E+03      -66.6170       5.132258E+03  -1.745518E+04   1.129372E+04          
         9       -1.915297E+04   5.521926E+03  -1.238902E+03      -87.1329       5.583974E+03  -1.921502E+04   1.239950E+04          
        11        8.861748E+03  -3.372985E+02   2.853027E+00        0.0178       8.861749E+03  -3.372998E+02   4.599524E+03          
        12        7.728629E+02  -1.374092E+03  -3.095222E+03      -35.4363       2.975473E+03  -3.576702E+03   3.276088E+03          
        13       -8.183075E+03   5.876591E+02  -9.963155E+02      -83.6001       6.994119E+02  -8.294827E+03   4.497120E+03          
        15        3.338468E+03  -2.686414E+01   1.520586E+02        2.5818       3.345324E+03  -3.372058E+01   1.689522E+03          
        16        4.994500E+02  -6.995001E+02  -5.708535E+02      -21.7995       7.277697E+02  -9.278197E+02   8.277947E+02          
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    38
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    38
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.964272E+06    (CYCLIC FREQUENCY =  1.562859E+02 HZ)
@@ -1316,7 +1316,7 @@
               36        1.341532E+03   1.341532E+03                       41        8.185649E+03  -4.767272E+03                     
               42        3.306810E+01  -2.805401E+01                       43        1.980923E+03   1.680558E+03                     
               44        3.789296E+03   2.206863E+03                       50        8.694922E+02   8.694922E+02                     
-1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / SEP  4, 16 / PAGE    39
+1 DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS             / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    39
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-1C                                                                                   
 0     RIGID FORMAT SWITCH FROM 1 TO 3                                                                                               
       EIGENVALUE =  0.964272E+06    (CYCLIC FREQUENCY =  1.562859E+02 HZ)
@@ -1334,7 +1334,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  DELTA WING              RESTART, REAL EIGENVALUE ANALYSIS          
- DATE:  9/ 4/16
- END TIME: 22:26:56
+ DATE:  4/27/25
+ END TIME:  8:31:19
  TOTAL WALL CLOCK TIME      0 SEC.
  

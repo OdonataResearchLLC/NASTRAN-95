@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      DIAG  38                                                                        
      TIME  10                                                                        
      CEND                                                                            
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -78,7 +78,7 @@
                  14      LABEL = NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                
                  15      METHOD = 1                                                                      
                  16      BEGIN BULK                                                                      
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0                                                                                                                                   
 0                                             I N P U T   B U L K   D A T A   D E C K   E C H O                                     
@@ -120,7 +120,7 @@
 
                         TOTAL COUNT=     31
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -173,7 +173,7 @@
                    45-        FORCE1  1       8       26516.5 4       8                                       
                    46-        GRID    1       0       0.      75.     0.      0       345                     
                    47-        GRID    2       0       53.033  53.033  0.      0       345                     
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 
                                                                                                                                     
@@ -195,7 +195,7 @@
 0*** USER INFORMATION MESSAGE -  GRID-POINT RESEQUENCING PROCESSOR BANDIT IS NOT USED DUE TO
      SMALL PROBLEM SIZE
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 
                                                                                                                                     
@@ -240,7 +240,7 @@
  *** EMG ELEMENT PROCESSING TIME =         0 SECONDS
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -1.7223002E-17
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     STATIC SOLUTION                                                                                        SUBCASE 1              
  
@@ -255,7 +255,7 @@
              6      G     -1.837395E-01  -4.435747E-01   0.0            0.0            0.0           -2.735659E-15                  
              7      G     -2.598352E-01  -2.598352E-01   0.0            0.0            0.0           -3.795358E-15                  
              8      G     -1.837395E-01  -7.609576E-02   0.0            0.0            0.0           -3.705494E-15                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     STATIC SOLUTION                                                                                        SUBCASE 1              
  
@@ -270,7 +270,7 @@
              6      G     -1.875000E+04  -1.875000E+04   0.0            0.0            0.0            0.0                           
              7      G     -2.651650E+04   0.0            0.0            0.0            0.0            0.0                           
              8      G     -1.875000E+04   1.875000E+04   0.0            0.0            0.0            0.0                           
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 
                                                                                                                                     
@@ -281,14 +281,14 @@
 0*** USER WARNING MESSAGE 3117, DIFFERENTIAL STIFFNESS CAPABILITY NOT DEFINED FOR CONM2    ELEMENTS (ELEMENT TYPE  30).
 0*** DS1 MODULE PROCESSING BAR      ELEMENTS (ELEM.TYPE   2)
 0*** DS1 MODULE PROCESSING PSE2     ELEMENTS (ELEM.TYPE  84)
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0                                                                                                                                   
 0                                                                                                                                   
                                  C O N T E N T S   O F   P A R A M E T E R   T A B L E                                              
                                                                                                                                     
                     DET                 7.334229E+05
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0                                                                                                                                   
 0                                                                                                                                   
@@ -297,7 +297,7 @@
                     POWER                     98
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   5.5188415E-17
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     SECOND ORDER STATICS SOLUTION                                                                          SUBCASE 2              
  
@@ -315,7 +315,7 @@
                         0 ROOTS BELOW   9.261520E-01
 0*** USER WARNING MESSAGE 2399
      ONLY THE FIRST   14 EIGENSOLUTIONS CLOSEST TO THE SHIFT POINT (F1 OR ZERO) PASS THE FEER ACCURACY TEST FOR EIGENVECTORS.
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 
                                                                                                                                     
@@ -326,7 +326,7 @@
 0*** USER INFORMATION MESSAGE 2392
        11 MORE ACCURATE EIGENSOLUTIONS THAN THE   10 REQUESTED HAVE BEEN FOUND.
      USE DIAG 16 TO DETERMINE ERROR BOUNDS
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0                                                                                                                                   
  
@@ -350,7 +350,7 @@
 
 0                                       (* NORMAL TERMINATION              
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0                                                                                                                                   
  
@@ -380,7 +380,7 @@
        19        19        3.247055E+05        5.698294E+02        9.069116E+01        2.296775E+01        7.457754E+06             
        20        20        3.500086E+05        5.916152E+02        9.415849E+01        2.296216E+01        8.036952E+06             
        21        21        3.669085E+05        6.057297E+02        9.640488E+01        2.295811E+01        8.423527E+06             
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.270766E+01    (CYCLIC FREQUENCY =  2.618889E-01 HZ)
@@ -396,7 +396,7 @@
              6      G      8.652695E-01  -3.251251E-01   0.0            0.0            0.0            6.331475E-03                  
              7      G      5.145237E-01  -4.702508E-01   0.0            0.0            0.0            6.970944E-03                  
              8      G      1.284672E-01  -3.101401E-01   0.0            0.0            0.0            7.380137E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.558764E+02    (CYCLIC FREQUENCY =  1.189692E+00 HZ)
@@ -412,7 +412,7 @@
              6      G     -8.710332E-02   7.905549E-01   0.0            0.0            0.0            5.954274E-03                  
              7      G     -4.015038E-01   6.590679E-01   0.0            0.0            0.0            2.270583E-03                  
              8      G     -2.414915E-01   5.898918E-01   0.0            0.0            0.0           -9.245618E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.185725E+03    (CYCLIC FREQUENCY =  2.168979E+00 HZ)
@@ -428,7 +428,7 @@
              6      G     -8.291520E-01  -1.000000E+00   0.0            0.0            0.0            3.153949E-03                  
              7      G     -1.735202E-01  -7.295842E-01   0.0            0.0            0.0           -1.583200E-02                  
              8      G      3.893155E-01  -9.574886E-01   0.0            0.0            0.0            6.798845E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.371150E+03    (CYCLIC FREQUENCY =  3.066162E+00 HZ)
@@ -444,7 +444,7 @@
              6      G     -4.862138E-01  -1.667335E-01   0.0            0.0            0.0            1.966327E-02                  
              7      G     -8.335888E-01  -3.123398E-01   0.0            0.0            0.0           -1.179721E-02                  
              8      G      3.166766E-01  -7.849174E-01   0.0            0.0            0.0           -2.817299E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.577530E+03    (CYCLIC FREQUENCY =  3.824789E+00 HZ)
@@ -460,7 +460,7 @@
              6      G     -3.945546E-01  -5.059425E-01   0.0            0.0            0.0           -1.249310E-02                  
              7      G      1.000000E+00   7.167260E-02   0.0            0.0            0.0           -1.341993E-03                  
              8      G     -2.328868E-01   5.806748E-01   0.0            0.0            0.0            7.996460E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.742842E+03    (CYCLIC FREQUENCY =  4.337789E+00 HZ)
@@ -476,7 +476,7 @@
              6      G     -6.644291E-01  -6.046113E-01   0.0            0.0            0.0            3.380214E-03                  
              7      G      7.441465E-01  -2.299829E-02   0.0            0.0            0.0           -7.754824E-03                  
              8      G     -1.360774E-01   3.411555E-01   0.0            0.0            0.0            7.494777E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.146452E+05    (CYCLIC FREQUENCY =  1.926054E+01 HZ)
@@ -492,7 +492,7 @@
              6      G     -3.816655E-01  -5.275086E-01   0.0            0.0            0.0            2.514183E-03                  
              7      G     -7.710513E-01  -2.189006E-01   0.0            0.0            0.0            8.675564E-03                  
              8      G     -1.000000E+00   4.690230E-01   0.0            0.0            0.0           -5.165213E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.161847E+05    (CYCLIC FREQUENCY =  2.024757E+01 HZ)
@@ -508,7 +508,7 @@
              6      G     -4.683682E-02   4.510217E-01   0.0            0.0            0.0           -9.488540E-03                  
              7      G      5.868518E-01   3.873774E-01   0.0            0.0            0.0           -1.328794E-02                  
              8      G      1.000000E+00  -3.513371E-01   0.0            0.0            0.0            2.362088E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.271208E+05    (CYCLIC FREQUENCY =  2.621025E+01 HZ)
@@ -524,7 +524,7 @@
              6      G      9.247613E-01   1.813018E-01   0.0            0.0            0.0            1.390307E-02                  
              7      G      2.258148E-01  -8.219364E-01   0.0            0.0            0.0            2.382434E-02                  
              8      G     -8.503376E-01  -2.302047E-01   0.0            0.0            0.0            9.969116E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.416969E+05    (CYCLIC FREQUENCY =  3.249913E+01 HZ)
@@ -540,7 +540,7 @@
              6      G     -1.096961E-01  -7.374341E-01   0.0            0.0            0.0            1.131108E-02                  
              7      G     -5.326929E-01   6.055111E-01   0.0            0.0            0.0           -1.645636E-02                  
              8      G      7.873756E-01   6.032104E-01   0.0            0.0            0.0           -1.640907E-02                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.588693E+05    (CYCLIC FREQUENCY =  3.861575E+01 HZ)
@@ -556,7 +556,7 @@
              6      G      9.715657E-01  -9.345144E-01   0.0            0.0            0.0            2.953043E-02                  
              7      G     -5.846779E-01  -1.202493E-01   0.0            0.0            0.0            1.221400E-03                  
              8      G      8.927019E-01   1.000000E+00   0.0            0.0            0.0           -2.110830E-02                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.760306E+05    (CYCLIC FREQUENCY =  4.388483E+01 HZ)
@@ -572,7 +572,7 @@
              6      G     -4.410776E-01   6.102697E-02   0.0            0.0            0.0           -6.138468E-03                  
              7      G      1.910303E-01   7.480000E-01   0.0            0.0            0.0           -1.176767E-02                  
              8      G     -5.334819E-01  -7.205676E-01   0.0            0.0            0.0            1.054802E-02                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.905687E+05    (CYCLIC FREQUENCY =  4.789708E+01 HZ)
@@ -588,7 +588,7 @@
              6      G      4.222890E-01  -5.966369E-01   0.0            0.0            0.0            7.219894E-03                  
              7      G     -6.429062E-03   1.000000E+00   0.0            0.0            0.0           -9.576125E-03                  
              8      G     -3.788773E-01  -5.653406E-01   0.0            0.0            0.0            3.777566E-03                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.100273E+06    (CYCLIC FREQUENCY =  5.039792E+01 HZ)
@@ -604,7 +604,7 @@
              6      G     -6.743907E-01   6.273094E-01   0.0            0.0            0.0           -2.910041E-03                  
              7      G      6.124544E-02  -6.944457E-01   0.0            0.0            0.0            1.914955E-03                  
              8      G      1.971174E-01   3.092896E-01   0.0            0.0            0.0            4.216887E-04                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.222607E+06    (CYCLIC FREQUENCY =  7.509135E+01 HZ)
@@ -620,7 +620,7 @@
              6      G      4.286518E-03   1.377274E-03   0.0            0.0            0.0           -9.239542E-01                  
              7      G     -7.422060E-03   1.493988E-03   0.0            0.0            0.0            7.073861E-01                  
              8      G      6.849311E-03  -7.116025E-03   0.0            0.0            0.0           -3.832616E-01                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.239575E+06    (CYCLIC FREQUENCY =  7.790054E+01 HZ)
@@ -636,7 +636,7 @@
              6      G      5.866607E-03   1.251013E-02   0.0            0.0            0.0            7.068552E-01                  
              7      G      2.902029E-05  -6.538044E-03   0.0            0.0            0.0           -1.000000E+00                  
              8      G     -6.842889E-03   1.200935E-02   0.0            0.0            0.0            7.079053E-01                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.264944E+06    (CYCLIC FREQUENCY =  8.192141E+01 HZ)
@@ -652,7 +652,7 @@
              6      G      1.726858E-02   1.171307E-02   0.0            0.0            0.0           -3.830836E-01                  
              7      G     -1.566443E-02  -7.100719E-03   0.0            0.0            0.0           -7.064996E-01                  
              8      G     -3.747096E-04   1.213748E-02   0.0            0.0            0.0            9.244390E-01                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.294839E+06    (CYCLIC FREQUENCY =  8.641961E+01 HZ)
@@ -668,7 +668,7 @@
              6      G     -8.602217E-03   8.619879E-03   0.0            0.0            0.0            9.999493E-01                  
              7      G      2.189531E-02  -1.008891E-04   0.0            0.0            0.0           -8.708183E-04                  
              8      G     -7.694811E-03  -8.134854E-03   0.0            0.0            0.0           -1.000000E+00                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.324706E+06    (CYCLIC FREQUENCY =  9.069116E+01 HZ)
@@ -684,7 +684,7 @@
              6      G      8.626055E-03   1.566437E-02   0.0            0.0            0.0            3.823353E-01                  
              7      G      1.311155E-02  -9.262266E-03   0.0            0.0            0.0           -7.076359E-01                  
              8      G     -1.282935E-02  -3.113260E-03   0.0            0.0            0.0           -9.234838E-01                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.350009E+06    (CYCLIC FREQUENCY =  9.415849E+01 HZ)
@@ -700,7 +700,7 @@
              6      G      1.327742E-02   1.064000E-06   0.0            0.0            0.0           -7.073002E-01                  
              7      G     -1.993990E-05  -1.331232E-02   0.0            0.0            0.0           -1.000000E+00                  
              8      G     -1.281643E-02   2.297516E-04   0.0            0.0            0.0           -7.065557E-01                  
-1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN DEMONSTRATION PROBLEM NO. T13-02-1A                                                                                   
 0     NORMAL MODES WITH DIFFERENTIAL STIFFNESS                                                               SUBCASE 3              
       EIGENVALUE =  0.366908E+06    (CYCLIC FREQUENCY =  9.640488E+01 HZ)
@@ -723,7 +723,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  OCTAGONAL FRAME MODELED BY 8 CBARS AND USING CPSE2 ELEMENTS        
- DATE: 12/27/16
- END TIME: 15:45:54
+ DATE: 12/19/26
+ END TIME: 21:44:19
  TOTAL WALL CLOCK TIME      0 SEC.
  

@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   11,0                                                                      
      TIME  15                                                                        
      CEND                                                                            
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -108,7 +108,7 @@
                  45        YTITLE  = PHYSICAL DEFLECTION                                                 
                  46        TCURVE  =     WING ( 3/4 CHORD , 1/4 CHORD , STA 458 )                        
                  47        XYPAPERPLOT   DISP /   9(T3) , 10(T3)                                         
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -124,7 +124,7 @@
                  55        TCURVE  =     WING ROOT BENDING MOMENT                                        
                  56        XYPAPERPLOT   SPCF /  11(R3)                                                  
                  57      BEGIN BULK                                                                      
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                             I N P U T   B U L K   D A T A   D E C K   E C H O                                     
@@ -177,7 +177,7 @@
                               +03A    11      6                                                       +04                   
                               +04     Z       8.7172-61.3361-61.2778-56.2720-61.6251-51.0492-52.0478-5+05                   
                               +05     1.5630-52.4285-52.0403-53.0861-56.2720-63.2297-51.0492-53.3529-5+06                   
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 
       SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
@@ -232,7 +232,7 @@
                               +SP3    -1.0    -1.0                                                                          
                               SUPORT  11      3                                                                             
                               TABDMP1 2000                                                            +T2000                
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 
       SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
@@ -252,7 +252,7 @@
 
                         TOTAL COUNT=    101
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -305,7 +305,7 @@
                    45-        +03A    11      6                                                       +04     
                    46-        +04     Z       8.7172-61.3361-61.2778-56.2720-61.6251-51.0492-52.0478-5+05     
                    47-        +05     1.5630-52.4285-52.0403-53.0861-56.2720-63.2297-51.0492-53.3529-5+06     
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 
       SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
@@ -360,7 +360,7 @@
                    92-        +SP3    -1.0    -1.0                                                            
                    93-        SUPORT  11      3                                                               
                    94-        TABDMP1 2000                                                            +T2000  
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 
       SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
@@ -381,7 +381,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 
       SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
@@ -399,7 +399,7 @@
      FOR SUBCASE NUMBER     0, EPSILON SUB E =   2.0067149E-16
 0*** USER INFORMATION MESSAGE 2016, GIVENS TIME ESTIMATE IS        0 SECONDS.
                                     PROBLEM SIZE IS      12, SPILL WILL OCCUR FOR THIS CORE AT A PROBLEM SIZE OF    1413 .
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
  
@@ -431,7 +431,7 @@
 
 
                                     (* NORMAL TERMINATION)
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
  
@@ -452,7 +452,7 @@
        10         2        6.020940E+04        2.453760E+02        3.905281E+01        1.016273E+00        6.118916E+04             
        11         1        9.492829E+04        3.081043E+02        4.903633E+01        8.935863E+00        8.482661E+05             
        12        12        1.421223E+05        3.769911E+02        6.000000E+01        3.618483E+01        5.142671E+06             
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 
       SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
@@ -460,37 +460,37 @@
 
 
 
-0*** USER INFORMATION MESSAGE 3028      B =   42     BBAR =    3
-                                        C =    0     CBAR =   38
-                                        R =   41
+0*** USER INFORMATION MESSAGE 3028      B =   21     BBAR =    3
+                                        C =   22     CBAR =   38
+                                        R =   23
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATC12 (N =    42)
      TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =   42     BBAR =    3
-                                        C =    0     CBAR =   38
-                                        R =   41
+0*** USER INFORMATION MESSAGE 3028      B =   21     BBAR =    3
+                                        C =   22     CBAR =   38
+                                        R =   23
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATC12 (N =    42)
      TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =   42     BBAR =    3
-                                        C =    0     CBAR =   38
-                                        R =   41
+0*** USER INFORMATION MESSAGE 3028      B =   21     BBAR =    3
+                                        C =   22     CBAR =   38
+                                        R =   23
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATC12 (N =    42)
      TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =   42     BBAR =    3
-                                        C =    0     CBAR =   38
-                                        R =   41
+0*** USER INFORMATION MESSAGE 3028      B =   21     BBAR =    3
+                                        C =   22     CBAR =   38
+                                        R =   23
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH5 (N =    42)
      TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =   42     BBAR =    3
-                                        C =    0     CBAR =   38
-                                        R =   41
+0*** USER INFORMATION MESSAGE 3028      B =   21     BBAR =    3
+                                        C =   22     CBAR =   38
+                                        R =   23
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH5 (N =    42)
      TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =   42     BBAR =    3
-                                        C =    0     CBAR =   38
-                                        R =   41
+0*** USER INFORMATION MESSAGE 3028      B =   21     BBAR =    3
+                                        C =   22     CBAR =   38
+                                        R =   23
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH5 (N =    42)
      TIME ESTIMATE =        0 SECONDS
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =       1
@@ -538,7 +538,7 @@
    3.799999E+00     M      2.049129E+03                                                                                             
    3.899998E+00     M      2.057171E+03                                                                                             
    3.999998E+00     M      2.064302E+03                                                                                             
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =       2
@@ -550,17 +550,17 @@
    2.000000E-01     M     -3.233884E+02                                                                                             
    3.000000E-01     M     -2.056410E+02                                                                                             
    4.000000E-01     M      4.530802E+00                                                                                             
-   5.000000E-01     M     -4.254551E+01                                                                                             
+   5.000000E-01     M     -4.254552E+01                                                                                             
    6.000000E-01     M     -1.455252E+02                                                                                             
    7.000000E-01     M     -6.785139E+01                                                                                             
-   8.000001E-01     M      4.404532E+00                                                                                             
+   8.000001E-01     M      4.404530E+00                                                                                             
    9.000001E-01     M     -3.001151E+01                                                                                             
    1.000000E+00     M     -4.671599E+01                                                                                             
    1.100000E+00     M      2.552000E+02                                                                                             
    1.200000E+00     M      6.299708E+02                                                                                             
    1.300000E+00     M      4.055769E+02                                                                                             
    1.400000E+00     M     -2.158279E+01                                                                                             
-   1.500000E+00     M      6.732692E+01                                                                                             
+   1.500000E+00     M      6.732693E+01                                                                                             
    1.600000E+00     M      2.897078E+02                                                                                             
    1.700000E+00     M      1.361279E+02                                                                                             
    1.800000E+00     M     -1.919178E+01                                                                                             
@@ -570,23 +570,23 @@
    2.200000E+00     M     -3.021485E+02                                                                                             
    2.300000E+00     M     -1.950714E+02                                                                                             
    2.400000E+00     M      2.697474E+01                                                                                             
-   2.500000E+00     M     -9.954362E+00                                                                                             
+   2.500000E+00     M     -9.954363E+00                                                                                             
    2.600000E+00     M     -1.414489E+02                                                                                             
    2.700000E+00     M     -7.214790E+01                                                                                             
    2.799999E+00     M      2.180060E+01                                                                                             
-   2.899999E+00     M     -1.844680E+01                                                                                             
+   2.899999E+00     M     -1.844681E+01                                                                                             
    2.999999E+00     M     -4.828806E+01                                                                                             
    3.099999E+00     M     -1.919609E+01                                                                                             
    3.199999E+00     M     -4.433830E+00                                                                                             
-   3.299999E+00     M     -4.865645E+00                                                                                             
-   3.399999E+00     M     -9.923552E+00                                                                                             
-   3.499999E+00     M     -1.482608E+01                                                                                             
+   3.299999E+00     M     -4.865647E+00                                                                                             
+   3.399999E+00     M     -9.923551E+00                                                                                             
+   3.499999E+00     M     -1.482607E+01                                                                                             
    3.599999E+00     M     -2.733706E+00                                                                                             
-   3.699999E+00     M      3.870291E+00                                                                                             
-   3.799999E+00     M     -7.013243E+00                                                                                             
-   3.899998E+00     M     -6.330206E+00                                                                                             
+   3.699999E+00     M      3.870288E+00                                                                                             
+   3.799999E+00     M     -7.013242E+00                                                                                             
+   3.899998E+00     M     -6.330204E+00                                                                                             
    3.999998E+00     M      3.274930E+00                                                                                             
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =      12
@@ -598,12 +598,12 @@
    2.000000E-01     M     -1.959787E-02                                                                                             
    3.000000E-01     M     -1.715913E-02                                                                                             
    4.000000E-01     M     -1.478000E-02                                                                                             
-   5.000000E-01     M     -6.099390E-03                                                                                             
+   5.000000E-01     M     -6.099392E-03                                                                                             
    6.000000E-01     M     -6.095685E-03                                                                                             
    7.000000E-01     M     -9.238104E-03                                                                                             
-   8.000001E-01     M     -3.204322E-03                                                                                             
+   8.000001E-01     M     -3.204321E-03                                                                                             
    9.000001E-01     M      2.945676E-04                                                                                             
-   1.000000E+00     M      1.709031E-02                                                                                             
+   1.000000E+00     M      1.709032E-02                                                                                             
    1.100000E+00     M      4.383964E-02                                                                                             
    1.200000E+00     M      3.836089E-02                                                                                             
    1.300000E+00     M      3.214826E-02                                                                                             
@@ -611,30 +611,30 @@
    1.500000E+00     M      1.209897E-02                                                                                             
    1.600000E+00     M      1.124370E-02                                                                                             
    1.700000E+00     M      1.879607E-02                                                                                             
-   1.800000E+00     M      7.562626E-03                                                                                             
+   1.800000E+00     M      7.562625E-03                                                                                             
    1.900000E+00     M      1.079836E-03                                                                                             
    2.000000E+00     M     -2.338417E-03                                                                                             
    2.100000E+00     M     -1.770538E-02                                                                                             
    2.200000E+00     M     -1.851005E-02                                                                                             
    2.300000E+00     M     -1.365891E-02                                                                                             
    2.400000E+00     M     -1.274791E-02                                                                                             
-   2.500000E+00     M     -5.750407E-03                                                                                             
-   2.600000E+00     M     -4.206952E-03                                                                                             
+   2.500000E+00     M     -5.750408E-03                                                                                             
+   2.600000E+00     M     -4.206953E-03                                                                                             
    2.700000E+00     M     -8.766697E-03                                                                                             
-   2.799999E+00     M     -4.215207E-03                                                                                             
-   2.899999E+00     M     -1.371027E-04                                                                                             
+   2.799999E+00     M     -4.215206E-03                                                                                             
+   2.899999E+00     M     -1.371026E-04                                                                                             
    2.999999E+00     M     -3.644642E-03                                                                                             
    3.099999E+00     M     -3.141016E-03                                                                                             
-   3.199999E+00     M     -2.529900E-04                                                                                             
-   3.299999E+00     M     -1.330223E-03                                                                                             
+   3.199999E+00     M     -2.529903E-04                                                                                             
+   3.299999E+00     M     -1.330222E-03                                                                                             
    3.399999E+00     M     -1.397377E-03                                                                                             
-   3.499999E+00     M     -2.492325E-04                                                                                             
-   3.599999E+00     M     -9.410278E-04                                                                                             
-   3.699999E+00     M     -7.913045E-04                                                                                             
-   3.799999E+00     M     -1.431881E-04                                                                                             
+   3.499999E+00     M     -2.492329E-04                                                                                             
+   3.599999E+00     M     -9.410276E-04                                                                                             
+   3.699999E+00     M     -7.913050E-04                                                                                             
+   3.799999E+00     M     -1.431876E-04                                                                                             
    3.899998E+00     M     -1.237293E-03                                                                                             
    3.999998E+00     M     -1.110661E-02                                                                                             
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -685,7 +685,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -736,7 +736,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -787,7 +787,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                            F     R     A     M     E
@@ -849,7 +849,7 @@
   3.9000E+00                                                                                                                        
   4.0000E+00                                                                                                                        
              +---------------------------------------------------------------------------------------------------------------------+
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                            F     R     A     M     E
@@ -911,7 +911,7 @@
   3.9000E+00                                                                                                                        
   4.0000E+00                                                                                                                        
              +---------------------------------------------------------------------------------------------------------------------+
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                            F     R     A     M     E
@@ -973,7 +973,7 @@
   3.9000E+00                                                                                                                        
   4.0000E+00                                                                                                                        
              +---------------------------------------------------------------------------------------------------------------------+
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =       1
@@ -993,7 +993,7 @@
    1.000000E+00     G      0.0            0.0           -2.884605E+03   0.0            0.0            0.0                           
    1.100000E+00     G      0.0            0.0           -3.558311E+03   0.0            0.0            0.0                           
    1.200000E+00     G      0.0            0.0           -3.973629E+03   0.0            0.0            0.0                           
-   1.300000E+00     G      0.0            0.0           -4.061572E+03   0.0            0.0            0.0                           
+   1.300000E+00     G      0.0            0.0           -4.061571E+03   0.0            0.0            0.0                           
    1.400000E+00     G      0.0            0.0           -3.922640E+03   0.0            0.0            0.0                           
    1.500000E+00     G      0.0            0.0           -3.675712E+03   0.0            0.0            0.0                           
    1.600000E+00     G      0.0            0.0           -3.321182E+03   0.0            0.0            0.0                           
@@ -1021,7 +1021,7 @@
    3.799999E+00     G      0.0            0.0            2.050000E+03   0.0            0.0            0.0                           
    3.899998E+00     G      0.0            0.0            2.057991E+03   0.0            0.0            0.0                           
    3.999998E+00     G      0.0            0.0            2.063498E+03   0.0            0.0            0.0                           
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =       9
@@ -1041,7 +1041,7 @@
    1.000000E+00     G      0.0            0.0           -2.934821E+03   0.0            0.0            0.0                           
    1.100000E+00     G      0.0            0.0           -3.268601E+03   0.0            0.0            0.0                           
    1.200000E+00     G      0.0            0.0           -3.259712E+03   0.0            0.0            0.0                           
-   1.300000E+00     G      0.0            0.0           -3.599415E+03   0.0            0.0            0.0                           
+   1.300000E+00     G      0.0            0.0           -3.599414E+03   0.0            0.0            0.0                           
    1.400000E+00     G      0.0            0.0           -3.937008E+03   0.0            0.0            0.0                           
    1.500000E+00     G      0.0            0.0           -3.595702E+03   0.0            0.0            0.0                           
    1.600000E+00     G      0.0            0.0           -2.997221E+03   0.0            0.0            0.0                           
@@ -1069,7 +1069,7 @@
    3.799999E+00     G      0.0            0.0            2.042119E+03   0.0            0.0            0.0                           
    3.899998E+00     G      0.0            0.0            2.050786E+03   0.0            0.0            0.0                           
    3.999998E+00     G      0.0            0.0            2.065570E+03   0.0            0.0            0.0                           
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =      10
@@ -1089,7 +1089,7 @@
    1.000000E+00     G      0.0            0.0           -2.938882E+03   0.0            0.0            0.0                           
    1.100000E+00     G      0.0            0.0           -3.301117E+03   0.0            0.0            0.0                           
    1.200000E+00     G      0.0            0.0           -3.298004E+03   0.0            0.0            0.0                           
-   1.300000E+00     G      0.0            0.0           -3.611803E+03   0.0            0.0            0.0                           
+   1.300000E+00     G      0.0            0.0           -3.611802E+03   0.0            0.0            0.0                           
    1.400000E+00     G      0.0            0.0           -3.964294E+03   0.0            0.0            0.0                           
    1.500000E+00     G      0.0            0.0           -3.619564E+03   0.0            0.0            0.0                           
    1.600000E+00     G      0.0            0.0           -2.994708E+03   0.0            0.0            0.0                           
@@ -1117,7 +1117,7 @@
    3.799999E+00     G      0.0            0.0            2.042271E+03   0.0            0.0            0.0                           
    3.899998E+00     G      0.0            0.0            2.050609E+03   0.0            0.0            0.0                           
    3.999998E+00     G      0.0            0.0            2.069288E+03   0.0            0.0            0.0                           
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =      11
@@ -1137,7 +1137,7 @@
    1.000000E+00     G      0.0            0.0           -2.883321E+03   0.0            0.0            0.0                           
    1.100000E+00     G      0.0            0.0           -3.575487E+03   0.0            0.0            0.0                           
    1.200000E+00     G      0.0            0.0           -4.005847E+03   0.0            0.0            0.0                           
-   1.300000E+00     G      0.0            0.0           -4.078747E+03   0.0            0.0            0.0                           
+   1.300000E+00     G      0.0            0.0           -4.078746E+03   0.0            0.0            0.0                           
    1.400000E+00     G      0.0            0.0           -3.925651E+03   0.0            0.0            0.0                           
    1.500000E+00     G      0.0            0.0           -3.682825E+03   0.0            0.0            0.0                           
    1.600000E+00     G      0.0            0.0           -3.332505E+03   0.0            0.0            0.0                           
@@ -1165,7 +1165,7 @@
    3.799999E+00     G      0.0            0.0            2.050315E+03   0.0            0.0            0.0                           
    3.899998E+00     G      0.0            0.0            2.058197E+03   0.0            0.0            0.0                           
    3.999998E+00     G      0.0            0.0            2.063936E+03   0.0            0.0            0.0                           
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =      12
@@ -1177,57 +1177,57 @@
    2.000000E-01     G      0.0            0.0            1.627891E+03   0.0           -1.959787E-02   0.0                           
    3.000000E-01     G      0.0            0.0            1.347901E+03   0.0           -1.715913E-02   0.0                           
    4.000000E-01     G      0.0            0.0            1.051157E+03   0.0           -1.478000E-02   0.0                           
-   5.000000E-01     G      0.0            0.0            4.867600E+02   0.0           -6.099390E-03   0.0                           
+   5.000000E-01     G      0.0            0.0            4.867600E+02   0.0           -6.099392E-03   0.0                           
    6.000000E-01     G      0.0            0.0           -1.925656E+02   0.0           -6.095685E-03   0.0                           
    7.000000E-01     G      0.0            0.0           -7.743488E+02   0.0           -9.238104E-03   0.0                           
-   8.000001E-01     G      0.0            0.0           -1.411195E+03   0.0           -3.204322E-03   0.0                           
+   8.000001E-01     G      0.0            0.0           -1.411195E+03   0.0           -3.204321E-03   0.0                           
    9.000001E-01     G      0.0            0.0           -2.168667E+03   0.0            2.945676E-04   0.0                           
-   1.000000E+00     G      0.0            0.0           -2.923285E+03   0.0            1.709031E-02   0.0                           
+   1.000000E+00     G      0.0            0.0           -2.923285E+03   0.0            1.709032E-02   0.0                           
    1.100000E+00     G      0.0            0.0           -3.413547E+03   0.0            4.383964E-02   0.0                           
    1.200000E+00     G      0.0            0.0           -3.556477E+03   0.0            3.836089E-02   0.0                           
-   1.300000E+00     G      0.0            0.0           -3.770319E+03   0.0            3.214826E-02   0.0                           
+   1.300000E+00     G      0.0            0.0           -3.770318E+03   0.0            3.214826E-02   0.0                           
    1.400000E+00     G      0.0            0.0           -3.975433E+03   0.0            2.892523E-02   0.0                           
    1.500000E+00     G      0.0            0.0           -3.660235E+03   0.0            1.209897E-02   0.0                           
    1.600000E+00     G      0.0            0.0           -3.099033E+03   0.0            1.124370E-02   0.0                           
    1.700000E+00     G      0.0            0.0           -2.748942E+03   0.0            1.879607E-02   0.0                           
-   1.800000E+00     G      0.0            0.0           -2.306479E+03   0.0            7.562626E-03   0.0                           
+   1.800000E+00     G      0.0            0.0           -2.306479E+03   0.0            7.562625E-03   0.0                           
    1.900000E+00     G      0.0            0.0           -1.610208E+03   0.0            1.079836E-03   0.0                           
    2.000000E+00     G      0.0            0.0           -9.302242E+02   0.0           -2.338417E-03   0.0                           
    2.100000E+00     G      0.0            0.0           -4.031587E+02   0.0           -1.770538E-02   0.0                           
    2.200000E+00     G      0.0            0.0            8.815584E+00   0.0           -1.851005E-02   0.0                           
    2.300000E+00     G      0.0            0.0            4.686604E+02   0.0           -1.365891E-02   0.0                           
    2.400000E+00     G      0.0            0.0            9.400486E+02   0.0           -1.274791E-02   0.0                           
-   2.500000E+00     G      0.0            0.0            1.173980E+03   0.0           -5.750407E-03   0.0                           
-   2.600000E+00     G      0.0            0.0            1.268070E+03   0.0           -4.206952E-03   0.0                           
+   2.500000E+00     G      0.0            0.0            1.173980E+03   0.0           -5.750408E-03   0.0                           
+   2.600000E+00     G      0.0            0.0            1.268070E+03   0.0           -4.206953E-03   0.0                           
    2.700000E+00     G      0.0            0.0            1.479060E+03   0.0           -8.766697E-03   0.0                           
-   2.799999E+00     G      0.0            0.0            1.672758E+03   0.0           -4.215207E-03   0.0                           
-   2.899999E+00     G      0.0            0.0            1.726080E+03   0.0           -1.371027E-04   0.0                           
+   2.799999E+00     G      0.0            0.0            1.672758E+03   0.0           -4.215206E-03   0.0                           
+   2.899999E+00     G      0.0            0.0            1.726080E+03   0.0           -1.371026E-04   0.0                           
    2.999999E+00     G      0.0            0.0            1.783370E+03   0.0           -3.644642E-03   0.0                           
    3.099999E+00     G      0.0            0.0            1.871678E+03   0.0           -3.141016E-03   0.0                           
-   3.199999E+00     G      0.0            0.0            1.919771E+03   0.0           -2.529900E-04   0.0                           
-   3.299999E+00     G      0.0            0.0            1.953757E+03   0.0           -1.330223E-03   0.0                           
+   3.199999E+00     G      0.0            0.0            1.919771E+03   0.0           -2.529903E-04   0.0                           
+   3.299999E+00     G      0.0            0.0            1.953757E+03   0.0           -1.330222E-03   0.0                           
    3.399999E+00     G      0.0            0.0            1.984225E+03   0.0           -1.397377E-03   0.0                           
-   3.499999E+00     G      0.0            0.0            1.999495E+03   0.0           -2.492325E-04   0.0                           
-   3.599999E+00     G      0.0            0.0            2.023528E+03   0.0           -9.410278E-04   0.0                           
-   3.699999E+00     G      0.0            0.0            2.044230E+03   0.0           -7.913045E-04   0.0                           
-   3.799999E+00     G      0.0            0.0            2.044917E+03   0.0           -1.431881E-04   0.0                           
+   3.499999E+00     G      0.0            0.0            1.999495E+03   0.0           -2.492329E-04   0.0                           
+   3.599999E+00     G      0.0            0.0            2.023528E+03   0.0           -9.410276E-04   0.0                           
+   3.699999E+00     G      0.0            0.0            2.044230E+03   0.0           -7.913050E-04   0.0                           
+   3.799999E+00     G      0.0            0.0            2.044917E+03   0.0           -1.431876E-04   0.0                           
    3.899998E+00     G      0.0            0.0            2.052797E+03   0.0           -1.237293E-03   0.0                           
    3.999998E+00     G      0.0            0.0            2.070141E+03   0.0           -1.110661E-02   0.0                           
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =    1040
                                              D I S P L A C E M E N T   V E C T O R
  
        TIME       TYPE          T1             T2             T3             R1             R2             R3
-   0.0              G      0.0            0.0           -2.065000E+03   0.0            6.731597E-02   0.0                           
+   0.0              G      0.0            0.0           -2.065000E+03   0.0            6.731599E-02   0.0                           
    1.000000E-01     G      0.0            0.0           -1.840742E+03   0.0            3.367608E-01   0.0                           
    2.000000E-01     G      0.0            0.0           -1.425895E+03   0.0            3.380474E-01   0.0                           
-   3.000000E-01     G      0.0            0.0           -1.227091E+03   0.0            1.253194E-01   0.0                           
+   3.000000E-01     G      0.0            0.0           -1.227091E+03   0.0            1.253195E-01   0.0                           
    4.000000E-01     G      0.0            0.0           -1.025317E+03   0.0            2.678292E-01   0.0                           
    5.000000E-01     G      0.0            0.0           -4.442044E+02   0.0            2.057975E-01   0.0                           
    6.000000E-01     G      0.0            0.0            2.659633E+02   0.0           -1.845283E-02   0.0                           
-   7.000000E-01     G      0.0            0.0            8.212620E+02   0.0            1.095910E-01   0.0                           
+   7.000000E-01     G      0.0            0.0            8.212620E+02   0.0            1.095909E-01   0.0                           
    8.000001E-01     G      0.0            0.0            1.423960E+03   0.0            1.489908E-01   0.0                           
    9.000001E-01     G      0.0            0.0            2.181396E+03   0.0           -2.270356E-02   0.0                           
    1.000000E+00     G      0.0            0.0            2.940364E+03   0.0           -7.351378E-02   0.0                           
@@ -1246,70 +1246,70 @@
    2.300000E+00     G      0.0            0.0           -3.551423E+02   0.0            1.065937E-01   0.0                           
    2.400000E+00     G      0.0            0.0           -9.345301E+02   0.0            1.823113E-01   0.0                           
    2.500000E+00     G      0.0            0.0           -1.146651E+03   0.0            2.218429E-01   0.0                           
-   2.600000E+00     G      0.0            0.0           -1.197411E+03   0.0           -2.317571E-02   0.0                           
-   2.700000E+00     G      0.0            0.0           -1.435183E+03   0.0            5.793651E-02   0.0                           
+   2.600000E+00     G      0.0            0.0           -1.197411E+03   0.0           -2.317569E-02   0.0                           
+   2.700000E+00     G      0.0            0.0           -1.435183E+03   0.0            5.793652E-02   0.0                           
    2.799999E+00     G      0.0            0.0           -1.666673E+03   0.0            1.706785E-01   0.0                           
-   2.899999E+00     G      0.0            0.0           -1.717493E+03   0.0           -4.257999E-03   0.0                           
-   2.999999E+00     G      0.0            0.0           -1.759039E+03   0.0           -8.691472E-03   0.0                           
-   3.099999E+00     G      0.0            0.0           -1.852182E+03   0.0            8.955585E-02   0.0                           
+   2.899999E+00     G      0.0            0.0           -1.717493E+03   0.0           -4.258006E-03   0.0                           
+   2.999999E+00     G      0.0            0.0           -1.759039E+03   0.0           -8.691471E-03   0.0                           
+   3.099999E+00     G      0.0            0.0           -1.852182E+03   0.0            8.955584E-02   0.0                           
    3.199999E+00     G      0.0            0.0           -1.916274E+03   0.0            1.237864E-02   0.0                           
-   3.299999E+00     G      0.0            0.0           -1.952131E+03   0.0           -7.688681E-03   0.0                           
+   3.299999E+00     G      0.0            0.0           -1.952131E+03   0.0           -7.688685E-03   0.0                           
    3.399999E+00     G      0.0            0.0           -1.974613E+03   0.0            4.373835E-02   0.0                           
-   3.499999E+00     G      0.0            0.0           -1.991376E+03   0.0            4.274135E-03   0.0                           
-   3.599999E+00     G      0.0            0.0           -2.022439E+03   0.0           -3.832770E-03   0.0                           
-   3.699999E+00     G      0.0            0.0           -2.043165E+03   0.0            2.981649E-02   0.0                           
+   3.499999E+00     G      0.0            0.0           -1.991376E+03   0.0            4.274127E-03   0.0                           
+   3.599999E+00     G      0.0            0.0           -2.022439E+03   0.0           -3.832775E-03   0.0                           
+   3.699999E+00     G      0.0            0.0           -2.043165E+03   0.0            2.981650E-02   0.0                           
    3.799999E+00     G      0.0            0.0           -2.041035E+03   0.0            2.749624E-03   0.0                           
-   3.899998E+00     G      0.0            0.0           -2.049771E+03   0.0           -3.204419E-03   0.0                           
+   3.899998E+00     G      0.0            0.0           -2.049771E+03   0.0           -3.204417E-03   0.0                           
    3.999998E+00     G      0.0            0.0           -2.065000E+03   0.0            6.731126E-02   0.0                           
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
       POINT-ID =      11
                                F O R C E S   O F   S I N G L E - P O I N T   C O N S T R A I N T
  
        TIME       TYPE          T1             T2             T3             R1             R2             R3
-   0.0              G      0.0            0.0            0.0            2.183848E+05  -3.129227E+06  -2.566727E+06                  
+   0.0              G      0.0            0.0            0.0            2.183848E+05  -3.129228E+06  -2.566727E+06                  
    1.000000E-01     G      0.0            0.0            0.0            1.263607E+08  -3.057032E+07   1.039209E+08                  
    2.000000E-01     G      0.0            0.0            0.0            2.625764E+08  -3.081452E+07   2.280248E+08                  
-   3.000000E-01     G      0.0            0.0            0.0            1.597191E+08  -4.173928E+06   1.394008E+08                  
-   4.000000E-01     G      0.0            0.0            0.0            1.853801E+06  -2.137149E+07  -2.679841E+06                  
-   5.000000E-01     G      0.0            0.0            0.0            4.040058E+07  -1.976333E+07   3.232064E+07                  
-   6.000000E-01     G      0.0            0.0            0.0            1.135909E+08   3.763945E+06   1.001285E+08                  
-   7.000000E-01     G      0.0            0.0            0.0            5.432723E+07  -8.480056E+06   4.685491E+07                  
-   8.000001E-01     G      0.0            0.0            0.0            2.149711E+05  -1.396424E+07  -1.649101E+06                  
+   3.000000E-01     G      0.0            0.0            0.0            1.597191E+08  -4.173926E+06   1.394008E+08                  
+   4.000000E-01     G      0.0            0.0            0.0            1.853801E+06  -2.137149E+07  -2.679840E+06                  
+   5.000000E-01     G      0.0            0.0            0.0            4.040059E+07  -1.976333E+07   3.232064E+07                  
+   6.000000E-01     G      0.0            0.0            0.0            1.135909E+08   3.763944E+06   1.001285E+08                  
+   7.000000E-01     G      0.0            0.0            0.0            5.432723E+07  -8.480057E+06   4.685491E+07                  
+   8.000001E-01     G      0.0            0.0            0.0            2.149732E+05  -1.396424E+07  -1.649099E+06                  
    9.000001E-01     G      0.0            0.0            0.0            2.325135E+07   2.235383E+06   2.050128E+07                  
-   1.000000E+00     G      0.0            0.0            0.0            3.209130E+07   7.879564E+05   3.316812E+07                  
+   1.000000E+00     G      0.0            0.0            0.0            3.209130E+07   7.879577E+05   3.316812E+07                  
    1.100000E+00     G      0.0            0.0            0.0           -2.328166E+08   5.307591E+07  -1.909846E+08                  
    1.200000E+00     G      0.0            0.0            0.0           -5.126238E+08   6.428875E+07  -4.450427E+08                  
-   1.300000E+00     G      0.0            0.0            0.0           -3.142871E+08   5.886242E+06  -2.746721E+08                  
-   1.400000E+00     G      0.0            0.0            0.0            7.045690E+06   3.822940E+07   1.453728E+07                  
-   1.500000E+00     G      0.0            0.0            0.0           -6.778433E+07   4.173703E+07  -5.286811E+07                  
+   1.300000E+00     G      0.0            0.0            0.0           -3.142871E+08   5.886244E+06  -2.746721E+08                  
+   1.400000E+00     G      0.0            0.0            0.0            7.045688E+06   3.822940E+07   1.453728E+07                  
+   1.500000E+00     G      0.0            0.0            0.0           -6.778433E+07   4.173703E+07  -5.286812E+07                  
    1.600000E+00     G      0.0            0.0            0.0           -2.263909E+08  -8.494424E+06  -1.995502E+08                  
    1.700000E+00     G      0.0            0.0            0.0           -1.088090E+08   1.406240E+07  -9.385459E+07                  
    1.800000E+00     G      0.0            0.0            0.0            6.470390E+06   2.958301E+07   9.968214E+06                  
-   1.900000E+00     G      0.0            0.0            0.0           -4.408196E+07  -4.497932E+06  -3.800243E+07                  
-   2.000000E+00     G      0.0            0.0            0.0           -6.976742E+07   7.189631E+05  -6.361345E+07                  
+   1.900000E+00     G      0.0            0.0            0.0           -4.408196E+07  -4.497931E+06  -3.800243E+07                  
+   2.000000E+00     G      0.0            0.0            0.0           -6.976742E+07   7.189639E+05  -6.361345E+07                  
    2.100000E+00     G      0.0            0.0            0.0            9.006582E+07  -1.408925E+07   7.330578E+07                  
    2.200000E+00     G      0.0            0.0            0.0            2.462900E+08  -3.313196E+07   2.140517E+08                  
    2.300000E+00     G      0.0            0.0            0.0            1.504838E+08  -3.050913E+06   1.319378E+08                  
-   2.400000E+00     G      0.0            0.0            0.0           -1.796644E+07  -1.243421E+07  -1.939175E+07                  
+   2.400000E+00     G      0.0            0.0            0.0           -1.796643E+07  -1.243421E+07  -1.939175E+07                  
    2.500000E+00     G      0.0            0.0            0.0            1.575665E+07  -2.195536E+07   1.033125E+07                  
    2.600000E+00     G      0.0            0.0            0.0            1.108252E+08   3.735462E+06   9.777962E+07                  
    2.700000E+00     G      0.0            0.0            0.0            5.659907E+07  -2.733828E+06   4.928219E+07                  
    2.799999E+00     G      0.0            0.0            0.0           -1.248470E+07  -1.562547E+07  -1.329508E+07                  
-   2.899999E+00     G      0.0            0.0            0.0            1.571370E+07   1.192701E+06   1.318123E+07                  
+   2.899999E+00     G      0.0            0.0            0.0            1.571370E+07   1.192701E+06   1.318124E+07                  
    2.999999E+00     G      0.0            0.0            0.0            3.745797E+07   1.622424E+06   3.301228E+07                  
-   3.099999E+00     G      0.0            0.0            0.0            1.638992E+07  -8.416312E+06   1.375774E+07                  
-   3.199999E+00     G      0.0            0.0            0.0            3.757446E+06  -3.425022E+05   2.966157E+06                  
-   3.299999E+00     G      0.0            0.0            0.0            4.085077E+06   1.338628E+06   3.334162E+06                  
-   3.399999E+00     G      0.0            0.0            0.0            9.067506E+06  -4.423534E+06   7.534812E+06                  
-   3.499999E+00     G      0.0            0.0            0.0            1.162640E+07  -1.855681E+04   1.021559E+07                  
-   3.599999E+00     G      0.0            0.0            0.0            1.974876E+06   9.949681E+05   1.642066E+06                  
-   3.699999E+00     G      0.0            0.0            0.0           -2.116461E+06  -2.848249E+06  -2.281756E+06                  
-   3.799999E+00     G      0.0            0.0            0.0            5.799250E+06   6.556927E+03   4.975876E+06                  
-   3.899998E+00     G      0.0            0.0            0.0            5.116264E+06   1.069724E+06   4.319332E+06                  
-   3.999998E+00     G      0.0            0.0            0.0            2.178739E+05  -3.129088E+06  -2.566980E+06                  
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+   3.099999E+00     G      0.0            0.0            0.0            1.638992E+07  -8.416311E+06   1.375774E+07                  
+   3.199999E+00     G      0.0            0.0            0.0            3.757446E+06  -3.425021E+05   2.966158E+06                  
+   3.299999E+00     G      0.0            0.0            0.0            4.085079E+06   1.338629E+06   3.334163E+06                  
+   3.399999E+00     G      0.0            0.0            0.0            9.067506E+06  -4.423535E+06   7.534812E+06                  
+   3.499999E+00     G      0.0            0.0            0.0            1.162639E+07  -1.855667E+04   1.021558E+07                  
+   3.599999E+00     G      0.0            0.0            0.0            1.974876E+06   9.949682E+05   1.642066E+06                  
+   3.699999E+00     G      0.0            0.0            0.0           -2.116458E+06  -2.848250E+06  -2.281754E+06                  
+   3.799999E+00     G      0.0            0.0            0.0            5.799249E+06   6.557036E+03   4.975874E+06                  
+   3.899998E+00     G      0.0            0.0            0.0            5.116262E+06   1.069724E+06   4.319330E+06                  
+   3.999998E+00     G      0.0            0.0            0.0            2.178738E+05  -3.129088E+06  -2.566980E+06                  
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -1360,7 +1360,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -1411,7 +1411,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -1442,7 +1442,7 @@
       WITHIN THE FRAME X-LIMITS       (X =  0.000000E+00 TO  X =  3.999998E+00)
 
 
-                              THE SMALLEST Y-VALUE = -4.078747E+03 AT X =   1.300000E+00
+                              THE SMALLEST Y-VALUE = -4.078746E+03 AT X =   1.300000E+00
 
 
                               THE LARGEST  Y-VALUE =  2.063936E+03 AT X =   0.000000E+00
@@ -1453,7 +1453,7 @@
      WITHIN THE X-LIMITS OF ALL DATA (X =  0.000000E+00 TO  X =  3.999998E+00)
 
 
-                              THE SMALLEST Y-VALUE = -4.078747E+03 AT X =   1.300000E+00
+                              THE SMALLEST Y-VALUE = -4.078746E+03 AT X =   1.300000E+00
 
 
                               THE LARGEST  Y-VALUE =  2.063936E+03 AT X =   0.000000E+00
@@ -1462,7 +1462,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -1513,7 +1513,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -1564,7 +1564,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 
@@ -1615,7 +1615,7 @@
 
 
                                              E N D   O F   S U M M A R Y
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                            F     R     A     M     E
@@ -1677,7 +1677,7 @@
   3.9000E+00                                                                                                                        
   4.0000E+00                                                                                                                        
              +---------------------------------------------------------------------------------------------------------------------+
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    40
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    40
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                            F     R     A     M     E
@@ -1739,7 +1739,7 @@
   3.9000E+00                                                                                                                        
   4.0000E+00                                                                                                                        
              +---------------------------------------------------------------------------------------------------------------------+
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    41
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    41
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                            F     R     A     M     E
@@ -1801,7 +1801,7 @@
   3.9000E+00                                                                                                                        
   4.0000E+00                                                                                                                        
              +---------------------------------------------------------------------------------------------------------------------+
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    42
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    42
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                            F     R     A     M     E
@@ -1863,7 +1863,7 @@
   3.9000E+00                                                                                                                        
   4.0000E+00                                                                                                                        
              +---------------------------------------------------------------------------------------------------------------------+
-1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    43
+1 JET TRANSPORT WING DYNAMIC ANALYSIS                                   / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    43
       NASTRAN DEMONSTRATION PROBLEM NO. D11-03-2A                                                                                   
 0     SYMMETRIC RESPONSE , SQUARE EDGE GUST , TRANSIENT ANALYSIS                                                                    
 0                                                            F     R     A     M     E
@@ -1932,7 +1932,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  JET TRANSPORT WING DYNAMIC ANALYSIS                                
- DATE: 12/27/16
- END TIME: 12:10:43
+ DATE: 12/19/26
+ END TIME: 20:44:15
  TOTAL WALL CLOCK TIME      0 SEC.
  

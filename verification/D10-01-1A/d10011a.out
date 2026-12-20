@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -59,7 +59,7 @@
      MATGPR   GPLD,USETD,SILD,PHIA // C,N,H / C,N,A  $                               
      ENDALTER $                                                                      
      CEND                                                                            
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -81,7 +81,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   135, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -134,7 +134,7 @@
                    45-        +IGC13  -1.0    .0      -1.0    10.0    10.0    6       6                       
                    46-        EIGP    11      .0      .0      2                                               
                    47-        EIGR    1       INV     .0      1.0     1       2       2               +E1     
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -189,7 +189,7 @@
                    92-        MPC     100     8       2       1.0     101     2       -1.0            +MPC2   
                    93-        +MPC2           101     6       -.491                                           
                    94-        MPC     100     8       6       1.0     101     6       -1.0                    
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -239,7 +239,7 @@
                   134-        TF      20      1080                            8.5+4                   +TX     
                   135-        +TX     1       6       -4.25+6                                                 
                               ENDDATA
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -291,7 +291,7 @@
       19  PRTMSG   PLOTX1// $                                                     
 
       20  LABEL    P1 $                                                           
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -346,7 +346,7 @@
       40  EQUIV    KGGX,KGG/NOGENL $                                              
 
       41  COND     LBL11,NOGENL $                                                 
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -400,7 +400,7 @@
       61  COND     LBL5,OMIT $                                                    
 
       62  SMP1     USET,KFF,,,/GO,KAA,KOO,LOO,,,,, $                              
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -454,7 +454,7 @@
       83  CASE     CASECC,/CASEXX/*CEIGN*/S,N,REPEATE/S,N,NOLOOP $                
 
       84  MTRXIN   CASEXX,MATPOOL,EQDYN,,TFPOOL/K2PP,M2PP,B2PP/LUSETD/S,N,        
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -508,7 +508,7 @@
      102  LABEL    LBLNOA $                                                       
 
      103  SDR2     CASEXX,CSTM,MPT,DIT,EQDYN,SILD,,,,CLAMA,QPC,CPHIP,EST,,,/      
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -546,7 +546,7 @@
 0*** USER INFORMATION MESSAGE -  GRID-POINT RESEQUENCING PROCESSOR BANDIT IS NOT USED DUE TO
      THE PRESENCE OF SEQGP CARDS
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -568,7 +568,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION MASS4    ELEMENTS (ELEMENT TYPE  28) STARTING WITH ID     2001
 0*** USER INFORMATION MESSAGE 3113,
      EMG MODULE PROCESSING DOUBLE PRECISION CONM2    ELEMENTS (ELEMENT TYPE  30) STARTING WITH ID      101
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
  
@@ -616,7 +616,7 @@
                                       *  0.000000000D+00  1.000000000D+00  0.000000000D+00  *
                                       *  0.000000000D+00  0.000000000D+00  1.000000000D+00  *
                                       ***                                                 ***
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -627,7 +627,7 @@
 0*** USER WARNING MESSAGE 3017
 0    ONE OR MORE POTENTIAL SINGULARITIES HAVE NOT BEEN REMOVED BY SINGLE OR MULTI-POINT CONSTRAINTS.
      (USER COULD REQUEST NASTRAN AUTOMATIC SPC GENERATION VIA A 'PARAM AUTOSPC' BULK DATA CARD)
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
  
@@ -639,7 +639,7 @@
            100   G          1          2                                                                                            
            100   G          1          6                                                                                            
             19   G          1          2                                                                                            
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -654,7 +654,7 @@
                         6 ROOTS BELOW   4.828913E+03
                         3 ROOTS BELOW   5.607305E+02
                         7 ROOTS BELOW   1.085725E+04
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
  
@@ -678,7 +678,7 @@
 
 0                                       (* 1 OR MORE ROOT OUTSIDE FR.RANGE.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
  
@@ -704,7 +704,7 @@
         5         3        1.739272E+03        4.170459E+01        6.637491E+00        1.000000E+00        1.739272E+03             
         6         4        4.828728E+03        6.948904E+01        1.105952E+01        1.000000E+00        4.828728E+03             
         7         7        1.085697E+04        1.041968E+02        1.658343E+01        1.000000E+00        1.085697E+04             
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
 0                PHIA                                                                                                               
@@ -752,7 +752,7 @@
            101 R3 -1.32400E-04        9 T2 -2.32554E-03        9 R3 -1.30147E-04       10 T2 -4.28925E-03       10 R3 -1.02218E-04
            100 T2 -5.03083E-03      100 R3  1.56878E-05       12 T2 -3.82320E-03       12 R3  1.23357E-04       13 T2 -1.15833E-03
             13 R3  1.86546E-04       14 T2  2.04075E-03       14 R3  1.85968E-04       15 T2  4.70531E-03       15 R3  1.25040E-04
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
 0                PHIA                                                                                                               
@@ -778,7 +778,7 @@
             13 R3 -2.69997E-04       14 T2 -5.46088E-03       14 R3 -1.55439E-05       15 T2 -3.19606E-03       15 R3  2.70613E-04
             16 T2  2.57352E-03       19 T2 -6.65810E-03     1001  S  8.12610E-03     1002  S  3.67233E-04     1003  S  1.26729E-05
           1004  S  1.90941E-05
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -819,7 +819,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
                                         C =    4     CBAR =    3
                                         R =    6
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -859,88 +859,7 @@
                                         R =    6
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
      TIME ESTIMATE =        0 SECONDS
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
-      NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
-
-      FLEXIBLE STRUCTURE CASE                                                                                                       
-
-
-
-
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
-      NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
-
-      FLEXIBLE STRUCTURE CASE                                                                                                       
-
-
-
-
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
-                                        C =    4     CBAR =    3
-                                        R =    6
-0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
-     TIME ESTIMATE =        0 SECONDS
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -981,7 +900,7 @@
 0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
                                         C =    4     CBAR =    3
                                         R =    6
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 
       FLEXIBLE STRUCTURE CASE                                                                                                       
@@ -1021,7 +940,88 @@
                                         R =    6
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
      TIME ESTIMATE =        0 SECONDS
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
+      NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
+
+      FLEXIBLE STRUCTURE CASE                                                                                                       
+
+
+
+
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
+      NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
+
+      FLEXIBLE STRUCTURE CASE                                                                                                       
+
+
+
+
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+0*** USER INFORMATION MESSAGE 3028      B =    3     BBAR =    4
+                                        C =    4     CBAR =    3
+                                        R =    6
+0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATCH2 (N =    14)
+     TIME ESTIMATE =        0 SECONDS
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
  
@@ -1040,7 +1040,7 @@
 
 0                                       (* EIGENVALUES OUTSIDE FREQ. RANGE 
                                          SEE NASTRAN U.M. VOL II, SECTION 2.7.3)
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
  
@@ -1063,7 +1063,7 @@
                    12         -2.000000E+00    8.035714E+00              6.233998E+00       353.1243         11                     
                    13         -2.000000E+00    8.821428E+00              6.037257E+00       350.2773         11                     
                    14         -2.000000E+00    9.607142E+00              5.848268E+00       346.8303         11                     
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
  
@@ -1073,7 +1073,7 @@
                       1           2         -1.414853E+00    -1.312848E-19              0.0                   0.0                   
                       2           1         -5.075583E-01    -8.188429E-01          1.303229E-01          1.239697E+00              
                       3           3          5.202224E-01     3.824517E+00          6.086907E-01         -2.720461E-01              
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
       COMPLEX EIGENVALUE = -1.414853E+00, -1.312848E-19    (CYCLIC FREQUENCY =  2.089462E-20HZ)
@@ -1099,7 +1099,7 @@
                            180.0000                                                                                                 
 0         1080      E      5.153737E-04                                                                                             
                             -0.0000                                                                                                 
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
       COMPLEX EIGENVALUE = -5.075583E-01, -8.188429E-01    (CYCLIC FREQUENCY =  1.303229E-01HZ)
@@ -1125,7 +1125,7 @@
                            180.4945                                                                                                 
 0         1080      E      2.191593E-03                                                                                             
                            129.0040                                                                                                 
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
       COMPLEX EIGENVALUE =  5.202224E-01,  3.824517E+00    (CYCLIC FREQUENCY =  6.086907E-01HZ)
@@ -1140,7 +1140,7 @@
 0         1020      E      1.004457E-21   2.047490E-19                                                                              
                             50.8779        48.9835                                                                                  
 0         1030      E      2.736893E-03                                                                                             
-                           228.1013                                                                                                 
+                           228.1012                                                                                                 
 0         1040      E      2.000000E-03                                                                                             
                             -0.0000                                                                                                 
 0         1050      E      2.000000E-03                                                                                             
@@ -1151,7 +1151,7 @@
                            181.2862                                                                                                 
 0         1080      E      4.303362E-06                                                                                             
                             48.1516                                                                                                 
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
       COMPLEX EIGENVALUE = -1.414853E+00, -1.312848E-19    (CYCLIC FREQUENCY =  2.089462E-20HZ)
@@ -1181,7 +1181,7 @@
                            180.0000                                                                                                 
 0         1080      E      5.153737E-04                                                                                             
                             -0.0000                                                                                                 
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
       COMPLEX EIGENVALUE = -5.075583E-01, -8.188429E-01    (CYCLIC FREQUENCY =  1.303229E-01HZ)
@@ -1194,7 +1194,7 @@
 0          100      G      0.0            1.995967E-04   0.0            0.0            0.0            4.130849E-05                  
                              0.0           53.7251         0.0            0.0            0.0          243.5831                      
 0          101      G      0.0            2.251623E-03   0.0            0.0            0.0            4.097108E-05                  
-                             0.0           63.2521         0.0            0.0            0.0          244.5509                      
+                             0.0           63.2521         0.0            0.0            0.0          244.5508                      
 0         1010      E      2.250608E-03   4.130849E-03                                                                              
                            124.0834       243.5831                                                                                  
 0         1020      E      2.833627E-21   1.061599E-18                                                                              
@@ -1211,7 +1211,7 @@
                            180.4945                                                                                                 
 0         1080      E      2.191593E-03                                                                                             
                            129.0040                                                                                                 
-1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM                / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN DEMONSTRATION PROBLEM NO. D10-01-1A                                                                                   
 0     FLEXIBLE STRUCTURE CASE                                                                                                       
       COMPLEX EIGENVALUE =  5.202224E-01,  3.824517E+00    (CYCLIC FREQUENCY =  6.086907E-01HZ)
@@ -1230,7 +1230,7 @@
 0         1020      E      1.004457E-21   2.047490E-19                                                                              
                             50.8779        48.9835                                                                                  
 0         1030      E      2.736893E-03                                                                                             
-                           228.1013                                                                                                 
+                           228.1012                                                                                                 
 0         1040      E      2.000000E-03                                                                                             
                             -0.0000                                                                                                 
 0         1050      E      2.000000E-03                                                                                             
@@ -1248,7 +1248,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  COMPLEX EIGENVALUE ANALYSIS OF A ROCKET CONTROL SYSTEM             
- DATE: 12/27/16
- END TIME: 11:13:10
+ DATE: 12/19/26
+ END TIME: 20:44:15
  TOTAL WALL CLOCK TIME      0 SEC.
  

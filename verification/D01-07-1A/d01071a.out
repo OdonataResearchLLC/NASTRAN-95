@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,1                                                                       
      TIME  5                                                                         
      CEND                                                                            
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     5
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 0     EXTERNAL PRESSURE LOADING                                                                                                     
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -76,7 +76,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    56, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     6
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 0     EXTERNAL PRESSURE LOADING                                                                                                     
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -129,7 +129,7 @@
                    45-        MOMENT  1       4       0       1.0     14.73849.0      -30.5275                
                    46-        MOMENT  1       5       0       1.0     14.73710.0      -40.6554                
                    47-        MOMENT  1       6       0       1.0     629.9624.0      -503.492                
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     7
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 
       EXTERNAL PRESSURE LOADING                                                                                                     
@@ -152,7 +152,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     8
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 
       EXTERNAL PRESSURE LOADING                                                                                                     
@@ -163,11 +163,11 @@
 0*** USER INFORMATION MESSAGE 3113,
      EMG MODULE PROCESSING DOUBLE PRECISION TORDRG   ELEMENTS (ELEMENT TYPE  38) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
-     FOR SUBCASE NUMBER     1, EPSILON SUB E =   1.2740757E-12
+     FOR SUBCASE NUMBER     1, EPSILON SUB E =   1.2777684E-12
 0*** SYSTEM WARNING MESSAGE 3022
 +                                 (SEE PROG. MANUAL SEC. 4.9.7, OR USERS' MANUAL P. 6.5-3)
      DATA BLOCK ONRGY1   MAY BE REQUIRED AS INPUT AND IS NOT OUTPUT BY A PREVIOUS MODULE IN THE CURRENT DMAP ROUTE.
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     9
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 0     EXTERNAL PRESSURE LOADING                                                                                                     
  
@@ -188,7 +188,7 @@
             12      G     -2.046372E-05   0.0           -7.944898E-05  -2.101134E-05  -3.285147E-06  -1.583342E-06                  
             13      G     -2.309796E-06   0.0           -2.593311E-05  -1.352425E-05  -3.788745E-06  -3.284960E-06                  
             14      G      0.0            0.0            0.0            0.0           -3.883259E-06  -5.282909E-06                  
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    10
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 0     EXTERNAL PRESSURE LOADING                                                                                                     
  
@@ -208,7 +208,7 @@
             11      G     -4.175840E+02   0.0           -7.533520E+02   1.301903E+01   0.0           -1.417150E+02                  
             12      G     -4.712660E+02   0.0           -7.843180E+02   1.264240E+01   0.0           -1.505330E+02                  
             13      G     -5.268910E+02   0.0           -8.113400E+02   1.229669E+01   0.0           -1.590920E+02                  
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    11
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 0     EXTERNAL PRESSURE LOADING                                                                                                     
  
@@ -241,7 +241,7 @@
               2       -9.162055E+03      0.0               7.104332E+03      6.593794E+03      2.234602E+00     -8.787732E+01       
 0      13     1        8.635139E+03      0.0              -7.915689E+03     -6.581488E+03     -2.228422E+00     -7.119440E+01       
               2       -8.704303E+03      0.0               7.882532E+03      1.198978E+04      2.884626E-03     -1.733398E-02       
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    12
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 0     EXTERNAL PRESSURE LOADING                                                                                                     
  
@@ -281,7 +281,7 @@
 0      11    1       -4.080479E+01           -1.595191E+01        2.157442E+00           -2.887537E+00        2.268575E+00          
              2       -4.001025E+01           -1.310438E+01        5.966252E+00           -1.989860E+00        2.828775E+00          
              3       -3.918151E+01           -1.050479E+01        1.054323E+01           -8.650403E-01        3.356083E+00          
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    13
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 0     EXTERNAL PRESSURE LOADING                                                                                                     
  
@@ -294,7 +294,7 @@
 0      13    1       -3.751236E+01           -6.677407E+00        2.253946E+01            2.195416E+00        3.520725E+00          
              2       -3.669323E+01           -5.826451E+00        2.981250E+01            4.122759E+00        5.717581E+00          
              3       -3.594828E+01           -5.992583E+00        3.667900E+01            6.114406E+00        3.136902E+00          
-1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    14
+1 SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                            / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-07-1A                                                                                   
 
       EXTERNAL PRESSURE LOADING                                                                                                     
@@ -312,7 +312,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  SPHERICAL SHELL WITH TOROIDAL RING ELEMENT                         
- DATE: 10/ 2/16
- END TIME: 18:21:20
+ DATE:  4/27/25
+ END TIME: 10:59:53
  TOTAL WALL CLOCK TIME      0 SEC.
  

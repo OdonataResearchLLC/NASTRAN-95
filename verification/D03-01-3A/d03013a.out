@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -62,7 +62,7 @@
      DIAG    14                                                                      
      TIME    35                                                                      
      CEND                                                                            
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     5
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -106,7 +106,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    77, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     6
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -159,7 +159,7 @@
                    45-        PLOTEL  337     93      91              338     91      89                      
                    46-        PLOTEL  339     111     89              340     89      67                      
                    47-        PLOTEL  341     67      69              342     69      71                      
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     7
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 
                                                                                                                                     
@@ -201,7 +201,7 @@
 0*** USER INFORMATION MESSAGE, THE FOLLOWING PROPERTY IDS ARE PRESENT BUT NOT USED -
 
            101
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     8
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -252,7 +252,7 @@
       16  PARAM    //*MPY*/PFILE/0/0 $                                            
 
       17  COND     P1,JUMPPLOT $                                                  
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     9
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 
                                                                                                                                     
@@ -307,7 +307,7 @@
       37  OFP      OGPWG,,,,,//S,N,CARDNO $                                       
 
       38  LABEL    LGPWG $                                                        
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    10
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 
                                                                                                                                     
@@ -362,7 +362,7 @@
       59  EQUIV    MFF,MAA/OMIT $                                                 
 
       60  COND     LBL5,OMIT $                                                    
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    11
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 
                                                                                                                                     
@@ -416,7 +416,7 @@
       80  OFP      OQM1,,,,,//S,N,CARDNO $                                        
 
       81  LABEL    NOMPCF $                                                       
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    12
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 
                                                                                                                                     
@@ -471,7 +471,7 @@
      102  LABEL    FINIS $                                                        
 
      103  PURGE    DUMMY/ALWAYS $                                                 
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    13
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 
                                                                                                                                     
@@ -482,7 +482,7 @@
 
      104  END      $                                                              
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    14
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
 
@@ -500,7 +500,7 @@
                            10      20 1.0E+00 1.0E+00     126 0.0E+00 0.0E+00
                            35       5      35      34       0       0
 0*** USER INFORMATION MESSAGE, PLOT FILE GOES TO PLT2
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    15
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -542,7 +542,7 @@
                                                  ORIGIN     10  USED IN THIS PLOT                                                   
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    16
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 
                                                                                                                                     
@@ -552,7 +552,7 @@
 
 0*** USER INFORMATION MESSAGE 3113,
      EMG MODULE PROCESSING DOUBLE PRECISION QUAD1    ELEMENTS (ELEMENT TYPE  19) STARTING WITH ID        1
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    17
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
  
@@ -603,7 +603,7 @@
                         1 ROOTS BELOW   1.293333E+02
                         2 ROOTS BELOW   2.025893E+02
                         4 ROOTS BELOW   8.112073E+02
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    18
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
  
@@ -627,7 +627,7 @@
 
 0                                       (* 3X EST.ROOTS IN RANGE SPECIFIED.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    19
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
  
@@ -649,7 +649,7 @@
         1         2        3.237408E+01        5.689823E+00        9.055634E-01        1.030220E+04        3.335242E+05             
         2         1        2.022407E+02        1.422113E+01        2.263364E+00        1.030220E+04        2.083523E+06             
         3         3        8.111597E+02        2.848087E+01        4.532870E+00        5.601166E+03        4.543440E+06             
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    20
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.323741E+02    (CYCLIC FREQUENCY =  9.055634E-01 HZ)
@@ -703,7 +703,7 @@
             88      G      0.0            0.0            0.0            0.0            1.398354E-01   0.0                           
            111      G      0.0            0.0            1.000000E+00  -1.490334E-11   0.0            0.0                           
            112      G      0.0            0.0            9.876884E-01  -1.214832E-11   2.455098E-02   0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    21
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.323741E+02    (CYCLIC FREQUENCY =  9.055634E-01 HZ)
@@ -720,7 +720,7 @@
            119      G      0.0            0.0            3.090170E-01   1.807359E-11   1.492598E-01   0.0                           
            120      G      0.0            0.0            1.564345E-01   9.792861E-12   1.550088E-01   0.0                           
            121      G      0.0            0.0            0.0            0.0            1.569410E-01   0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    22
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.202241E+03    (CYCLIC FREQUENCY =  2.263364E+00 HZ)
@@ -774,7 +774,7 @@
             88      G      0.0            0.0            0.0            0.0            1.263835E-01   0.0                           
            111      G      0.0            0.0            1.015333E-12  -3.145222E-01   0.0            0.0                           
            112      G      0.0            0.0            1.038475E-12  -3.106499E-01  -4.743083E-14   0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    23
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.202241E+03    (CYCLIC FREQUENCY =  2.263364E+00 HZ)
@@ -791,7 +791,7 @@
            119      G      0.0            0.0            5.702399E-13  -9.719270E-02   2.522106E-13   0.0                           
            120      G      0.0            0.0            2.981461E-13  -4.920211E-02   2.902316E-13   0.0                           
            121      G      0.0            0.0            0.0            0.0            3.036900E-13   0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    24
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.811160E+03    (CYCLIC FREQUENCY =  4.532870E+00 HZ)
@@ -845,7 +845,7 @@
             88      G      0.0            0.0            0.0            0.0           -1.328318E-01   0.0                           
            111      G      0.0            0.0            1.000000E+00  -5.376103E-16   0.0            0.0                           
            112      G      0.0            0.0            9.536365E-01  -8.468153E-16   9.140213E-02   0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    25
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.811160E+03    (CYCLIC FREQUENCY =  4.532870E+00 HZ)
@@ -862,7 +862,7 @@
            119      G      0.0            0.0           -8.476044E-02   7.834463E-16  -2.458214E-03   0.0                           
            120      G      0.0            0.0           -5.856040E-02   5.559727E-16  -4.933063E-02   0.0                           
            121      G      0.0            0.0            0.0            0.0           -6.626496E-02   0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    26
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.323741E+02    (CYCLIC FREQUENCY =  9.055634E-01 HZ)
@@ -901,7 +901,7 @@
            110      G      0.0            0.0           -2.832498E+04   9.970744E+01   0.0            0.0                           
            111      G      0.0            0.0            0.0            0.0           -8.809728E+04   0.0                           
            121      G      0.0            0.0           -2.867768E+04   5.828304E-06   0.0            0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    27
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.202241E+03    (CYCLIC FREQUENCY =  2.263364E+00 HZ)
@@ -940,7 +940,7 @@
            110      G      0.0            0.0           -2.544192E+04  -1.249022E+03   0.0            0.0                           
            111      G      0.0            0.0            0.0            0.0            5.041531E-06   0.0                           
            121      G      0.0            0.0           -3.699194E-06  -1.313250E+03   0.0            0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    28
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.811160E+03    (CYCLIC FREQUENCY =  4.532870E+00 HZ)
@@ -979,7 +979,7 @@
            110      G      0.0            0.0            1.928358E+04  -3.864536E+02   0.0            0.0                           
            111      G      0.0            0.0            0.0            0.0           -3.816448E+05   0.0                           
            121      G      0.0            0.0            8.737829E+03   7.712515E-10   0.0            0.0                           
-1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    29
+1 VIBRATIONS OF A 10 BY 20 PLATE                                        / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. D03-01-3A                                                                                   
 0                                                                                                                                   
                                                   MESSAGES FROM THE PLOT MODULE                                                   
@@ -1029,7 +1029,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  VIBRATIONS OF A 10 BY 20 PLATE                                     
- DATE: 12/26/16
- END TIME: 19:26:52
+ DATE:  7/11/25
+ END TIME: 17:33: 3
  TOTAL WALL CLOCK TIME      0 SEC.
  

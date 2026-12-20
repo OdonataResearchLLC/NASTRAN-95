@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,0                                                                       
      TIME  10                                                                        
      CEND                                                                            
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     5
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -84,7 +84,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    66, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     6
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -137,7 +137,7 @@
                    45-        GRID    18              10.     2.      .0                                      
                    46-        GRID    19              12.     .0      .0                                      
                    47-        GRID    20              12.     1.      .0                                      
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     7
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 
                                                                                                                                     
@@ -165,7 +165,7 @@
                    65-        SPC1    1       12      1       2       3                                       
                    66-        TEMPD   30      60.                                                             
                               ENDDATA
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     8
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -212,7 +212,7 @@
                                         NO. OF SEQGP CARDS GENERATED                   9
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE     9
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0                                                                                                                                   
 
@@ -239,7 +239,7 @@
      FOR SUBCASE NUMBER     2, EPSILON SUB E =   5.3632856E-18
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     3, EPSILON SUB E =   6.1083637E-15
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    10
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     CONSISTENT LOADING (FORCE RATIO 1 TO 4 TO 1)                                                           SUBCASE 1              
  
@@ -279,7 +279,7 @@
             31      G      9.981259E-03   0.0            0.0            0.0            0.0            0.0                           
             32      G      9.981259E-03  -1.000001E-04   0.0            0.0            0.0            0.0                           
             33      G      9.981260E-03  -2.000004E-04   0.0            0.0            0.0            0.0                           
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    11
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     UNIFORM TEMPERATURE LOAD                                                                               SUBCASE 2              
  
@@ -319,7 +319,7 @@
             31      G      1.225421E-02   0.0            0.0            0.0            0.0            0.0                           
             32      G      8.729980E-03   7.510907E-03   0.0            0.0            0.0            0.0                           
             33      G     -2.891717E-02   4.273563E-02   0.0            0.0            0.0            0.0                           
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    12
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     LUMPED STRESS LOADING (FORCE RATIO 1 TO 2 TO 1)                                                        SUBCASE  3             
  
@@ -359,7 +359,7 @@
             31      G      1.005263E-02   0.0            0.0            0.0            0.0            0.0                           
             32      G      9.936554E-03  -1.383498E-04   0.0            0.0            0.0            0.0                           
             33      G      1.008871E-02  -2.452084E-04   0.0            0.0            0.0            0.0                           
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    13
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     CONSISTENT LOADING (FORCE RATIO 1 TO 4 TO 1)                                                           SUBCASE 1              
  
@@ -369,7 +369,7 @@
             31      G      2.000000E+03   0.0            0.0            0.0            0.0            0.0                           
             32      G      8.000000E+03   0.0            0.0            0.0            0.0            0.0                           
             33      G      2.000000E+03   0.0            0.0            0.0            0.0            0.0                           
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    14
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     LUMPED STRESS LOADING (FORCE RATIO 1 TO 2 TO 1)                                                        SUBCASE  3             
  
@@ -379,7 +379,7 @@
             31      G      3.000000E+03   0.0            0.0            0.0            0.0            0.0                           
             32      G      6.000000E+03   0.0            0.0            0.0            0.0            0.0                           
             33      G      3.000000E+03   0.0            0.0            0.0            0.0            0.0                           
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    15
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     CONSISTENT LOADING (FORCE RATIO 1 TO 4 TO 1)                                                           SUBCASE 1              
  
@@ -399,7 +399,7 @@
             25      G      0.0            1.702238E-02   0.0            0.0            0.0            0.0                           
             28      G      0.0           -1.374118E-02   0.0            0.0            0.0            0.0                           
             31      G      0.0            3.539163E-04   0.0            0.0            0.0            0.0                           
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    16
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     UNIFORM TEMPERATURE LOAD                                                                               SUBCASE 2              
  
@@ -419,7 +419,7 @@
             25      G      0.0            2.670373E+05   0.0            0.0            0.0            0.0                           
             28      G      0.0           -1.842167E+05   0.0            0.0            0.0            0.0                           
             31      G      0.0            5.528037E+04   0.0            0.0            0.0            0.0                           
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    17
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     LUMPED STRESS LOADING (FORCE RATIO 1 TO 2 TO 1)                                                        SUBCASE  3             
  
@@ -439,7 +439,7 @@
             25      G      0.0           -6.352297E+01   0.0            0.0            0.0            0.0                           
             28      G      0.0            1.107143E+02   0.0            0.0            0.0            0.0                           
             31      G      0.0           -5.063141E+01   0.0            0.0            0.0            0.0                           
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    18
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     CONSISTENT LOADING (FORCE RATIO 1 TO 4 TO 1)                                                           SUBCASE 1              
  
@@ -461,7 +461,7 @@
 0       4       1    1.510844E+03  -9.485535E+00   2.749512E+00   1.036188E-01   1.510849E+03  -9.490540E+00   7.601697E+02         
                 3    1.498408E+03  -5.586243E-01  -2.802734E-01  -1.071304E-02   1.498408E+03  -5.585938E-01   7.494832E+02         
                 5    1.494937E+03   2.541504E-01   9.992523E-01   3.830440E-02   1.494937E+03   2.534790E-01   7.473419E+02         
-                C    1.501396E+03  -3.263245E+00   1.156006E+00   4.401940E-02   1.501397E+03  -3.264038E+00   7.523304E+02         
+                C    1.501396E+03  -3.263245E+00   1.156006E+00   4.401941E-02   1.501397E+03  -3.264038E+00   7.523304E+02         
 0       5       1    1.499889E+03  -1.221313E-01   3.281250E-01   1.253336E-02   1.499889E+03  -1.222534E-01   7.500056E+02         
                 3    1.501581E+03   1.583313E+00  -1.442383E+00  -5.509499E-02   1.501582E+03   1.581970E+00   7.500002E+02         
                 5    1.498932E+03  -4.541016E-01  -5.892944E-02  -2.251861E-03   1.498932E+03  -4.541016E-01   7.496929E+02         
@@ -471,7 +471,7 @@
                 5    1.500401E+03  -1.049805E-02  -8.071899E-02  -3.082392E-03   1.500401E+03  -1.049805E-02   7.502059E+02         
                 C    1.499866E+03   2.270508E-01  -9.570312E-02  -3.656470E-03   1.499866E+03   2.270508E-01   7.498196E+02         
 0       7       1    1.500006E+03   6.286621E-03  -1.757812E-02  -6.714350E-04   1.500006E+03   6.347656E-03   7.499999E+02         
-                3    1.499899E+03  -1.102905E-01   8.618164E-02   3.291876E-03   1.499899E+03  -1.103516E-01   7.500045E+02         
+                3    1.499899E+03  -1.102905E-01   8.618164E-02   3.291877E-03   1.499899E+03  -1.103516E-01   7.500045E+02         
                 5    1.500066E+03   4.589844E-02   4.600525E-03   1.757247E-04   1.500066E+03   4.589844E-02   7.500103E+02         
                 C    1.499991E+03  -1.953125E-02   2.441406E-02   9.325421E-04   1.499991E+03  -1.953125E-02   7.500051E+02         
 0       8       1    1.500059E+03  -3.802490E-02   1.562500E-02   5.967925E-04   1.500059E+03  -3.796387E-02   7.500485E+02         
@@ -482,7 +482,7 @@
                 3    1.500006E+03   6.469727E-03  -3.906250E-03  -1.492078E-04   1.500006E+03   6.469727E-03   7.499998E+02         
                 5    1.499996E+03  -3.417969E-03  -1.350403E-03  -5.158161E-05   1.499996E+03  -3.417969E-03   7.499998E+02         
                 C    1.499999E+03   1.220703E-03   0.0            0.0            1.499999E+03   1.220703E-03   7.499989E+02         
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    19
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     CONSISTENT LOADING (FORCE RATIO 1 TO 4 TO 1)                                                           SUBCASE 1              
  
@@ -493,7 +493,7 @@
                 3    1.500002E+03  -1.831055E-04   0.0            0.0            1.500002E+03  -2.441406E-04   7.500011E+02         
                 5    1.500002E+03  -4.882812E-04   1.350403E-03   5.158150E-05   1.500002E+03  -4.882812E-04   7.500012E+02         
                 C    1.500000E+03   7.324219E-04  -9.765625E-04  -3.730196E-05   1.500000E+03   7.324219E-04   7.499996E+02         
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    20
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     UNIFORM TEMPERATURE LOAD                                                                               SUBCASE 2              
  
@@ -536,7 +536,7 @@
                 3   -1.474903E+05  -1.244024E+05  -6.380066E+04  -5.012802E+01  -7.110973E+04  -2.007830E+05   6.483662E+04         
                 5   -1.543237E+05  -1.566916E+05  -3.705479E+04  -4.408499E+01  -1.184339E+05  -1.925813E+05   3.707370E+04         
                 C   -1.931409E+05  -1.923845E+05  -1.202743E+04  -4.590048E+01  -1.807293E+05  -2.047961E+05   1.203337E+04         
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    21
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     UNIFORM TEMPERATURE LOAD                                                                               SUBCASE 2              
  
@@ -547,7 +547,7 @@
                 3   -1.536569E+05  -1.997694E+05   1.692154E+04   1.813794E+01  -1.481137E+05  -2.053126E+05   2.859944E+04         
                 5   -1.481571E+05  -3.238655E+04  -4.869570E+04  -6.996397E+01  -1.462807E+04  -1.659156E+05   7.564374E+04         
                 C   -1.818592E+05  -1.814863E+05   2.820434E+03   4.689087E+01  -1.788461E+05  -1.844993E+05   2.826588E+03         
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    22
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     LUMPED STRESS LOADING (FORCE RATIO 1 TO 2 TO 1)                                                        SUBCASE  3             
  
@@ -580,8 +580,8 @@
                 C    1.499808E+03  -1.042480E-01  -4.931641E-02  -1.883858E-03   1.499808E+03  -1.042480E-01   7.499562E+02         
 0       7       1    1.495435E+03   1.457397E+00   1.320312E+00   5.063546E-02   1.495436E+03   1.456238E+00   7.469901E+02         
                 3    1.496574E+03  -8.294067E-01  -1.405273E+00  -5.377051E-02   1.496575E+03  -8.308105E-01   7.487030E+02         
-                5    1.504500E+03  -7.231445E-01  -1.804817E+00  -6.869959E-02   1.504502E+03  -7.252808E-01   7.526137E+02         
-                C    1.498836E+03  -3.149414E-02  -6.289062E-01  -2.404059E-02   1.498836E+03  -3.173828E-02   7.494340E+02         
+                5    1.504500E+03  -7.231445E-01  -1.804817E+00  -6.869958E-02   1.504502E+03  -7.252808E-01   7.526137E+02         
+                C    1.498836E+03  -3.149414E-02  -6.289062E-01  -2.404060E-02   1.498836E+03  -3.173828E-02   7.494340E+02         
 0       8       1    1.502419E+03  -1.188513E+01   3.046875E-01   1.152827E-02   1.502419E+03  -1.188513E+01   7.571522E+02         
                 3    1.505408E+03   2.685532E+01  -3.311523E+00  -1.283248E-01   1.505416E+03   2.684796E+01   7.392839E+02         
                 5    1.495664E+03  -1.689453E-01   1.208138E+00   4.627597E-02   1.495665E+03  -1.699219E-01   7.479175E+02         
@@ -590,7 +590,7 @@
                 3    1.513057E+03   3.309448E+00   7.600586E+00   2.884369E-01   1.513095E+03   3.271179E+00   7.549119E+02         
                 5    1.421270E+03   1.002734E+01   1.826542E+01   7.414020E-01   1.421506E+03   9.790955E+00   7.058575E+02         
                 C    1.530057E+03   3.486084E+00   1.621045E+01   6.083248E-01   1.530229E+03   3.313965E+00   7.634574E+02         
-1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / OCT  2, 16 / PAGE    23
+1 2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                      / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D01-09-2A                                                                                   
 0     LUMPED STRESS LOADING (FORCE RATIO 1 TO 2 TO 1)                                                        SUBCASE  3             
  
@@ -598,7 +598,7 @@
 0 ELEMENT     POINT       STRESSES IN ELEMENT COORD SYSTEM             PRINCIPAL STRESSES (ZERO SHEAR)             MAX
     ID.        NO.     NORMAL-X       NORMAL-Y       SHEAR-XY        ANGLE          MAJOR          MINOR          SHEAR
 0      10       1    1.475501E+03   1.244442E+02  -2.943164E+01  -1.247351E+00   1.476142E+03   1.238033E+02   6.761694E+02         
-                3    1.624542E+03  -1.373778E+02  -3.127290E+02  -9.772093E+00   1.678403E+03  -1.912386E+02   9.348207E+02         
+                3    1.624542E+03  -1.373778E+02  -3.127290E+02  -9.772092E+00   1.678403E+03  -1.912386E+02   9.348207E+02         
                 5    1.309787E+03  -1.138135E+01   2.970793E+02   1.210725E+01   1.373515E+03  -7.510895E+01   7.243118E+02         
                 C    1.469942E+03  -8.104980E+00  -1.502881E+01  -5.825041E-01   1.470095E+03  -8.257812E+00   7.391765E+02         
 
@@ -608,7 +608,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  2 X 1 X 10 FIXED-FREE BEAM USING CTRIM6 ELEMENTS                   
- DATE: 10/ 2/16
- END TIME: 18:29:57
+ DATE:  4/27/25
+ END TIME: 11:13:17
  TOTAL WALL CLOCK TIME      0 SEC.
  

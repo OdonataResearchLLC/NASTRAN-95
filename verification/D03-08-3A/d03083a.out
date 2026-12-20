@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -56,7 +56,7 @@
      TIME  14                                                                        
      DIAG  21,22                                                                     
      CEND                                                                            
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -71,7 +71,7 @@
                   7      VECTOR = ALL                                                                    
                   8      MPCFORCE = ALL                                                                  
                   9      BEGIN BULK                                                                      
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                                             I N P U T   B U L K   D A T A   D E C K   E C H O                                     
@@ -124,7 +124,7 @@
                               CONM2   290155  200155          6.124                                                         
                               CONM2   390153  200153          458.000                                 MR BLADE              
                               CONM2   490153  200153          489.500                                 MR HUB                
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 
       NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
@@ -179,7 +179,7 @@
                               MAT1    1       1.0+6   1.0+6                                                                 
                               MAT1    10      1.0     1.0                                                                   
                               MAT1    57      3.2+6   .8+6    .32                                                           
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 
       NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
@@ -220,7 +220,7 @@
 
                         TOTAL COUNT=    122
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -273,7 +273,7 @@
                    45-        CONM2   290155  200155          6.124                                           
                    46-        CONM2   390153  200153          458.000                                 MR BLADE
                    47-        CONM2   490153  200153          489.500                                 MR HUB  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 
       NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
@@ -328,7 +328,7 @@
                    92-        MAT1    1       1.0+6   1.0+6                                                   
                    93-        MAT1    10      1.0     1.0                                                     
                    94-        MAT1    57      3.2+6   .8+6    .32                                             
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 
       NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
@@ -365,7 +365,7 @@
                   121-        PBAR    450007  1       100.    120.07  120.07  91.088                          
                   122-        SUPORT  209     123456                                                          
                               ENDDATA
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -412,7 +412,7 @@
                                         NO. OF SEQGP CARDS GENERATED                   7
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 
@@ -438,7 +438,7 @@
 0*** USER WARNING MESSAGE 3041
 0EXTERNAL GRID POINT        0 DOES NOT EXIST OR IS NOT A GEOMETRIC GRID POINT.
      THE BASIC ORIGIN WILL BE USED.
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
  
@@ -486,7 +486,7 @@
                                       *  0.000000000D+00  1.000000000D+00  0.000000000D+00  *
                                       * -2.003466836D-02  0.000000000D+00  9.997992859D-01  *
                                       ***                                                 ***
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 
       NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
@@ -496,7 +496,7 @@
                                                                                                                                     
 0*** USER INFORMATION MESSAGE 3113, RIGID ELEMENTS ARE BEING PROCESSED IN GP4
 
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0*** USER INFORMATION MESSAGE 2118, SUBROUTINE GP4PRT - DIAG 21 SET-DOF VS. DISP SETS FOLLOWS.
@@ -548,7 +548,7 @@
                  43      21187 - 1                                                       43                          40
                  44      21187 - 2                                                       44                          41
                  45      21187 - 3                                                       45                          42
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0              (SIL)
@@ -601,7 +601,7 @@
                  90     200095 - 6                                         23     30     90            12              
                  91     200101 - 1                                                       91                          61
                  92     200101 - 2                                                       92                          62
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0              (SIL)
@@ -654,7 +654,7 @@
                 137     200153 - 5                                         67     74    137            35              
                 138     200153 - 6                                         68     75    138            36              
                 139     200155 - 1                           33     33     69     76    139                            
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0              (SIL)
@@ -690,7 +690,7 @@
                 167        209 - 5                                  40     79     88    167      5                     
                 168        209 - 6                                  41     80     89    168      6                     
 0--- C O L U M N   T O T A L S ---       0      0      9     35     41     80     89    168      6     39      9     79
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0*** USER INFORMATION MESSAGE 2119, SUBROUTINE GP4PRT - DIAG 22 SET DISP SETS VS. DOF FOLLOWS
@@ -705,14 +705,14 @@
      51=    21485-2    21485-3    21485-4   200078-3   200079-1   200079-2   200079-3   200079-4   200079-5   200079-6
      61=   200101-1   200101-2   200101-3   200096-1   200096-2   200096-3   200096-4   200096-5   200096-6   200087-1
      71=   200087-2   200087-3   200087-4   200087-5   200087-6    19765-1    19765-2    19765-3    19765-6
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                                                         SPC DISPLACEMENT SET
 0               -1-        -2-        -3-        -4-        -5-        -6-        -7-        -8-        -9-       -10-
  
       1=    18983-4    18987-4    21183-4    21187-4    21485-1    21485-5    21485-6    19765-4    19765-5
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                                                        OMIT DISPLACEMENT SET
@@ -722,7 +722,7 @@
      11=   200095-5   200095-6   200101-4   200101-5   200101-6   200106-4   200106-5   200106-6   200114-4   200114-5
      21=   200114-6   200121-4   200121-5   200121-6   200129-4   200129-5   200129-6   200137-4   200137-5   200137-6
      31=   200145-4   200145-5   200145-6   200153-4   200153-5   200153-6   200155-4   200155-5   200155-6
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                                                    ANALYSIS DISPLACEMENT SET
@@ -733,14 +733,14 @@
      21=   200129-1   200129-2   200129-3   200137-1   200137-2   200137-3   200145-1   200145-2   200145-3   200153-1
      31=   200153-2   200153-3   200155-1   200155-2   200155-3      209-1      209-2      209-3      209-4      209-5
      41=      209-6
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                                                      SUPORT DISPLACEMENT SET
 0               -1-        -2-        -3-        -4-        -5-        -6-        -7-        -8-        -9-       -10-
  
       1=      209-1      209-2      209-3      209-4      209-5      209-6
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                                                    PERM SPC DISPLACEMENT SET
@@ -750,7 +750,7 @@
 0*** USER WARNING MESSAGE 3017
 0    ONE OR MORE POTENTIAL SINGULARITIES HAVE NOT BEEN REMOVED BY SINGLE OR MULTI-POINT CONSTRAINTS.
      (USER COULD REQUEST NASTRAN AUTOMATIC SPC GENERATION VIA A 'PARAM AUTOSPC' BULK DATA CARD)
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
  
@@ -759,7 +759,7 @@
          ID.   TYPE       ORDER       STRONGEST COMBINATION               WEAKER COMBINATION                 WEAKEST COMBINATION
            209   G          3          1        2        3                                                                          
            209   G          3          4        5        6                                                                          
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 
       NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
@@ -776,7 +776,7 @@
      FOR SUBCASE NUMBER     0, EPSILON SUB E =   3.5812325E-13
 0*** USER INFORMATION MESSAGE 2016, GIVENS TIME ESTIMATE IS        0 SECONDS.
                                     PROBLEM SIZE IS      41, SPILL WILL OCCUR FOR THIS CORE AT A PROBLEM SIZE OF    1413 .
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
  
@@ -808,7 +808,7 @@
 
 
                                     (* NORMAL TERMINATION)
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
  
@@ -858,7 +858,7 @@
        39         3        7.824220E+08        2.797181E+04        4.451851E+03        0.0                 0.0                      
        40         2        1.548007E+09        3.934471E+04        6.261906E+03        0.0                 0.0                      
        41         1        2.871167E+09        5.358327E+04        8.528042E+03        0.0                 0.0                      
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
 0                    E Q U I L I B R I U M   C H E C K   L O A D S
@@ -908,7 +908,7 @@
 0                        SUBCASE       1,   MODE   15,   FREQUENCY   1.646038E+02
 0     -TYPE-        T1             T2             T3             R1             R2             R3
      SPCFORCE   0.000000E+00   0.000000E+00   0.000000E+00   0.000000E+00   0.000000E+00   0.000000E+00
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 
       NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
@@ -919,7 +919,7 @@
 0*** USER WARNING MESSAGE 3041
 0EXTERNAL GRID POINT        0 DOES NOT EXIST OR IS NOT A GEOMETRIC GRID POINT.
      THE BASIC ORIGIN WILL BE USED.
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.000000E+00    (CYCLIC FREQUENCY =  0.000000E+00 HZ)
@@ -955,7 +955,7 @@
         211073      G      1.000000E+00   0.0           -1.387779E-16   0.0            1.273768E-17   0.0                           
         211077      G      1.000000E+00   0.0           -1.387779E-16   0.0            1.273768E-17   0.0                           
         214075      G      1.000000E+00   0.0           -1.942890E-16   0.0            1.273768E-17   0.0                           
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.000000E+00    (CYCLIC FREQUENCY =  0.000000E+00 HZ)
@@ -991,7 +991,7 @@
         211073      G      0.0            1.000000E+00  -9.435926E-17  -7.624991E-18   0.0            0.0                           
         211077      G      0.0            1.000000E+00   9.435926E-17  -7.624991E-18   0.0            0.0                           
         214075      G      0.0            1.000000E+00   0.0           -7.624991E-18   0.0            0.0                           
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.000000E+00    (CYCLIC FREQUENCY =  0.000000E+00 HZ)
@@ -1027,7 +1027,7 @@
         211073      G     -4.699533E-17   0.0            1.000000E+00   0.0            6.361939E-16   0.0                           
         211077      G     -4.699533E-17   0.0            1.000000E+00   0.0            6.361939E-16   0.0                           
         214075      G     -4.699533E-17   0.0            1.000000E+00   0.0            6.361939E-16   0.0                           
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.000000E+00    (CYCLIC FREQUENCY =  0.000000E+00 HZ)
@@ -1063,7 +1063,7 @@
         211073      G     -2.549742E-10   9.538306E-02  -1.446167E-01  -1.168756E-02   7.501072E-12   2.420055E-11                  
         211077      G      3.439893E-10   9.538306E-02   1.446503E-01  -1.168756E-02   7.501072E-12   2.420055E-11                  
         214075      G      4.450754E-11   9.538306E-02   1.680984E-05  -1.168756E-02   7.501072E-12   2.420055E-11                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.000000E+00    (CYCLIC FREQUENCY =  0.000000E+00 HZ)
@@ -1099,7 +1099,7 @@
         211073      G      9.538306E-02   1.366425E-07  -2.163286E-01  -1.674319E-08   1.168756E-02   1.287707E-18                  
         211077      G      9.538306E-02   1.366425E-07  -2.163282E-01  -1.674319E-08   1.168756E-02   1.287707E-18                  
         214075      G      9.538306E-02   1.366425E-07  -2.488198E-01  -1.674319E-08   1.168756E-02   1.287707E-18                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.000000E+00    (CYCLIC FREQUENCY =  0.000000E+00 HZ)
@@ -1135,7 +1135,7 @@
         211073      G     -1.832142E+00   2.667726E+00   1.105698E-01   8.935354E-03  -4.108113E-07   1.480688E-01                  
         211077      G      1.832561E+00   2.667726E+00  -1.105802E-01   8.935354E-03  -4.108113E-07   1.480688E-01                  
         214075      G      2.095621E-04   3.079357E+00  -4.092345E-06   8.935354E-03  -4.108113E-07   1.480688E-01                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.352314E+03    (CYCLIC FREQUENCY =  2.987344E+00 HZ)
@@ -1171,7 +1171,7 @@
         211073      G     -1.642105E-01  -3.500780E-08  -8.885785E-02   1.299901E-08   8.560667E-03  -3.037381E-08                  
         211077      G     -1.642112E-01  -3.500780E-08  -8.885817E-02   1.299901E-08   8.560667E-03  -3.037381E-08                  
         214075      G     -1.642108E-01  -1.194470E-07  -1.126567E-01   1.299901E-08   8.560667E-03  -3.037381E-08                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.449136E+03    (CYCLIC FREQUENCY =  3.372945E+00 HZ)
@@ -1207,7 +1207,7 @@
         211073      G      1.739299E-03  -4.805541E-01  -1.361700E-01  -1.100156E-02   1.929874E-08  -1.405989E-04                  
         211077      G     -1.740524E-03  -4.805541E-01   1.361186E-01  -1.100156E-02   1.929874E-08  -1.405989E-04                  
         214075      G     -6.126497E-07  -4.809450E-01  -2.576091E-05  -1.100156E-02   1.929874E-08  -1.405989E-04                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    40
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    40
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.236499E+05    (CYCLIC FREQUENCY =  2.447569E+01 HZ)
@@ -1243,7 +1243,7 @@
         211073      G      5.614778E-03   6.488153E-02  -4.246736E-01  -3.431684E-02   3.700858E-08  -4.536729E-04                  
         211077      G     -5.613626E-03   6.488153E-02   4.246682E-01  -3.431684E-02   3.700858E-08  -4.536729E-04                  
         214075      G      5.759011E-07   6.362032E-02  -2.778560E-06  -3.431684E-02   3.700858E-08  -4.536729E-04                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    41
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    41
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.284019E+05    (CYCLIC FREQUENCY =  2.682218E+01 HZ)
@@ -1279,7 +1279,7 @@
         211073      G      1.253543E-01   9.891279E-08  -4.054996E-01   7.327110E-08   3.190555E-02  -8.363147E-09                  
         211077      G      1.253541E-01   9.891279E-08  -4.055014E-01   7.327110E-08   3.190555E-02  -8.363147E-09                  
         214075      G      1.253542E-01   7.566326E-08  -4.941979E-01   7.327110E-08   3.190555E-02  -8.363147E-09                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    42
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    42
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.149555E+06    (CYCLIC FREQUENCY =  6.154901E+01 HZ)
@@ -1315,7 +1315,7 @@
         211073      G      7.597543E-01   6.705940E-06   2.209134E-01   2.863408E-07  -3.154721E-02  -2.104087E-08                  
         211077      G      7.597538E-01   6.705940E-06   2.209063E-01   2.863408E-07  -3.154721E-02  -2.104087E-08                  
         214075      G      7.597540E-01   6.647447E-06   3.086111E-01   2.863408E-07  -3.154721E-02  -2.104087E-08                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    43
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    43
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.195345E+06    (CYCLIC FREQUENCY =  7.034309E+01 HZ)
@@ -1351,7 +1351,7 @@
         211073      G      3.132847E-02   7.499348E-01   3.574483E-01   2.888491E-02   2.066946E-07  -2.532040E-03                  
         211077      G     -3.133953E-02   7.499348E-01  -3.574532E-01   2.888491E-02   2.066946E-07  -2.532040E-03                  
         214075      G     -5.530359E-06   7.428957E-01  -3.026236E-06   2.888491E-02   2.066946E-07  -2.532040E-03                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    44
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    44
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.507298E+06    (CYCLIC FREQUENCY =  1.133579E+02 HZ)
@@ -1387,7 +1387,7 @@
         211073      G      2.123807E-01   7.269845E-07   3.302492E-01   9.812811E-08  -3.099398E-02   1.397608E-09                  
         211077      G      2.123807E-01   7.269845E-07   3.302467E-01   9.812811E-08  -3.099398E-02   1.397608E-09                  
         214075      G      2.123807E-01   7.308699E-07   4.164112E-01   9.812811E-08  -3.099398E-02   1.397608E-09                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    45
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    45
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.544614E+06    (CYCLIC FREQUENCY =  1.174531E+02 HZ)
@@ -1423,7 +1423,7 @@
         211073      G      1.574958E-02   3.937154E-01   4.902296E-01   3.961462E-02   1.107352E-07  -1.272781E-03                  
         211077      G     -1.575175E-02   3.937154E-01  -4.902322E-01   3.961462E-02   1.107352E-07  -1.272781E-03                  
         214075      G     -1.083880E-06   3.901770E-01  -1.589800E-06   3.961462E-02   1.107352E-07  -1.272781E-03                  
-1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    46
+1 HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    46
       NASTRAN DEMONSTRATION PROBLEM NO. D03-08-3A (PARAM OPT = -1)                                                                  
 0     NORMAL MODES ANALYSIS USING RIGID ELEMENTS                                                                                    
       EIGENVALUE =  0.106964E+07    (CYCLIC FREQUENCY =  1.646038E+02 HZ)
@@ -1466,7 +1466,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  HELICOPTER MAIN ROTOR PYLON ON A RIGID-BODY FUSELAGE               
- DATE: 12/27/16
- END TIME: 10:30:47
+ DATE: 12/19/26
+ END TIME: 20:29:40
  TOTAL WALL CLOCK TIME      0 SEC.
  

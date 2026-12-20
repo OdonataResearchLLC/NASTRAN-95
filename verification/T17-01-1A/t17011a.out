@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -60,7 +60,7 @@
      DIAG  14,25                                                                     
      TIME  20                                                                        
      CEND                                                                            
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -80,7 +80,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   107, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -133,7 +133,7 @@
                    45-        CORD2R  1               0.      0.      0.      0.      0.      1.      +COR1   
                    46-        +COR1   1.      0.      1.                                                      
                    47-        EIGR    1       GIV                             30              1.-3    +EGR1   
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -188,7 +188,7 @@
                    92-        PARAM   VEL3    1.                                                              
                    93-        PARAM   VELA    20.                                                             
                    94-        PARAM   VELB    480.                                                            
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -210,7 +210,7 @@
                   106-        SPC1    1       123     1       5                                               
                   107-        SPC1    1       123456  16      24      25      26      27      28              
                               ENDDATA
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -262,7 +262,7 @@
       19  PRTMSG   PLOTX1//$                                                      
 
       20  LABEL    P1 $                                                           
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -316,7 +316,7 @@
       40  EQUIV    KGGX,KGG/NOGENL $                                              
 
       41  COND     LBL11,NOGENL $                                                 
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -371,7 +371,7 @@
       62  SMP1     USET,KFF,,,/GO,KAA,KOO,LOO,,,,, $                              
 
       63  SMP2     USET,GO,MFF/MAA $                                              
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -426,7 +426,7 @@
       84  LABEL    NOMPCF $                                                       
 
       85  SDR2     CASECC,CSTM,MPT,DIT,EQEXIN,SIL,,,BGPDP,LAMA,QG,PHIG,EST,,,     
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -480,7 +480,7 @@
      107  PARTN    PHIG,CPMP,/,,PHIGR,/1 $                                        
 
      108  EQUIV    PHIGR,PHIG $                                                   
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -534,7 +534,7 @@
      127  JUMP     FINIS $                                                        
 
      128  LABEL    ERROR1 $                                                       
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -562,7 +562,7 @@
      137  PURGE    DUMMY/ALWAYS $                                                 
 
      138  END      $                                                              
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0                                COSMIC / NASTRAN DMAP COMPILER - DMAP CROSS REFERENCE LISTING                                      
@@ -618,7 +618,7 @@
 
 
       * DENOTES APPEARANCE OF PARAMETER IN AUTOMATICALLY GENERATED SAVE INSTRUCTION
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0                                COSMIC / NASTRAN DMAP COMPILER - DMAP CROSS REFERENCE LISTING                                      
@@ -671,7 +671,7 @@
      SDR1        0080                                                                                                            
      SDR2        0085    0118    0125                                                                                            
      SDR3        0119                                                                                                            
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0                                COSMIC / NASTRAN DMAP COMPILER - DMAP CROSS REFERENCE LISTING                                      
@@ -691,7 +691,7 @@
 
       * DENOTES AUTOMATICALLY GENERATED INSTRUCTIONS
         STATEMENT NUMBER REFERS TO DMAP SEQUENCE NUMBER OF PREVIOUS INSTRUCTION
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0                                COSMIC / NASTRAN DMAP COMPILER - DMAP CROSS REFERENCE LISTING                                      
@@ -744,7 +744,7 @@
      KFS         0049    0057*   0080                                                                                            
      KGG         0040    0042*   0044    0050    0053    0082                                                                    
      KGGX        0028    0030*   0040    0042                                                                                    
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0                                COSMIC / NASTRAN DMAP COMPILER - DMAP CROSS REFERENCE LISTING                                      
@@ -797,7 +797,7 @@
      OMEGA       0098*   0111    0122                                                                                            
      OPHIG       0085*                                                                                                           
      OQG1        0085*                                                                                                           
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0                                COSMIC / NASTRAN DMAP COMPILER - DMAP CROSS REFERENCE LISTING                                      
@@ -847,7 +847,7 @@
 
 
       * DENOTES STATEMENTS IN WHICH THE DATA BLOCK APPEARSRS AS OUTPUT.
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -905,7 +905,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION CONM2    ELEMENTS (ELEMENT TYPE  30) STARTING WITH ID       32
 0*** USER INFORMATION MESSAGE 2016, GIVENS TIME ESTIMATE IS        0 SECONDS.
                                     PROBLEM SIZE IS      30, SPILL WILL OCCUR FOR THIS CORE AT A PROBLEM SIZE OF    1413 .
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
  
@@ -937,7 +937,7 @@
 
 
                                     (* NORMAL TERMINATION)
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
  
@@ -980,7 +980,7 @@
      WILL NOT BE HONORED AS THIS ELEMENT IS NOT A STRUCTURAL ELEMENT.
 0*** SYSTEM WARNING MESSAGE 2184,  STRESS OR FORCE REQUEST FOR ELEMENT CONM2    (NASTRAN ELEM. TYPE =  30)
      WILL NOT BE HONORED AS THIS ELEMENT IS NOT A STRUCTURAL ELEMENT.
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -989,7 +989,7 @@
 
 
 0*** USER WARNING MESSAGE 2076, SDR2 OUTPUT DATA BLOCK NO. 1 IS PURGED
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 1            
  
@@ -1026,7 +1026,7 @@
              1.328446E+04   1.402298E+04   1.388890E+04   1.339253E+04                  0.0            0.0                          
 0     15     6.905577E+04   6.784570E+04   6.785236E+04   6.904927E+04   0.0            0.0            0.0                          
              3.657754E+04   3.751709E+04   3.753154E+04   3.656389E+04                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 1            
  
@@ -1063,7 +1063,7 @@
              1.262470E+04   1.023964E+04   1.026601E+04   1.255865E+04                  0.0            0.0                          
 0     30     4.216344E+02   5.636169E+02   4.161478E+02   5.419356E+02   0.0            0.0            0.0                          
              1.546431E+04   1.550369E+04   1.546231E+04   1.550769E+04                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    28
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 1            
  
@@ -1076,7 +1076,7 @@
              2.070261E+04   1.799298E+04   1.803163E+04   2.070591E+04                  0.0            0.0                          
 0     33     2.509552E+04   2.178979E+04   2.170314E+04   2.516778E+04   0.0            0.0            0.0                          
              1.587497E+04   1.993111E+04   1.991058E+04   1.589727E+04                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    29
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 2            
  
@@ -1113,7 +1113,7 @@
              7.365803E+04   7.787660E+04   7.472247E+04   7.680597E+04                  0.0            0.0                          
 0     15     4.404829E+04   5.090567E+04   5.104563E+04   4.392732E+04   0.0            0.0            0.0                          
              1.837606E+04   2.826864E+04   2.719280E+04   1.939652E+04                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    30
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 2            
  
@@ -1150,7 +1150,7 @@
              6.264133E+04   2.178776E+04   2.462382E+04   6.041015E+04                  0.0            0.0                          
 0     30     6.478356E+03   6.375633E+03   7.934208E+03   7.839694E+03   0.0            0.0            0.0                          
              1.664618E+04   1.468998E+04   1.574158E+04   1.337092E+04                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    31
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 2            
  
@@ -1163,7 +1163,7 @@
              3.345692E+04   2.897329E+04   3.064000E+04   3.180851E+04                  0.0            0.0                          
 0     33     5.503746E+04   5.793506E+04   5.518345E+04   5.785186E+04   0.0            0.0            0.0                          
              2.809474E+04   2.696173E+04   2.726813E+04   2.774217E+04                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    32
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 3            
  
@@ -1200,7 +1200,7 @@
              5.021713E+04   4.803618E+04   5.022994E+04   4.804588E+04                  0.0            0.0                          
 0     15     2.334757E+03   3.360701E+03   2.265307E+03   3.176755E+03   0.0            0.0            0.0                          
              3.335259E+04   3.305411E+04   3.346638E+04   3.316077E+04                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    33
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 3            
  
@@ -1237,7 +1237,7 @@
              6.279137E+04   6.380214E+04   6.511079E+04   6.615710E+04                  0.0            0.0                          
 0     30     2.220984E+04   2.061368E+04   3.460043E+04   3.310282E+04   0.0            0.0            0.0                          
              2.476767E+04   2.428523E+04   1.477357E+04   1.418612E+04                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    34
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 3            
  
@@ -1250,7 +1250,7 @@
              2.629764E+04   2.752842E+04   2.631731E+04   2.755080E+04                  0.0            0.0                          
 0     33     6.954383E+04   6.847337E+04   6.951866E+04   6.844734E+04   0.0            0.0            0.0                          
              6.104688E+03   7.207377E+03   6.136997E+03   7.240359E+03                  0.0            0.0                          
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    35
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 1            
  
@@ -1290,7 +1290,7 @@
            31     2.073742E+04  4.678845E+03   2.200368E+04  1.574569E+05   4.450482E+02  1.688913E+03   7.408736E+02   3.226121E+03
            32     4.955051E+03  5.909315E+05   8.441701E+03  2.855405E+05   1.687609E+02  1.744451E+04   7.982771E+05   4.777837E+01
            33     2.134689E+04  1.022363E+06   3.707354E+03  4.688672E+05   4.737332E+02  2.980689E+04   6.948428E+05   2.510667E+01
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    36
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    36
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 2            
  
@@ -1330,7 +1330,7 @@
            31     4.909341E+05  3.444293E+03   5.013028E+05  1.239418E+05   1.032199E+04  1.326281E+03   2.679873E+04   3.866940E+03
            32     1.568490E+05  4.573082E+06   2.124196E+05  2.241703E+06   4.101976E+03  1.361162E+05   1.056362E+05   1.200059E+03
            33     5.352826E+05  4.046608E+06   9.885097E+04  1.966598E+06   1.149867E+04  1.198298E+05   1.488351E+05   7.642048E+02
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    37
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    37
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                  DIRECTION 3            
  
@@ -1372,7 +1372,7 @@
            33     1.079797E+07  1.279244E+05   1.021742E+06  9.472962E+04   2.242953E+05  4.290958E+03   1.660925E+03   1.536767E+04
 0*** SYSTEM WARNING MESSAGE 2184,  STRESS OR FORCE REQUEST FOR ELEMENT CONM2    (NASTRAN ELEM. TYPE =  30)
      WILL NOT BE HONORED AS THIS ELEMENT IS NOT A STRUCTURAL ELEMENT.
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    38
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    38
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 
       HY-100 PLATFORM MODEL                                                                                                         
@@ -1385,7 +1385,7 @@
 0ATTEMPT TO OPEN DATA SET 204 IN SUBROUTINE SDR2  , WHICH WAS NOT DEFINED IN THE FIST
 0*** SYSTEM WARNING  MESSAGE 3001
 0ATTEMPT TO OPEN DATA SET 205 IN SUBROUTINE SDR2  , WHICH WAS NOT DEFINED IN THE FIST
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    39
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    39
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
  
@@ -1420,7 +1420,7 @@
             26      G      0.0            0.0            0.0            0.0            0.0            0.0                           
             27      G      0.0            0.0            0.0            0.0            0.0            0.0                           
             28      G      0.0            0.0            0.0            0.0            0.0            0.0                           
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    40
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    40
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
  
@@ -1455,7 +1455,7 @@
             26      G      0.0            0.0            0.0            0.0            0.0            0.0                           
             27      G      0.0            0.0            0.0            0.0            0.0            0.0                           
             28      G      0.0            0.0            0.0            0.0            0.0            0.0                           
-1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    41
+1 DYNAMIC DESIGN ANALYSIS METHOD, DDAM                                  / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    41
       NASTRAN TEST PROBLEM NO. T17-01-1A                                                                                            
 0     HY-100 PLATFORM MODEL                                                                                                         
  
@@ -1497,7 +1497,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  DYNAMIC DESIGN ANALYSIS METHOD, DDAM                               
- DATE: 12/27/16
- END TIME: 15:51:25
+ DATE: 12/19/26
+ END TIME: 21:44:19
  TOTAL WALL CLOCK TIME      0 SEC.
  

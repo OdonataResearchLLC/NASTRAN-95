@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -57,7 +57,7 @@
      TIME  40                                                                        
      DIAG  14,23                                                                     
      CEND                                                                            
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     5
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     5
                                                                                                                                     
 0                            N A S T R A N  S U B S T R U C T U R E  D E C K  E C H O                                               
 0                                                                                                                                   
@@ -69,7 +69,7 @@
      BRECOVER BBASIC                                                                 
      SOFPRINT TOC                                                                    
        ENDSUBS
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     6
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     6
                                                                                                                                     
 0                            N A S T R A N  S U B S T R U C T U R E  D E C K  E C H O                                               
 0                                                                                                                                   
@@ -95,7 +95,7 @@
        17    SOFUT     //DRY/*TOC     */*SOFP*/0  /*        */*    */*    */*    */  
        18              *    */*    */*    * $                                        
        19    LABEL     LBSEND $                                                      
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     7
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -116,7 +116,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    52, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     8
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -169,7 +169,7 @@
                    45-        GRID    41              30.0    160.0   0.0                                     
                    46-        GRID    42              0.0     160.0   0.0                                     
                    47-        GRID    43              -30.0   160.0   0.0                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE     9
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 
       RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
@@ -183,7 +183,7 @@
                    51-        TIC     522     2       2       .1                                              
                    52-        TSTEP   40      40      2.0-2   1                                               
                               ENDDATA
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    10
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -235,7 +235,7 @@
       19  COND     P1,JUMPPLOT $                                                  
 
       20  PLOT     PLTPAR,GPSETS,ELSETS,CASECC,BGPDT,EQEXIN,SIL,,ECT,,,,/PLOTX1/  
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    11
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -289,7 +289,7 @@
       39  PURGE    MDICT,MELM/ALWAYS $                                            
 
       40  LABEL    LBLMGG $                                                       
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    12
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 
       RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
@@ -343,7 +343,7 @@
       62  GP4      CASECC,GEOM4,EQEXIN,GPDT,BGPDT,CSTM,GPST/RG,,USET,             
                    ASET,OGPST/LUSET/S,N,MPCF1/S,N,MPCF2/S,N,SINGLE/S,N,OMIT/      
                    S,N,REACT/S,N,NSKIP/S,N,REPEAT/S,N,NOSET/S,N,NOL/S,N,NOA/      
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    13
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -396,7 +396,7 @@
       84  SMP2     USET,GO,BFF/BAA $                                              
 
       85  LABEL    LBLB $                                                         
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    14
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 
       RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
@@ -451,7 +451,7 @@
      139  EQUIV     CASECC,CASEXX/ALWAYS $                                        
 
      140  SDR2     CASEXX,CSTM,MPT,DIT,EQDYN,SILD,,,BGPDP,TOL,QP,UPV,EST,XYCDB,   
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    15
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -504,7 +504,7 @@
      161  PURGE    DUMMY/ALWAYS $                                                 
 
      162  END      $                                                              
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    16
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -518,7 +518,7 @@
      LABEL NAMED LBL17    NOT REFERENCED
 0*** USER WARNING MESSAGE   27,
      LABEL NAMED LBSBEG   NOT REFERENCED
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    17
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -565,7 +565,7 @@
                                         NO. OF SEQGP CARDS GENERATED                   4
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    18
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 
@@ -584,7 +584,7 @@
 0*** USER WARNING MESSAGE 3041
 0EXTERNAL GRID POINT        0 DOES NOT EXIST OR IS NOT A GEOMETRIC GRID POINT.
      THE BASIC ORIGIN WILL BE USED.
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    19
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
  
@@ -637,7 +637,7 @@
      AND WHERE A BLOCK CONTAINS 1024 WORDS
 0*** USER INFORMATION MESSAGE 6321, SUBSTRUCTURE PHASE 3 RECOVER FOR FINAL SOLUTION STRUCTURE RTRUSS  
                                     AND BASIC SUBSTRUCTURE BBASIC  
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    20
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =       1
@@ -685,7 +685,7 @@
    7.599998E-01     G     -4.887786E-01   9.096155E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -6.614697E-01   1.243436E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -7.862128E-01   1.497113E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    21
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =       2
@@ -733,7 +733,7 @@
    7.599998E-01     G     -4.913020E-01   1.357767E-14   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -6.643022E-01   6.231484E-14   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -7.893048E-01   1.268578E-13   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    22
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =       3
@@ -781,7 +781,7 @@
    7.599998E-01     G     -4.887786E-01  -9.096155E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -6.614697E-01  -1.243436E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -7.862128E-01  -1.497113E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    23
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      11
@@ -829,7 +829,7 @@
    7.599998E-01     G     -6.136897E-01   9.131303E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -8.374245E-01   1.274808E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.001703E+00   1.552600E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    24
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      12
@@ -877,7 +877,7 @@
    7.599998E-01     G     -6.137878E-01   1.275072E-14   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -8.380220E-01   5.848335E-14   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.002741E+00   1.190558E-13   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    25
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      13
@@ -925,7 +925,7 @@
    7.599998E-01     G     -6.136897E-01  -9.131303E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -8.374245E-01  -1.274808E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.001703E+00  -1.552600E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    26
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      21
@@ -973,7 +973,7 @@
    7.599998E-01     G     -7.360014E-01   9.142213E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.013031E+00   1.293964E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.218720E+00   1.587049E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    27
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      22
@@ -1021,7 +1021,7 @@
    7.599998E-01     G     -7.360396E-01   4.248533E-15   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.013468E+00   1.918243E-14   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.219498E+00   3.894516E-14   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    28
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      23
@@ -1069,7 +1069,7 @@
    7.599998E-01     G     -7.360014E-01  -9.142213E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.013031E+00  -1.293964E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.218720E+00  -1.587049E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    29
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      31
@@ -1117,7 +1117,7 @@
    7.599998E-01     G     -8.580038E-01   9.141712E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.188937E+00   1.303436E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.436420E+00   1.604309E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    30
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      32
@@ -1165,7 +1165,7 @@
    7.599998E-01     G     -8.580070E-01  -2.502547E-15   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.189179E+00  -1.199751E-14   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.436858E+00  -2.460445E-14   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    31
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      33
@@ -1213,7 +1213,7 @@
    7.599998E-01     G     -8.580038E-01  -9.141712E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.188937E+00  -1.303436E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.436420E+00  -1.604309E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    32
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      41
@@ -1261,7 +1261,7 @@
    7.599998E-01     G     -9.798407E-01   9.139580E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.364051E+00   1.306277E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.652748E+00   1.609561E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    33
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      42
@@ -1309,7 +1309,7 @@
    7.599998E-01     G     -9.798389E-01  -4.782545E-15   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.364096E+00  -2.256886E-14   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.652829E+00  -4.616713E-14   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    34
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    34
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       POINT-ID =      43
@@ -1357,7 +1357,7 @@
    7.599998E-01     G     -9.798407E-01  -9.139580E-02   0.0            0.0            0.0            0.0                           
    7.799998E-01     G     -1.364051E+00  -1.306277E-01   0.0            0.0            0.0            0.0                           
    7.999998E-01     G     -1.652748E+00  -1.609561E-01   0.0            0.0            0.0            0.0                           
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    35
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    35
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =       1
@@ -1387,7 +1387,7 @@
    7.199998E-01       1.829660E+02   0.0                       7.399998E-01       2.162110E+02   0.0                                
    7.599998E-01       2.523469E+02   0.0                       7.799998E-01       2.832469E+02   0.0                                
    7.999998E-01       3.091969E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    36
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    36
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =       2
@@ -1417,7 +1417,7 @@
    7.199998E-01      -1.829660E+02   0.0                       7.399998E-01      -2.162110E+02   0.0                                
    7.599998E-01      -2.523469E+02   0.0                       7.799998E-01      -2.832469E+02   0.0                                
    7.999998E-01      -3.091969E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    37
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    37
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      11
@@ -1447,7 +1447,7 @@
    7.199998E-01      -7.536563E+01   0.0                       7.399998E-01      -3.435469E+01   0.0                                
    7.599998E-01       9.810938E+00   0.0                       7.799998E-01       5.975625E+01   0.0                                
    7.999998E-01       1.038375E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    38
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    38
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      12
@@ -1477,7 +1477,7 @@
    7.199998E-01       7.536563E+01   0.0                       7.399998E-01       3.435469E+01   0.0                                
    7.599998E-01      -9.810938E+00   0.0                       7.799998E-01      -5.975625E+01   0.0                                
    7.999998E-01      -1.038375E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    39
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    39
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      21
@@ -1507,7 +1507,7 @@
    7.199998E-01      -5.094375E+01   0.0                       7.399998E-01      -2.478750E+01   0.0                                
    7.599998E-01       3.825000E+00   0.0                       7.799998E-01       4.368750E+01   0.0                                
    7.999998E-01       7.770938E+01   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    40
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    40
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      22
@@ -1537,7 +1537,7 @@
    7.199998E-01       5.094375E+01   0.0                       7.399998E-01       2.478750E+01   0.0                                
    7.599998E-01      -3.825000E+00   0.0                       7.799998E-01      -4.368750E+01   0.0                                
    7.999998E-01      -7.770938E+01   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    41
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    41
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      31
@@ -1567,7 +1567,7 @@
    7.199998E-01      -2.589258E+01   0.0                       7.399998E-01      -1.349063E+01   0.0                                
    7.599998E-01       3.187500E-01   0.0                       7.799998E-01       2.421563E+01   0.0                                
    7.999998E-01       4.374375E+01   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    42
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    42
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      32
@@ -1597,7 +1597,7 @@
    7.199998E-01       2.589258E+01   0.0                       7.399998E-01       1.349063E+01   0.0                                
    7.599998E-01      -3.187500E-01   0.0                       7.799998E-01      -2.421563E+01   0.0                                
    7.999998E-01      -4.374375E+01   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    43
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    43
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      41
@@ -1627,7 +1627,7 @@
    7.199998E-01      -4.462500E+00   0.0                       7.399998E-01      -2.451563E+00   0.0                                
    7.599998E-01      -1.781250E-01   0.0                       7.799998E-01       4.453125E+00   0.0                                
    7.999998E-01       8.137501E+00   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    44
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    44
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      42
@@ -1657,7 +1657,7 @@
    7.199998E-01       4.462500E+00   0.0                       7.399998E-01       2.451563E+00   0.0                                
    7.599998E-01       1.781250E-01   0.0                       7.799998E-01      -4.453125E+00   0.0                                
    7.999998E-01      -8.137501E+00   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    45
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    45
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     111
@@ -1687,7 +1687,7 @@
    7.199998E-01      -2.820796E+02   0.0                       7.399998E-01      -1.338545E+02   0.0                                
    7.599998E-01       2.636133E+01   0.0                       7.799998E-01       2.352914E+02   0.0                                
    7.999998E-01       4.161469E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    46
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    46
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     112
@@ -1717,7 +1717,7 @@
    7.199998E-01       4.304013E-10   0.0                       7.399998E-01       1.707591E-10   0.0                                
    7.599998E-01      -6.202059E-11   0.0                       7.799998E-01      -2.873619E-10   0.0                                
    7.999998E-01      -5.851495E-10   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    47
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    47
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     113
@@ -1747,7 +1747,7 @@
    7.199998E-01       2.820796E+02   0.0                       7.399998E-01       1.338545E+02   0.0                                
    7.599998E-01      -2.636133E+01   0.0                       7.799998E-01      -2.352914E+02   0.0                                
    7.999998E-01      -4.161469E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    48
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    48
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     121
@@ -1777,7 +1777,7 @@
    7.199998E-01      -1.623989E+02   0.0                       7.399998E-01      -8.095020E+01   0.0                                
    7.599998E-01       8.182617E+00   0.0                       7.799998E-01       1.436660E+02   0.0                                
    7.999998E-01       2.583715E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    49
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    49
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     122
@@ -1807,7 +1807,7 @@
    7.199998E-01       4.411685E-09   0.0                       7.399998E-01       1.749741E-09   0.0                                
    7.599998E-01      -6.376644E-10   0.0                       7.799998E-01      -2.947569E-09   0.0                                
    7.999998E-01      -6.008301E-09   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    50
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    50
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     123
@@ -1837,7 +1837,7 @@
    7.199998E-01       1.623989E+02   0.0                       7.399998E-01       8.095020E+01   0.0                                
    7.599998E-01      -8.182617E+00   0.0                       7.799998E-01      -1.436660E+02   0.0                                
    7.999998E-01      -2.583715E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    51
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    51
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     131
@@ -1867,7 +1867,7 @@
    7.199998E-01      -7.455652E+01   0.0                       7.399998E-01      -3.945264E+01   0.0                                
    7.599998E-01      -3.761719E-01   0.0                       7.799998E-01       7.104141E+01   0.0                                
    7.999998E-01       1.294453E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    52
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    52
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     132
@@ -1897,7 +1897,7 @@
    7.199998E-01       3.498202E-09   0.0                       7.399998E-01       1.386803E-09   0.0                                
    7.599998E-01      -5.063311E-10   0.0                       7.799998E-01      -2.338495E-09   0.0                                
    7.999998E-01      -4.766221E-09   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    53
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    53
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     133
@@ -1927,7 +1927,7 @@
    7.199998E-01       7.455652E+01   0.0                       7.399998E-01       3.945264E+01   0.0                                
    7.599998E-01       3.761719E-01   0.0                       7.799998E-01      -7.104141E+01   0.0                                
    7.999998E-01      -1.294453E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    54
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    54
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     141
@@ -1957,7 +1957,7 @@
    7.199998E-01      -2.045515E+01   0.0                       7.399998E-01      -1.161738E+01   0.0                                
    7.599998E-01      -1.599023E+00   0.0                       7.799998E-01       2.131113E+01   0.0                                
    7.999998E-01       3.939141E+01   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    55
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    55
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     142
@@ -1987,7 +1987,7 @@
    7.199998E-01       1.188662E-09   0.0                       7.399998E-01       4.716885E-10   0.0                                
    7.599998E-01      -1.709998E-10   0.0                       7.799998E-01      -7.928512E-10   0.0                                
    7.999998E-01      -1.617201E-09   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    56
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    56
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     143
@@ -2017,7 +2017,7 @@
    7.199998E-01       2.045515E+01   0.0                       7.399998E-01       1.161738E+01   0.0                                
    7.599998E-01       1.599023E+00   0.0                       7.799998E-01      -2.131113E+01   0.0                                
    7.999998E-01      -3.939141E+01   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    57
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    57
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     211
@@ -2047,7 +2047,7 @@
    7.199998E-01       1.480146E+02   0.0                       7.399998E-01       6.546680E+01   0.0                                
    7.599998E-01      -2.293242E+01   0.0                       7.799998E-01      -1.133250E+02   0.0                                
    7.999998E-01      -1.938586E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    58
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    58
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     212
@@ -2077,7 +2077,7 @@
    7.199998E-01      -1.480146E+02   0.0                       7.399998E-01      -6.546680E+01   0.0                                
    7.599998E-01       2.293242E+01   0.0                       7.799998E-01       1.133250E+02   0.0                                
    7.999998E-01       1.938586E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    59
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    59
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     221
@@ -2107,7 +2107,7 @@
    7.199998E-01       1.087963E+02   0.0                       7.399998E-01       5.109258E+01   0.0                                
    7.599998E-01      -1.142578E+01   0.0                       7.799998E-01      -8.928516E+01   0.0                                
    7.999998E-01      -1.574062E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    60
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    60
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     222
@@ -2137,7 +2137,7 @@
    7.199998E-01      -1.087963E+02   0.0                       7.399998E-01      -5.109258E+01   0.0                                
    7.599998E-01       1.142578E+01   0.0                       7.799998E-01       8.928516E+01   0.0                                
    7.999998E-01       1.574062E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    61
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    61
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     231
@@ -2167,7 +2167,7 @@
    7.199998E-01       6.708691E+01   0.0                       7.399998E-01       3.395274E+01   0.0                                
    7.599998E-01      -2.688281E+00   0.0                       7.799998E-01      -6.041484E+01   0.0                                
    7.999998E-01      -1.085438E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    62
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    62
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     232
@@ -2197,7 +2197,7 @@
    7.199998E-01      -6.708691E+01   0.0                       7.399998E-01      -3.395274E+01   0.0                                
    7.599998E-01       2.688281E+00   0.0                       7.799998E-01       6.041484E+01   0.0                                
    7.999998E-01       1.085438E+02   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    63
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    63
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     241
@@ -2227,7 +2227,7 @@
    7.199998E-01       2.531309E+01   0.0                       7.399998E-01       1.387734E+01   0.0                                
    7.599998E-01       9.867188E-01   0.0                       7.799998E-01      -2.524688E+01   0.0                                
    7.999998E-01      -4.612969E+01   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    64
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    64
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     242
@@ -2257,7 +2257,7 @@
    7.199998E-01      -2.531309E+01   0.0                       7.399998E-01      -1.387734E+01   0.0                                
    7.599998E-01      -9.867188E-01   0.0                       7.799998E-01       2.524688E+01   0.0                                
    7.999998E-01       4.612969E+01   0.0                                                                                            
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    65
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    65
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =       1
@@ -2287,7 +2287,7 @@
    7.199998E-01   6.098867E+02              0.0                     7.399998E-01   7.207031E+02              0.0                    
    7.599998E-01   8.411562E+02              0.0                     7.799998E-01   9.441562E+02              0.0                    
    7.999998E-01   1.030656E+03              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    66
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    66
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =       2
@@ -2317,7 +2317,7 @@
    7.199998E-01  -6.098867E+02              0.0                     7.399998E-01  -7.207031E+02              0.0                    
    7.599998E-01  -8.411562E+02              0.0                     7.799998E-01  -9.441562E+02              0.0                    
    7.999998E-01  -1.030656E+03              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    67
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    67
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      11
@@ -2347,7 +2347,7 @@
    7.199998E-01  -2.512188E+02              0.0                     7.399998E-01  -1.145156E+02              0.0                    
    7.599998E-01   3.270312E+01              0.0                     7.799998E-01   1.991875E+02              0.0                    
    7.999998E-01   3.461250E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    68
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    68
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      12
@@ -2377,7 +2377,7 @@
    7.199998E-01   2.512188E+02              0.0                     7.399998E-01   1.145156E+02              0.0                    
    7.599998E-01  -3.270312E+01              0.0                     7.799998E-01  -1.991875E+02              0.0                    
    7.999998E-01  -3.461250E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    69
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    69
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      21
@@ -2407,7 +2407,7 @@
    7.199998E-01  -1.698125E+02              0.0                     7.399998E-01  -8.262500E+01              0.0                    
    7.599998E-01   1.275000E+01              0.0                     7.799998E-01   1.456250E+02              0.0                    
    7.999998E-01   2.590312E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    70
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    70
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      22
@@ -2437,7 +2437,7 @@
    7.199998E-01   1.698125E+02              0.0                     7.399998E-01   8.262500E+01              0.0                    
    7.599998E-01  -1.275000E+01              0.0                     7.799998E-01  -1.456250E+02              0.0                    
    7.999998E-01  -2.590312E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    71
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    71
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      31
@@ -2467,7 +2467,7 @@
    7.199998E-01  -8.630859E+01              0.0                     7.399998E-01  -4.496875E+01              0.0                    
    7.599998E-01   1.062500E+00              0.0                     7.799998E-01   8.071875E+01              0.0                    
    7.999998E-01   1.458125E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    72
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    72
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      32
@@ -2497,7 +2497,7 @@
    7.199998E-01   8.630859E+01              0.0                     7.399998E-01   4.496875E+01              0.0                    
    7.599998E-01  -1.062500E+00              0.0                     7.799998E-01  -8.071875E+01              0.0                    
    7.999998E-01  -1.458125E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    73
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    73
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      41
@@ -2527,7 +2527,7 @@
    7.199998E-01  -1.487500E+01              0.0                     7.399998E-01  -8.171875E+00              0.0                    
    7.599998E-01  -5.937500E-01              0.0                     7.799998E-01   1.484375E+01              0.0                    
    7.999998E-01   2.712500E+01              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    74
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    74
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =      42
@@ -2557,7 +2557,7 @@
    7.199998E-01   1.487500E+01              0.0                     7.399998E-01   8.171875E+00              0.0                    
    7.599998E-01   5.937500E-01              0.0                     7.799998E-01  -1.484375E+01              0.0                    
    7.999998E-01  -2.712500E+01              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    75
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    75
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     111
@@ -2587,7 +2587,7 @@
    7.199998E-01  -9.402651E+02              0.0                     7.399998E-01  -4.461816E+02              0.0                    
    7.599998E-01   8.787109E+01              0.0                     7.799998E-01   7.843047E+02              0.0                    
    7.999998E-01   1.387156E+03              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    76
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    76
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     112
@@ -2617,7 +2617,7 @@
    7.199998E-01   1.434671E-09              0.0                     7.399998E-01   5.691971E-10              0.0                    
    7.599998E-01  -2.067353E-10              0.0                     7.799998E-01  -9.578729E-10              0.0                    
    7.999998E-01  -1.950498E-09              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    77
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    77
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     113
@@ -2647,7 +2647,7 @@
    7.199998E-01   9.402651E+02              0.0                     7.399998E-01   4.461816E+02              0.0                    
    7.599998E-01  -8.787109E+01              0.0                     7.799998E-01  -7.843047E+02              0.0                    
    7.999998E-01  -1.387156E+03              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    78
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    78
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     121
@@ -2677,7 +2677,7 @@
    7.199998E-01  -5.413296E+02              0.0                     7.399998E-01  -2.698340E+02              0.0                    
    7.599998E-01   2.727539E+01              0.0                     7.799998E-01   4.788867E+02              0.0                    
    7.999998E-01   8.612383E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    79
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    79
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     122
@@ -2707,7 +2707,7 @@
    7.199998E-01   1.470562E-08              0.0                     7.399998E-01   5.832471E-09              0.0                    
    7.599998E-01  -2.125548E-09              0.0                     7.799998E-01  -9.825230E-09              0.0                    
    7.999998E-01  -2.002767E-08              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    80
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    80
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     123
@@ -2737,7 +2737,7 @@
    7.199998E-01   5.413296E+02              0.0                     7.399998E-01   2.698340E+02              0.0                    
    7.599998E-01  -2.727539E+01              0.0                     7.799998E-01  -4.788867E+02              0.0                    
    7.999998E-01  -8.612383E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    81
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    81
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     131
@@ -2767,7 +2767,7 @@
    7.199998E-01  -2.485217E+02              0.0                     7.399998E-01  -1.315088E+02              0.0                    
    7.599998E-01  -1.253906E+00              0.0                     7.799998E-01   2.368047E+02              0.0                    
    7.999998E-01   4.314844E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    82
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    82
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     132
@@ -2797,7 +2797,7 @@
    7.199998E-01   1.166067E-08              0.0                     7.399998E-01   4.622677E-09              0.0                    
    7.599998E-01  -1.687770E-09              0.0                     7.799998E-01  -7.794983E-09              0.0                    
    7.999998E-01  -1.588740E-08              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    83
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    83
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     133
@@ -2827,7 +2827,7 @@
    7.199998E-01   2.485217E+02              0.0                     7.399998E-01   1.315088E+02              0.0                    
    7.599998E-01   1.253906E+00              0.0                     7.799998E-01  -2.368047E+02              0.0                    
    7.999998E-01  -4.314844E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    84
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    84
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     141
@@ -2857,7 +2857,7 @@
    7.199998E-01  -6.818384E+01              0.0                     7.399998E-01  -3.872461E+01              0.0                    
    7.599998E-01  -5.330078E+00              0.0                     7.799998E-01   7.103711E+01              0.0                    
    7.999998E-01   1.313047E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    85
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    85
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     142
@@ -2887,7 +2887,7 @@
    7.199998E-01   3.962207E-09              0.0                     7.399998E-01   1.572295E-09              0.0                    
    7.599998E-01  -5.699994E-10              0.0                     7.799998E-01  -2.642837E-09              0.0                    
    7.999998E-01  -5.390670E-09              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    86
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    86
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     143
@@ -2917,7 +2917,7 @@
    7.199998E-01   6.818384E+01              0.0                     7.399998E-01   3.872461E+01              0.0                    
    7.599998E-01   5.330078E+00              0.0                     7.799998E-01  -7.103711E+01              0.0                    
    7.999998E-01  -1.313047E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    87
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    87
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     211
@@ -2947,7 +2947,7 @@
    7.199998E-01   4.933818E+02              0.0                     7.399998E-01   2.182227E+02              0.0                    
    7.599998E-01  -7.644141E+01              0.0                     7.799998E-01  -3.777500E+02              0.0                    
    7.999998E-01  -6.461953E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    88
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    88
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     212
@@ -2977,7 +2977,7 @@
    7.199998E-01  -4.933818E+02              0.0                     7.399998E-01  -2.182227E+02              0.0                    
    7.599998E-01   7.644141E+01              0.0                     7.799998E-01   3.777500E+02              0.0                    
    7.999998E-01   6.461953E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    89
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    89
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     221
@@ -3007,7 +3007,7 @@
    7.199998E-01   3.626543E+02              0.0                     7.399998E-01   1.703086E+02              0.0                    
    7.599998E-01  -3.808594E+01              0.0                     7.799998E-01  -2.976172E+02              0.0                    
    7.999998E-01  -5.246875E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    90
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    90
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     222
@@ -3037,7 +3037,7 @@
    7.199998E-01  -3.626543E+02              0.0                     7.399998E-01  -1.703086E+02              0.0                    
    7.599998E-01   3.808594E+01              0.0                     7.799998E-01   2.976172E+02              0.0                    
    7.999998E-01   5.246875E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    91
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    91
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     231
@@ -3067,7 +3067,7 @@
    7.199998E-01   2.236230E+02              0.0                     7.399998E-01   1.131758E+02              0.0                    
    7.599998E-01  -8.960938E+00              0.0                     7.799998E-01  -2.013828E+02              0.0                    
    7.999998E-01  -3.618125E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    92
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    92
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     232
@@ -3097,7 +3097,7 @@
    7.199998E-01  -2.236230E+02              0.0                     7.399998E-01  -1.131758E+02              0.0                    
    7.599998E-01   8.960938E+00              0.0                     7.799998E-01   2.013828E+02              0.0                    
    7.999998E-01   3.618125E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    93
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    93
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     241
@@ -3127,7 +3127,7 @@
    7.199998E-01   8.437695E+01              0.0                     7.399998E-01   4.625781E+01              0.0                    
    7.599998E-01   3.289062E+00              0.0                     7.799998E-01  -8.415625E+01              0.0                    
    7.999998E-01  -1.537656E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    94
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    94
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
       ELEMENT-ID =     242
@@ -3157,7 +3157,7 @@
    7.199998E-01  -8.437695E+01              0.0                     7.399998E-01  -4.625781E+01              0.0                    
    7.599998E-01  -3.289062E+00              0.0                     7.799998E-01   8.415625E+01              0.0                    
    7.999998E-01   1.537656E+02              0.0                                                                                     
-1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / DEC 26, 16 / PAGE    95
+1 TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS                / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    95
       NASTRAN DEMONSTRATION PROBLEM NO. D02-03-6A                                                                                   
 0     RECOVER BBASIC , RUN 6, PHASE 3, RF 9                                                                                         
 
@@ -3190,7 +3190,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TRUSS DYNAMIC ANALYSIS USING AUTOMATED MODAL SYNTHESIS             
- DATE: 12/26/16
- END TIME: 17:23:19
+ DATE:  7/11/25
+ END TIME: 17:14:56
  TOTAL WALL CLOCK TIME      0 SEC.
  

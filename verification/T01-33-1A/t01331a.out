@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      APP   DISP                                                                      
      TIME  30                                                                        
      CEND                                                                            
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 0     LAMINATED COMPOSITE SHELL                                                                                                     
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -93,7 +93,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   358, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 0     LAMINATED COMPOSITE SHELL                                                                                                     
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -146,7 +146,7 @@
                    45-        CTRIA3  38      1       30      22      31      45.000                          
                    46-        CTRIA3  39      1       22      23      31                                      
                    47-        CTRIA3  40      1       31      23      32      45.000                          
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 
       LAMINATED COMPOSITE SHELL                                                                                                     
@@ -201,7 +201,7 @@
                    92-        CTRIA3  85      1       48      49      57                                      
                    93-        CTRIA3  86      1       57      49      58      45.000                          
                    94-        CTRIA3  87      1       49      50      58                                      
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 
       LAMINATED COMPOSITE SHELL                                                                                                     
@@ -256,7 +256,7 @@
                   139-        GRID    4       1       25.000  15.000  0.000   1                               
                   140-        GRID    5       1       25.000  20.000  0.000   1                               
                   141-        GRID    6       1       25.000  25.000  0.000   1                               
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 
       LAMINATED COMPOSITE SHELL                                                                                                     
@@ -311,7 +311,7 @@
                   186-        GRID    51      1       25.000  25.000  15.625  1                               
                   187-        GRID    52      1       25.000  30.000  15.625  1                               
                   188-        GRID    53      1       25.000  35.000  15.625  1                               
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 
       LAMINATED COMPOSITE SHELL                                                                                                     
@@ -366,7 +366,7 @@
                   233-        PLOAD   1       -0.9E+0210      2       11                                      
                   234-        PLOAD   1       -0.9E+0222      14      23                                      
                   235-        PLOAD   1       -0.9E+022       3       11                                      
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 
       LAMINATED COMPOSITE SHELL                                                                                                     
@@ -421,7 +421,7 @@
                   280-        PLOAD   1       -0.9E+0226      27      35                                      
                   281-        PLOAD   1       -0.9E+0251      52      60                                      
                   282-        PLOAD   1       -0.9E+0235      27      36                                      
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 
       LAMINATED COMPOSITE SHELL                                                                                                     
@@ -476,7 +476,7 @@
                   327-        PLOAD   1       -0.9E+0273      65      74                                      
                   328-        PLOAD   1       -0.9E+0240      41      49                                      
                   329-        PLOAD   1       -0.9E+0265      66      74                                      
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 
       LAMINATED COMPOSITE SHELL                                                                                                     
@@ -514,7 +514,7 @@
                   357-        SPC1    1       35      73      74      75      76      77      78      +SP10003
                   358-        +SP1000379      80      81                                                      
                               ENDDATA
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 0     LAMINATED COMPOSITE SHELL                                                                                                     
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -562,7 +562,7 @@
                                         NO. OF SEQGP CARDS GENERATED                  21
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 0     LAMINATED COMPOSITE SHELL                                                                                                     
 
@@ -601,7 +601,7 @@
 
 0*** USER INFORMATION MESSAGE 2435, AT USER'S REQUEST, ALL POTENTIAL SINGULARITIES HAVE BEEN REMOVED BY THE
      APPLICATION OF SINGLE POINT CONSTRAINTS.  REFER TO PRINTOUT OF AUTOMATICALLY GENERATED SPC1 CARDS FOR DETAILS.
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 0     LAMINATED COMPOSITE SHELL                                                                                                     
 
@@ -615,7 +615,7 @@
                    3-        SPC1           1       4      55      63      64      72
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -4.7590930E-13
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 0     LAMINATED COMPOSITE SHELL                                                                                                     
  
@@ -669,7 +669,7 @@
             45      G     -1.909306E+00   4.676761E-01  -9.003444E-02   0.0           -1.103693E-01   1.663368E-01                  
             46      G      1.585378E-01   0.0            1.070311E-02   0.0           -3.328169E-04   0.0                           
             47      G      1.020917E-01  -1.115414E-02   1.092876E-02   9.868991E-02   1.837582E-03   5.151105E-02                  
-1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 CTRIA3 3-NODE SHELL ROOF TEST                                         / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN TEST PROBLEM NO. T01-33-1A                                                                                            
 0     LAMINATED COMPOSITE SHELL                                                                                                     
  
@@ -718,7 +718,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  CTRIA3 3-NODE SHELL ROOF TEST                                      
- DATE: 12/27/16
- END TIME: 13:30:25
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

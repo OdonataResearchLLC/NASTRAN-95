@@ -15,6 +15,8 @@ FFLAGS += -g -w
 FFLAGS += -fno-range-check
 FFLAGS += -fno-automatic
 FFLAGS += -fcray-pointer
+FFLAGS += -fallow-argument-mismatch
+FFLAGS += -fallow-invalid-boz
 
 # NASTRAN library
 

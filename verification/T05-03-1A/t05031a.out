@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      APP   DISP                                                                      
      TIME  200                                                                       
      CEND                                                                            
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -78,7 +78,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    49, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -131,7 +131,7 @@
                    45-        GRID    33              10.     1.                                              
                    46-        LOAD    4       1.      1.      1       1.      2                               
                    47-        MAT1    1       3.+7            .3      7.324-4 .001    5.                      
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 
                                                                                                                                     
@@ -142,7 +142,7 @@
                    48-        PIS2D8  1       1       .1                                                      
                    49-        TEMPD   3       20.                                                             
                               ENDDATA
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -198,7 +198,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION IS2D8    ELEMENTS (ELEMENT TYPE  80) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -2.1128358E-15
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0     STATIC SOLUTION                                                                                        SUBCASE 1              
  
@@ -233,7 +233,7 @@
             31      G      1.480072E-01  -7.534420E-03   0.0            0.0            0.0            0.0                           
             32      G      1.480072E-01   1.571354E-05   0.0            0.0            0.0            0.0                           
             33      G      1.480051E-01   7.565848E-03   0.0            0.0            0.0            0.0                           
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0     STATIC SOLUTION                                                                                        SUBCASE 1              
  
@@ -268,7 +268,7 @@
             31      G      1.054762E+04  -2.142858E+04   0.0            0.0            0.0            0.0                           
             32      G      4.219048E+04  -2.880867E-03   0.0            0.0            0.0            0.0                           
             33      G      1.054762E+04   2.142858E+04   0.0            0.0            0.0            0.0                           
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0     STATIC SOLUTION                                                                                        SUBCASE 1              
  
@@ -318,7 +318,7 @@
                                   26        0  -9.9860E+03  -3.7969E+01   9.2760E-02                                                
                         1 ROOTS BELOW   7.500000E+00
                         1 ROOTS BELOW   6.144206E+00
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0                                                                                                                                   
  
@@ -342,7 +342,7 @@
 
 0                                       (* NO. OF ROOTS DESIRED WERE FOUND.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0                                                                                                                                   
  
@@ -362,7 +362,7 @@
                                      ****************************************************************
 
         1         1        6.144206E+00        2.478751E+00        3.945054E-01        0.0                 0.0                      
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0     BUCKLING SOLUTION                                                                                      SUBCASE 2              
       EIGENVALUE =  0.614421E+01    (CYCLIC FREQUENCY =  3.945054E-01 HZ)
@@ -398,7 +398,7 @@
             31      G      7.847647E-02   1.000000E+00   0.0            0.0            0.0            0.0                           
             32      G      5.245840E-08   9.999753E-01   0.0            0.0            0.0            0.0                           
             33      G     -7.847636E-02   1.000000E+00   0.0            0.0            0.0            0.0                           
-1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN TEST PROBLEM NO. T05-03-1A                                                                                            
 0     BUCKLING SOLUTION                                                                                      SUBCASE 2              
       EIGENVALUE =  0.614421E+01    (CYCLIC FREQUENCY =  3.945054E-01 HZ)
@@ -454,7 +454,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  BUCKLING ANALYSIS USING CIS2D8 ELEMENTS                            
- DATE: 12/27/16
- END TIME: 15:24:49
+ DATE: 12/19/26
+ END TIME: 21:44:17
  TOTAL WALL CLOCK TIME      0 SEC.
  

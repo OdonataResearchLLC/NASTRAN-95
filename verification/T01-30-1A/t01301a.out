@@ -24,7 +24,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -40,12 +40,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -65,7 +65,7 @@
      JUMP       FINIS                                                                
      ENDALTER                                                                        
      CEND                                                                            
-1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN TEST PROBLEM NO. T01-30-1A                                                                                            
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -89,7 +89,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN TEST PROBLEM NO. T01-30-1A                                                                                            
 
                                                                                                                                     
@@ -101,7 +101,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION QUAD4    ELEMENTS (ELEMENT TYPE  64) STARTING WITH ID        1
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =   8.9362874E-15
-1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN TEST PROBLEM NO. T01-30-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -123,7 +123,7 @@
      3. DISPLCNT DATA FROM INPUT FILE OUGV1   
 +                                              , IN NASTRAN GLOBAL COORDINATE SYSTEM,
 +                                                                                          1 SUBCASES
-1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN TEST PROBLEM NO. T01-30-1A                                                                                            
 0                                                                                                                                   
  
@@ -136,7 +136,7 @@
              4      G      2.161250E-05   2.813055E-05   2.632305E-03   1.793343E-03  -4.833373E-03   0.0                           
              5      G      2.433680E-05   6.963935E-05   8.925877E-03   2.351535E-03  -7.309748E-03   0.0                           
              6      G     -1.206319E-05   7.422730E-05   1.128044E-02   2.280297E-03  -8.315651E-03   0.0                           
-1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN TEST PROBLEM NO. T01-30-1A                                                                                            
 0                                                                                                                                   
  
@@ -147,7 +147,7 @@
  
 0           1   -7.91647E-01   9.99998E+00   1.00000E+01  -2.32494E+00  -1.50000E+01  -1.74130E+00  -1.95114E-01  -1.04572E+01      
 0           2    6.09027E+00   1.00000E+01   1.00000E+01   7.64107E-01  -5.00000E+00  -2.67614E+00  -1.04445E+00  -1.04571E+01      
-1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN TEST PROBLEM NO. T01-30-1A                                                                                            
 0                                                                                                                                   
  
@@ -160,7 +160,7 @@
              5.000000E-02      1.387048E+03   9.100000E+03   1.144781E+03    81.7333    9.266325E+03    1.220723E+03   4.022801E+03 
 0       2   -5.000000E-02      5.193671E+02  -2.900000E+03  -1.505682E+03   -20.6848    1.087862E+03   -3.468495E+03   2.278179E+03 
              5.000000E-02     -3.975616E+02   3.100000E+03   1.705682E+03    67.8574    3.794084E+03   -1.091645E+03   2.442865E+03 
-1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN TEST PROBLEM NO. T01-30-1A                                                                                            
 0                                                                                                                                   
 0                                                                                                                                   
@@ -171,7 +171,7 @@
      DATABASE   EQEXIN,BGPDT,GEOM2,CSTM,O1,O2,O3//C,N,OUTTP/C,N,FORMAT/C,N,BASIC  $
      FIRST 4 FILES ARE FIXED IN NAMES AND ORDER, NEXT 3 FILES CAN BE SELECTED BY USER
      FIRST EQEXIN FILE MUST BE PRESENT, OTHERS CAN BE SELECTIVELY OMITTED
-1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 TESTING DATABASE MODULE                                               / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN TEST PROBLEM NO. T01-30-1A                                                                                            
 
                                                                                                                                     
@@ -196,7 +196,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  TESTING DATABASE MODULE                                            
- DATE: 12/27/16
- END TIME: 13:25:32
+ DATE: 12/19/26
+ END TIME: 21: 6: 7
  TOTAL WALL CLOCK TIME      0 SEC.
  

@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      APP   HEAT                                                                      
      SOL   3,1                                                                       
      CEND                                                                            
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -74,7 +74,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   143, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -127,7 +127,7 @@
                    45-        CHBDY   45      101     LINE    4       5                                       
                    46-        CHBDY   46      101     LINE    5       6                                       
                    47-        CHBDY   47      101     LINE    6       7                                       
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 
                                                                                                                                     
@@ -182,7 +182,7 @@
                    92-        GRID    19              2.0     342.                                            
                    93-        GRID    20              2.0     .0                                              
                    94-        MAT4    100     94.5    36.7                                                    
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 
                                                                                                                                     
@@ -237,7 +237,7 @@
                   139-        RADMTX  36      .0      .15643  .30902  .45399  .58779                          
                   140-        RADMTX  37      .0      .15643  .30902  .45399                                  
                   141-        RADMTX  38      .0      .15643  .30902                                          
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 
                                                                                                                                     
@@ -248,7 +248,7 @@
                   142-        RADMTX  39      .0      .15643                                                  
                   143-        TEMPD   201     200.0                                                           
                               ENDDATA
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 0                                                                                                                                   
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -258,7 +258,7 @@
  *** USER POTENTIALLY FATAL MESSAGE  10,
                               POSSIBLE ERROR IN DMAP INSTRUCTION PLTSET     INSTRUCTION NO.  73
      DEFAULT OPTION FOR INPUT DATA BLOCKS - MAKE SURE MISSING BLOCKS ARE NOT REQUIRED.
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -326,7 +326,7 @@
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC  REAL    DECOMPOSITION OF DATA BLOCK HKFF     (N =    20)
      TIME ESTIMATE =        0 SECONDS
 0*** USER INFORMATION MESSAGE 3086, ENTERING SSGHT EXIT MODE BY REASON NUMBER  1 ( NORMAL CONVERGENCE )
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 0                                                                                                                                   
  
@@ -337,7 +337,7 @@
              7      S     -4.874969E+00  -9.272478E+00  -1.108667E+01  -1.157623E+01  -1.108665E+01  -9.272463E+00                  
             13      S     -4.874965E+00   5.140494E+00   2.803628E+01   6.610052E+01   1.073668E+02   1.395643E+02                  
             19      S      1.590522E+02   1.654979E+02                                                                              
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 0                                                                                                                                   
  
@@ -346,7 +346,7 @@
       POINT ID.   TYPE      ID   VALUE     ID+1 VALUE    ID+2 VALUE     ID+3 VALUE     ID+4 VALUE     ID+5 VALUE
              1      S      5.072616E+02   4.315025E+02   3.135049E+02   1.648192E+02   4.223842E+01                                 
             15      S      4.223851E+01   1.648192E+02   3.135048E+02   4.315026E+02   5.072617E+02   5.333665E+02                  
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 0                                                                                                                                   
  
@@ -394,7 +394,7 @@
                                   58      0.000000E+00      0.000000E+00     -8.681480E+01     -8.681480E+01
                                   59      0.000000E+00      0.000000E+00     -1.353455E+02     -1.353455E+02
                                   60      0.000000E+00      0.000000E+00     -1.621101E+02     -1.621101E+02
-1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                      / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D03-06-1A                                                                                   
 0                                                                                                                                   
  
@@ -428,7 +428,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  NONLINEAR RADIATION AND CONDUCTION OF A CYLINDER                   
- DATE: 12/27/16
- END TIME: 10:23:53
+ DATE: 12/19/26
+ END TIME: 19:27:55
  TOTAL WALL CLOCK TIME      0 SEC.
  

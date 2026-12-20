@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -59,7 +59,7 @@
      MATGPR   GPL,USET,SIL,PHIA//C,N,FE,/C,N,A $                                     
      ENDALTER $                                                                      
      CEND                                                                            
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -81,7 +81,7 @@
                  14      CURVELINESYMBOL = -1                                                            
                  15      XYPAPERPLOT VG / 1(G,F) 2(G,F) 3(G,F) 4(G,F) 5(G,F) 6(G,F)                      
                  16      BEGIN BULK                                                                      
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0                                             I N P U T   B U L K   D A T A   D E C K   E C H O                                     
@@ -134,7 +134,7 @@
                               GRID    11              0.0     5.72    0.0                                                   
                               MAT1    1       10.4+6  3.9+6           2.61-4                                                
                               MKAERO1 .45                                                             +MK                   
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -156,7 +156,7 @@
 
                         TOTAL COUNT=     56
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -209,7 +209,7 @@
                    45-        GRID    11              0.0     5.72    0.0                                     
                    46-        MAT1    1       10.4+6  3.9+6           2.61-4                                  
                    47-        MKAERO1 .45                                                             +MK     
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -227,7 +227,7 @@
                    55-        SPLINE2 100     101     101     124     100     0.0     1.      1       +SP     
                    56-        +SP     0.0     0.0                                                             
                               ENDDATA
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -278,7 +278,7 @@
                    C,Y,CPQUAD1/C,Y,CPQUAD2/C,Y,CPTRIA1/C,Y,CPTRIA2/C,Y,CPTUBE/    
                    C,Y,CPQDPLT/C,Y,CPTRPLT/C,Y,CPTRBSC/                           
                    C,Y,VOLUME/C,Y,SURFACE $                                       
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -333,7 +333,7 @@
       38  PURGE    GM/MPCF1/DM,MR/REACT $                                         
 
       39  COND     LBL2,MPCF1 $                                                   
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -387,7 +387,7 @@
                    NONLFT/NOTRL/S,N,NOEED/123/S,N,NOUE $                          
 
       61  COND     ERROR2,NOEED $                                                 
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -441,7 +441,7 @@
       77  PRTMSG   PLTSETA // $                                                   
 
       78  COND     SKPPLT,JUMPPLOT $                                              
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -495,7 +495,7 @@
       98  LABEL    VDR $                                                          
 
       99  VDR      CASECC,EQDYN ,USETD,PHIH,CLAMA,,/OPHIH,/*CEIGEN*/*MODAL*/      
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0         COSMIC / NASTRAN DMAP COMPILER - SOURCE LISTING                                                                           
@@ -549,7 +549,7 @@
      120  DDR1     CPHIH1,PHIDH/CPHID $                                           
 
      121  EQUIV    CPHID ,CPHIP/NOA $                                             
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -604,7 +604,7 @@
      142  PRTPARM  //-3/*FLUTTER* $                                               
 
      143  LABEL    ERROR2 $                                                       
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -637,7 +637,7 @@
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
 0*** USER INFORMATION MESSAGE 238, TURN DIAG 38 ON FOR ADDITIONAL ELEMENT PROCESSING INFORMATION
 
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -651,7 +651,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION MASS2    ELEMENTS (ELEMENT TYPE  26) STARTING WITH ID       12
 0*** USER INFORMATION MESSAGE 2016, GIVENS TIME ESTIMATE IS        0 SECONDS.
                                     PROBLEM SIZE IS      30, SPILL WILL OCCUR FOR THIS CORE AT A PROBLEM SIZE OF    1413 .
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
  
@@ -683,7 +683,7 @@
 
 
                                     (* NORMAL TERMINATION)
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
  
@@ -722,7 +722,7 @@
        28         3        9.205609E+10        3.034075E+05        4.828880E+04        0.0                 0.0                      
        29         2        1.167387E+11        3.416705E+05        5.437855E+04        0.0                 0.0                      
        30         1        1.828392E+11        4.275971E+05        6.805419E+04        0.0                 0.0                      
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0                PHIA                                                                                                               
@@ -769,14 +769,14 @@
              5 R1 -7.19701E-09        5 R2 -4.07056E-07        6 T3  2.49600E-10        6 R1  7.66200E-09        6 R2 -7.07107E-01
              7 T3 -4.19797E-08        7 R1  1.57023E-08        7 R2 -1.00000E+00        8 T3  1.80972E-08        8 R1  9.91273E-09
              8 R2 -7.07106E-01        9 T3  1.56192E-08        9 R1 -2.44623E-08        9 R2  4.28747E-07       10 T3  4.15805E-08
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0                PHIA                                                                                                               
          POINT          VALUE     POINT          VALUE     P0INT          VALUE     POINT          VALUE      POINT          VALUE  
                                                                                                                                     
             10 R1 -1.38289E-08       10 R2  7.07106E-01       11 T3 -8.64965E-08       11 R1 -5.46747E-08       11 R2  9.99999E-01
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 
       K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
@@ -799,7 +799,7 @@
                                         R =   23
 0*** USER INFORMATION MESSAGE 3027, UNSYMMETRIC COMPLEX  DECOMPOSITION OF DATA BLOCK SCRATC12 (N =    24)
      TIME ESTIMATE =        0 SECONDS
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0                                                       FLUTTER  SUMMARY
@@ -814,7 +814,7 @@
         0.1250       8.0000000E+00     2.1755442E+03    -1.6887350E-01     4.1805347E+01    -1.8369588E+02     2.1755442E+03
         0.1111       9.0000896E+00     2.4835918E+03    -2.0427600E-01     4.2421619E+01    -2.5366910E+02     2.4835918E+03
         0.1000       1.0000000E+01     2.8044685E+03    -2.4849373E-01     4.3112629E+01    -3.4844641E+02     2.8044685E+03
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0                                                       FLUTTER  SUMMARY
@@ -829,7 +829,7 @@
         0.1250       8.0000000E+00     6.2860669E+03     4.4991631E-02     1.2079332E+02     1.4141020E+02     6.2860669E+03
         0.1111       9.0000896E+00     6.3742803E+03     8.5946187E-02     1.0887752E+02     2.7392255E+02     6.3742803E+03
         0.1000       1.0000000E+01     6.3940972E+03     1.3595805E-01     9.8295387E+01     4.3466449E+02     6.3940972E+03
-1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+1 AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING           / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D10-02-1A (KE METHOD)                                                                       
 0     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)                                                                 
 0                                                       FLUTTER  SUMMARY
@@ -850,7 +850,7 @@
      - VG - CURVE IS BEING PASSED OVER.  THE ID COULD NOT BE FOUND IN DATA BLOCK       102
 0*** USER WARNING MESSAGE 979, AN XY-OUTPUT REQUEST FOR POINT OR ELEMENT ID         6
      - VG - CURVE IS BEING PASSED OVER.  THE ID COULD NOT BE FOUND IN DATA BLOCK       102
-1     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)     / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1     K VALUES .200(*)  .167(0)  .143(1)  .125(2)  .111(3)  .100(4)     / 95 X86_64 Windows_NT NASTRAN     / DEC 19, 26 / PAGE    27
                                                                                                                                     
 0                                                                                                                                   
 0                                                            F     R     A     M     E
@@ -948,7 +948,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  AEROELASTIC FLUTTER ANALYSIS OF A FIFTEEN DEGREE SWEPT WING        
- DATE: 12/27/16
- END TIME: 11:18:21
+ DATE: 12/19/26
+ END TIME: 20:44:15
  TOTAL WALL CLOCK TIME      0 SEC.
  
