@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,0                                                                       
      TIME  10                                                                        
      CEND                                                                            
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     5
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     ELEMENT STRESS PRECISION CHECKS                                                                                               
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -87,7 +87,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =    40, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     6
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     ELEMENT STRESS PRECISION CHECKS                                                                                               
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -138,7 +138,7 @@
      POTENTIAL ERROR MAY OCCUR LATER
 0*** USER WARNING MESSAGE 2251, TWO OF THE E, G AND NU ON MAT1 CARD       20 ARE ZEROS OR BLANKS.
      POTENTIAL ERROR MAY OCCUR LATER
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     7
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 
       ELEMENT STRESS PRECISION CHECKS                                                                                               
@@ -150,7 +150,7 @@
      POTENTIAL ERROR MAY OCCUR LATER
 0*** USER WARNING MESSAGE 2251, TWO OF THE E, G AND NU ON MAT1 CARD       40 ARE ZEROS OR BLANKS.
      POTENTIAL ERROR MAY OCCUR LATER
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     8
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     ELEMENT STRESS PRECISION CHECKS                                                                                               
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -212,7 +212,7 @@
      FOR SUBCASE NUMBER     3, EPSILON SUB E =  -1.8805668E-08
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     4, EPSILON SUB E =   6.4355009E-17
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE     9
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     ELEMENT STRESS PRECISION CHECKS                                                                                               
 0     E L E M E N T   P R E C I S I O N   C H E C K
@@ -226,7 +226,7 @@
 0     QUAD2      32   16.6   16.6   16.6   16.6   16.6   16.6   12.3    9.6   16.6   12.3    9.6
 0     QUAD2      41   16.6   16.6   16.6   16.6   16.6   14.6   10.3    9.7   14.6   10.3    9.7
 0     QUAD2      42   16.6   16.6   16.6   16.6   16.6   14.6   10.3    9.7   14.6   10.3    9.7
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    10
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     ELEMENT STRESS PRECISION CHECKS                                                                                               
 0     E L E M E N T   P R E C I S I O N   C H E C K
@@ -236,7 +236,7 @@
 0     QUAD2      32   16.6   16.6   16.6   16.6   16.6    9.3   11.9   11.3    9.3   11.9   11.3
 0     QUAD2      41   16.6   16.6   16.6   16.6   16.6    9.1    9.3    9.0    9.1    9.3    9.0
 0     QUAD2      42   16.6   16.6   16.6   16.6   16.6    9.1    9.3    9.0    9.1    9.3    9.0
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    11
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     ELEMENT STRESS PRECISION CHECKS                                                                                               
 0     E L E M E N T   P R E C I S I O N   C H E C K
@@ -246,7 +246,7 @@
 0     QUAD2      32   16.5   11.8   10.0   10.1   10.4   16.5   11.8   10.0   16.5   11.8   10.0
 0     QUAD2      41   16.4   10.3    9.1   16.6    8.9   16.4   10.3    9.1   16.4   10.3    9.1
 0     QUAD2      42   16.4   10.3    9.1   16.6    8.9   16.4   10.3    9.1   16.4   10.3    9.1
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    12
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     ELEMENT STRESS PRECISION CHECKS                                                                                               
 0     E L E M E N T   P R E C I S I O N   C H E C K
@@ -254,7 +254,7 @@
        TYPE     EID     MX     MY    MXY     VX     VY    SX1    SY1   SXY1    SX2    SY2   SXY2
 0     QUAD2      41   16.6   16.6   16.6   16.6   16.6   16.6   11.1   15.8   16.6   11.1   15.8
 0     QUAD2      42   16.6   16.6   16.6   16.6   16.6   16.6   11.1   15.8   16.6   11.1   15.8
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    13
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     LOAD IN LONGITUDINAL DIRECTION                                                                         SUBCASE 1              
  
@@ -276,7 +276,7 @@
             51      G     -3.321615E-08   3.030302E-01   0.0            0.0            0.0            0.0                           
             52      G     -1.291650E-11   3.030304E-01   0.0            0.0            0.0            0.0                           
             53      G      3.319032E-08   3.030302E-01   0.0            0.0            0.0            0.0                           
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    14
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     LOAD IN TRANSVERSE DIRECTION                                                                           SUBCASE 2              
  
@@ -298,7 +298,7 @@
             51      G      1.106036E+01   2.820120E+00   0.0            0.0            0.0            0.0                           
             52      G      1.106036E+01  -2.152767E-11   0.0            0.0            0.0            0.0                           
             53      G      1.106036E+01  -2.820120E+00   0.0            0.0            0.0            0.0                           
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    15
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     LOAD NORMAL TO SURFACE                                                                                 SUBCASE 3              
  
@@ -320,7 +320,7 @@
             51      G      0.0            0.0            9.343448E+02   2.594809E+01  -1.626923E-06   0.0                           
             52      G      0.0            0.0            9.343448E+02   2.594809E+01   2.698646E-08   0.0                           
             53      G      0.0            0.0            9.343448E+02   2.594809E+01   1.680896E-06   0.0                           
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    16
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     THERMAL LOAD                                                                                           SUBCASE 4              
  
@@ -342,7 +342,7 @@
             51      G      0.0            0.0            0.0            0.0            0.0            0.0                           
             52      G      0.0            0.0            0.0            0.0            0.0            0.0                           
             53      G      0.0            0.0            0.0            0.0            0.0            0.0                           
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    17
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     LOAD IN LONGITUDINAL DIRECTION                                                                         SUBCASE 1              
  
@@ -367,7 +367,7 @@
              5.000000E-01      3.411746E-02   3.000000E+01   4.500000E+00    81.6414    3.066118E+01   -6.270628E-01   1.564412E+01 
 0      42   -5.000000E-01      3.411717E-02   3.000000E+01  -4.500000E+00   -81.6414    3.066118E+01   -6.270628E-01   1.564412E+01 
              5.000000E-01      3.411717E-02   3.000000E+01  -4.500000E+00   -81.6414    3.066118E+01   -6.270628E-01   1.564412E+01 
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    18
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     LOAD IN TRANSVERSE DIRECTION                                                                           SUBCASE 2              
  
@@ -392,7 +392,7 @@
              5.000000E-01      6.400000E+01   1.600000E+01   3.200000E+01    26.5651    8.000000E+01    0.0            4.000000E+01 
 0      42   -5.000000E-01     -6.400000E+01  -1.600108E+01   3.200000E+01    63.4346   -8.621216E-04   -8.000021E+01   3.999968E+01 
              5.000000E-01     -6.400000E+01  -1.600108E+01   3.200000E+01    63.4346   -8.621216E-04   -8.000021E+01   3.999968E+01 
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    19
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     LOAD NORMAL TO SURFACE                                                                                 SUBCASE 3              
  
@@ -417,7 +417,7 @@
              5.000000E-01      1.563726E+03   1.488000E+03   1.536000E+03    44.2940    3.062330E+03   -1.060352E+01   1.536467E+03 
 0      42   -5.000000E-01     -1.563726E+03  -1.488000E+03  -1.536000E+03   -45.7060    1.060352E+01   -3.062330E+03   1.536467E+03 
              5.000000E-01      1.563726E+03   1.488000E+03   1.536000E+03    44.2940    3.062330E+03   -1.060352E+01   1.536467E+03 
-1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / DEC 11, 16 / PAGE    20
+1 RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY                  / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D01-17-1A                                                                                   
 0     THERMAL LOAD                                                                                           SUBCASE 4              
  
@@ -449,7 +449,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  RECTANGULAR PLATE WITH VARIABLE MODULI OF ELASTICITY               
- DATE: 12/11/16
- END TIME: 13:37:20
+ DATE:  4/27/25
+ END TIME: 12:12:33
  TOTAL WALL CLOCK TIME      0 SEC.
  
