@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   3,3                                                                       
      TIME  20                                                                        
      CEND                                                                            
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     5
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -76,7 +76,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   552, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     6
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -129,7 +129,7 @@
                    45-        CFLUID3 27      4144    4162    5150                                            
                    46-        CFLUID3 28      5165    5150    4162                                            
                    47-        CFLUID3 30      6102    6089    5090                                            
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     7
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -184,7 +184,7 @@
                    92-        CFLUID3 78      9126    9117    8120                                            
                    93-        CFLUID3 79      8120    8130    9126                                            
                    94-        CFLUID3 80      9135    9126    8130                                            
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     8
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -239,7 +239,7 @@
                   139-        CFLUID3 127     10155   10163   11157                                           
                   140-        CFLUID3 128     11165   11157   10163                                           
                   141-        CFLUID3 129     10163   10171   11165                                           
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE     9
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -294,7 +294,7 @@
                   186-        CFLUID3 176     13160   13154   12159                                           
                   187-        CFLUID3 177     12159   12166   13160                                           
                   188-        CFLUID3 178     13167   13160   12166                                           
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    10
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -349,7 +349,7 @@
                   233-        CFLUID3 225     14132   14138   15135                                           
                   234-        CFLUID3 226     15140   15135   14138                                           
                   235-        CFLUID3 227     14138   14144   15140                                           
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    11
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -404,7 +404,7 @@
                   280-        CFLUID3 274     17100   17095   16095                                           
                   281-        CFLUID3 275     16095   16100   17100                                           
                   282-        CFLUID3 276     17105   17100   16100                                           
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    12
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -459,7 +459,7 @@
                   327-        CFLUID3 322     18132   18127   17130                                           
                   328-        CFLUID3 323     17130   17135   18132                                           
                   329-        CFLUID3 324     18137   18132   17135                                           
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    13
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -514,7 +514,7 @@
                   374-        CFLUID3 370     19157   19153   18156                                           
                   375-        CFLUID3 371     18156   18161   19157                                           
                   376-        CFLUID3 372     19162   19157   18161                                           
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    14
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -569,7 +569,7 @@
                   421-        CFLUID3 418     20175   20171   19175                                           
                   422-        CORD2S  100     0       .0      .0      10.0    .0      .0      20.0    +CORD2S 
                   423-        +CORD2S .0      1.0     .0                                                      
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    15
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -624,7 +624,7 @@
                   468-        RINGFL  11090   5.50000 90.0000         11097   5.50000 97.5000                 
                   469-        RINGFL  11105   5.50000 105.000         11112   5.50000 112.500                 
                   470-        RINGFL  11120   5.50000 120.000         11127   5.50000 127.500                 
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    16
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -679,7 +679,7 @@
                   515-        RINGFL  17110   8.50000 110.000         17115   8.50000 115.000                 
                   516-        RINGFL  17120   8.50000 120.000         17125   8.50000 125.000                 
                   517-        RINGFL  17130   8.50000 130.000         17135   8.50000 135.000                 
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    17
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -726,7 +726,7 @@
 0*** USER INFORMATION MESSAGE - GRID-POINT RESEQUENCING PROCESSOR BANDIT IS NOT USED DUE TO
      THE PRESENCE OF AXISYMMETRIC FLUID DATA
 0          **NO ERRORS FOUND - EXECUTE NASTRAN PROGRAM**
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    18
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -756,7 +756,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION FLUID2   ELEMENTS (ELEMENT TYPE  43) STARTING WITH ID     1003
 0*** USER INFORMATION MESSAGE 3113,
      EMG MODULE PROCESSING DOUBLE PRECISION FLUID3   ELEMENTS (ELEMENT TYPE  44) STARTING WITH ID     2003
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    19
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 
                                                                                                                                     
@@ -768,29 +768,28 @@
      EMG MODULE PROCESSING DOUBLE PRECISION FLMASS   ELEMENTS (ELEMENT TYPE  46) STARTING WITH ID  1000003
                         2 ROOTS BELOW   5.132194E+00
                         4 ROOTS BELOW   5.377697E+00
-                        4 ROOTS BELOW   5.377715E+00
-                        0 ROOTS BELOW   1.555684E+00
+                        0 ROOTS BELOW   1.555191E+00
+                        4 ROOTS BELOW   5.377697E+00
                         4 ROOTS BELOW   8.973466E+00
-                        4 ROOTS BELOW   8.920489E+00
-                        0 ROOTS BELOW   1.560423E+00
-                        8 ROOTS BELOW   1.294017E+01
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    20
+                        0 ROOTS BELOW   1.560386E+00
+                        6 ROOTS BELOW   1.293987E+01
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
  
  
                               E I G E N V A L U E   A N A L Y S I S   S U M M A R Y     (INVERSE POWER METHOD)
 0
-0                                       NUMBER OF EIGENVALUES EXTRACTED  . . . . . .         7
+0                                       NUMBER OF EIGENVALUES EXTRACTED  . . . . . .         6
 0                                       NUMBER OF STARTING POINTS USED . . . . . . .         1
 0                                       NUMBER OF STARTING POINT MOVES . . . . . . .         0
-0                                       NUMBER OF TRIANGULAR DECOMPOSITIONS  . . . .         8
-0                                       TOTAL NUMBER OF VECTOR ITERATIONS  . . . . .        54
+0                                       NUMBER OF TRIANGULAR DECOMPOSITIONS  . . . .         7
+0                                       TOTAL NUMBER OF VECTOR ITERATIONS  . . . . .        42
 
 0                                       REASON FOR TERMINATION . . . . . . . . . . .         7*
 
-0                                       LARGEST OFF-DIAGONAL MODAL MASS TERM . . . .  0.21E-07
-0                                                                              . . .         3
+0                                       LARGEST OFF-DIAGONAL MODAL MASS TERM . . . .  0.28E-07
+0                                                                              . . .         5
                                                   MODE PAIR . . . . . . . . . .
                                                                                . . .         1
 0                                       NUMBER OF OFF-DIAGONAL MODAL MASS
@@ -798,7 +797,7 @@
 
 0                                       (* 1 OR MORE ROOT OUTSIDE FR.RANGE.
                                          SEE NASTRAN U.M. VOL II, SECTION 2.3.3)
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    21
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
  
@@ -812,19 +811,18 @@
                                      *                                                              *
                                      *
 +                                             NASTRAN INFORMATION MESSAGE 3307, POTENTIALLY         *
-                                     *         6 EIGENVALUE(S) AT LOW FREQ. END NOT FOUND           *
+                                     *         4 EIGENVALUE(S) AT LOW FREQ. END NOT FOUND           *
                                      *                                                              *
                                      *        (THIS MESSAGE CAN BE SUPPRESSED BY DIAG 37)           *
                                      ****************************************************************
 
-        1         3        1.560435E+00        1.249174E+00        1.988121E-01        1.234184E+01        1.925864E+01             
-        2         6        1.560435E+00        1.249174E+00        1.988121E-01        1.234185E+01        1.925864E+01             
-        3         1        5.377697E+00        2.318986E+00        3.690781E-01        6.774342E+00        3.643036E+01             
-        4         2        5.377697E+00        2.318986E+00        3.690781E-01        6.774342E+00        3.643036E+01             
-        5         4        8.973466E+00        2.995574E+00        4.767605E-01        4.047342E+00        3.631868E+01             
-        6         5        8.973466E+00        2.995574E+00        4.767605E-01        4.047342E+00        3.631868E+01             
-        7         7        1.294017E+01        3.597245E+00        5.725194E-01        1.864397E+00        2.412562E+01             
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    22
+        1         2        1.560435E+00        1.249174E+00        1.988121E-01        1.234124E+01        1.925770E+01             
+        2         5        1.560435E+00        1.249174E+00        1.988121E-01        1.234124E+01        1.925770E+01             
+        3         1        5.377697E+00        2.318986E+00        3.690781E-01        6.774343E+00        3.643036E+01             
+        4         3        5.377697E+00        2.318986E+00        3.690781E-01        6.774343E+00        3.643036E+01             
+        5         4        8.973466E+00        2.995574E+00        4.767605E-01        4.050774E+00        3.634948E+01             
+        6         6        1.294017E+01        3.597245E+00        5.725194E-01        1.781772E+00        2.305644E+01             
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.156043E+01    (CYCLIC FREQUENCY =  1.988121E-01 HZ)
@@ -832,19 +830,19 @@
                                          R E A L   E I G E N V E C T O R   N O .          1
  
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
-           109      S      1.590476E-02                                                                                             
+           109      S      1.590354E-02                                                                                             
            118      S     -2.334529E-02                                                                                             
-           127      S     -1.590476E-02                                                                                             
-           209      S      3.037744E-02                                                                                             
+           127      S     -1.590354E-02                                                                                             
+           209      S      3.037510E-02                                                                                             
            218      S     -4.458854E-02                                                                                             
-           227      S     -3.037744E-02                                                                                             
-           309      S      4.233517E-02                                                                                             
-           318      S     -6.214031E-02                                                                                             
-           327      S     -4.233517E-02                                                                                             
-           409      S      5.068360E-02                                                                                             
+           227      S     -3.037511E-02                                                                                             
+           309      S      4.233192E-02                                                                                             
+           318      S     -6.214032E-02                                                                                             
+           327      S     -4.233192E-02                                                                                             
+           409      S      5.067969E-02                                                                                             
            418      S     -7.439428E-02                                                                                             
-           427      S     -5.068360E-02                                                                                             
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    23
+           427      S     -5.067970E-02                                                                                             
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    23
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.156043E+01    (CYCLIC FREQUENCY =  1.988121E-01 HZ)
@@ -852,15 +850,15 @@
                                          R E A L   E I G E N V E C T O R   N O .          1
  
      HARMONIC   POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1
-           1*     1090   5.127885E-02    2090   1.014421E-01    3090   1.509599E-01    4090   1.996069E-01    5090   2.471839E-01
-           1*     6089   2.934684E-01    7090   3.382307E-01    8090   3.812411E-01    9090   4.222734E-01   10089   4.611060E-01
-           1*    11090   4.975226E-01   12089   5.313123E-01   13089   5.622683E-01   14090   5.901867E-01   15090   6.148629E-01
-           1*    16089   6.360862E-01   17090   6.536309E-01   18089   6.672401E-01   19090   6.765985E-01   20089   6.812836E-01
+           1*     1090   5.127491E-02    2090   1.014343E-01    3090   1.509483E-01    4090   1.995916E-01    5090   2.471649E-01
+           1*     6089   2.934459E-01    7090   3.382047E-01    8090   3.812118E-01    9090   4.222410E-01   10089   4.610706E-01
+           1*    11090   4.974844E-01   12089   5.312715E-01   13089   5.622252E-01   14090   5.901414E-01   15090   6.148157E-01
+           1*    16089   6.360373E-01   17090   6.535806E-01   18089   6.671888E-01   19090   6.765466E-01   20089   6.812312E-01
            1      1090   7.526801E-02    2090   1.488984E-01    3090   2.215816E-01    4090   2.929866E-01    5090   3.628209E-01
-           1      6089   4.307581E-01    7090   4.964609E-01    8090   5.595924E-01    9090   6.198203E-01   10089   6.768194E-01
-           1     11090   7.302724E-01   12089   7.798696E-01   13089   8.253074E-01   14090   8.662865E-01   15090   9.025065E-01
-           1     16089   9.336585E-01   17090   9.594108E-01   18089   9.793867E-01   19090   9.931232E-01   20089   1.000000E+00
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    24
+           1      6089   4.307581E-01    7090   4.964609E-01    8090   5.595924E-01    9090   6.198204E-01   10089   6.768196E-01
+           1     11090   7.302725E-01   12089   7.798696E-01   13089   8.253074E-01   14090   8.662866E-01   15090   9.025066E-01
+           1     16089   9.336585E-01   17090   9.594109E-01   18089   9.793867E-01   19090   9.931232E-01   20089   1.000000E+00
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    24
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.156043E+01    (CYCLIC FREQUENCY =  1.988121E-01 HZ)
@@ -869,18 +867,18 @@
  
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
            109      S      2.334528E-02                                                                                             
-           118      S      1.590476E-02                                                                                             
+           118      S      1.590353E-02                                                                                             
            127      S     -2.334528E-02                                                                                             
-           209      S      4.458855E-02                                                                                             
-           218      S      3.037744E-02                                                                                             
-           227      S     -4.458855E-02                                                                                             
-           309      S      6.214031E-02                                                                                             
-           318      S      4.233517E-02                                                                                             
-           327      S     -6.214031E-02                                                                                             
-           409      S      7.439429E-02                                                                                             
-           418      S      5.068360E-02                                                                                             
+           209      S      4.458854E-02                                                                                             
+           218      S      3.037510E-02                                                                                             
+           227      S     -4.458854E-02                                                                                             
+           309      S      6.214032E-02                                                                                             
+           318      S      4.233191E-02                                                                                             
+           327      S     -6.214032E-02                                                                                             
+           409      S      7.439428E-02                                                                                             
+           418      S      5.067969E-02                                                                                             
            427      S     -7.439428E-02                                                                                             
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    25
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    25
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.156043E+01    (CYCLIC FREQUENCY =  1.988121E-01 HZ)
@@ -888,15 +886,15 @@
                                          R E A L   E I G E N V E C T O R   N O .          2
  
      HARMONIC   POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1
-           1*     1090   7.526802E-02    2090   1.488984E-01    3090   2.215816E-01    4090   2.929866E-01    5090   3.628209E-01
-           1*     6089   4.307581E-01    7090   4.964609E-01    8090   5.595925E-01    9090   6.198204E-01   10089   6.768195E-01
+           1*     1090   7.526800E-02    2090   1.488984E-01    3090   2.215816E-01    4090   2.929866E-01    5090   3.628209E-01
+           1*     6089   4.307581E-01    7090   4.964609E-01    8090   5.595924E-01    9090   6.198204E-01   10089   6.768196E-01
            1*    11090   7.302725E-01   12089   7.798696E-01   13089   8.253074E-01   14090   8.662866E-01   15090   9.025066E-01
-           1*    16089   9.336586E-01   17090   9.594109E-01   18089   9.793867E-01   19090   9.931233E-01   20089   1.000000E+00
-           1      1090  -5.127886E-02    2090  -1.014421E-01    3090  -1.509599E-01    4090  -1.996070E-01    5090  -2.471839E-01
-           1      6089  -2.934684E-01    7090  -3.382307E-01    8090  -3.812411E-01    9090  -4.222735E-01   10089  -4.611060E-01
-           1     11090  -4.975227E-01   12089  -5.313123E-01   13089  -5.622684E-01   14090  -5.901868E-01   15090  -6.148630E-01
-           1     16089  -6.360863E-01   17090  -6.536309E-01   18089  -6.672401E-01   19090  -6.765986E-01   20089  -6.812837E-01
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    26
+           1*    16089   9.336585E-01   17090   9.594109E-01   18089   9.793867E-01   19090   9.931232E-01   20089   1.000000E+00
+           1      1090  -5.127491E-02    2090  -1.014342E-01    3090  -1.509483E-01    4090  -1.995916E-01    5090  -2.471649E-01
+           1      6089  -2.934458E-01    7090  -3.382047E-01    8090  -3.812118E-01    9090  -4.222410E-01   10089  -4.610706E-01
+           1     11090  -4.974844E-01   12089  -5.312715E-01   13089  -5.622252E-01   14090  -5.901414E-01   15090  -6.148157E-01
+           1     16089  -6.360373E-01   17090  -6.535806E-01   18089  -6.671888E-01   19090  -6.765466E-01   20089  -6.812312E-01
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    26
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.537770E+01    (CYCLIC FREQUENCY =  3.690781E-01 HZ)
@@ -910,13 +908,13 @@
            209      S      6.003302E-02                                                                                             
            218      S     -7.725082E-02                                                                                             
            227      S     -6.003302E-02                                                                                             
-           309      S      2.830808E-02                                                                                             
+           309      S      2.830809E-02                                                                                             
            318      S     -3.642700E-02                                                                                             
-           327      S     -2.830808E-02                                                                                             
+           327      S     -2.830809E-02                                                                                             
            409      S     -1.615319E-02                                                                                             
            418      S      2.078602E-02                                                                                             
            427      S      1.615320E-02                                                                                             
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    27
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    27
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.537770E+01    (CYCLIC FREQUENCY =  3.690781E-01 HZ)
@@ -927,12 +925,12 @@
            1*     1090   1.883588E-01    2090   3.573058E-01    3090   5.044234E-01    4090   6.242689E-01    5090   7.117764E-01
            1*     6089   7.633172E-01    7090   7.771183E-01    8090   7.534228E-01    9090   6.944860E-01   10089   6.044371E-01
            1*    11090   4.890248E-01   12089   3.552704E-01   13089   2.110474E-01   14090   6.461761E-02   15090  -7.584647E-02
-           1*    16089  -2.027249E-01   17090  -3.093651E-01   18089  -3.904220E-01   19090  -4.420857E-01   20089  -4.621605E-01
+           1*    16089  -2.027249E-01   17090  -3.093651E-01   18089  -3.904220E-01   19090  -4.420857E-01   20089  -4.621606E-01
            1      1090   2.423812E-01    2090   4.597830E-01    3090   6.490948E-01    4090   8.033126E-01    5090   9.159176E-01
            1      6089   9.822407E-01    7090   1.000000E+00    8090   9.695085E-01    9090   8.936684E-01   10089   7.777928E-01
            1     11090   6.292797E-01   12089   4.571639E-01   13089   2.715769E-01   14090   8.315028E-02   15090  -9.759963E-02
            1     16089  -2.608674E-01   17090  -3.980926E-01   18089  -5.023971E-01   19090  -5.688782E-01   20089  -5.947106E-01
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    28
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    28
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.537770E+01    (CYCLIC FREQUENCY =  3.690781E-01 HZ)
@@ -952,7 +950,7 @@
            409      S     -2.078602E-02                                                                                             
            418      S     -1.615319E-02                                                                                             
            427      S      2.078602E-02                                                                                             
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    29
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    29
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.537770E+01    (CYCLIC FREQUENCY =  3.690781E-01 HZ)
@@ -965,10 +963,10 @@
            1*    11090   6.292797E-01   12089   4.571639E-01   13089   2.715769E-01   14090   8.315028E-02   15090  -9.759963E-02
            1*    16089  -2.608674E-01   17090  -3.980926E-01   18089  -5.023971E-01   19090  -5.688782E-01   20089  -5.947106E-01
            1      1090  -1.883588E-01    2090  -3.573058E-01    3090  -5.044234E-01    4090  -6.242689E-01    5090  -7.117764E-01
-           1      6089  -7.633172E-01    7090  -7.771183E-01    8090  -7.534228E-01    9090  -6.944860E-01   10089  -6.044371E-01
+           1      6089  -7.633172E-01    7090  -7.771183E-01    8090  -7.534228E-01    9090  -6.944861E-01   10089  -6.044371E-01
            1     11090  -4.890248E-01   12089  -3.552704E-01   13089  -2.110474E-01   14090  -6.461761E-02   15090   7.584647E-02
            1     16089   2.027249E-01   17090   3.093650E-01   18089   3.904220E-01   19090   4.420857E-01   20089   4.621605E-01
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    30
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    30
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.897347E+01    (CYCLIC FREQUENCY =  4.767605E-01 HZ)
@@ -976,19 +974,19 @@
                                          R E A L   E I G E N V E C T O R   N O .          5
  
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
-           109      S     -6.134847E-02                                                                                             
+           109      S     -6.141832E-02                                                                                             
            118      S     -7.968038E-02                                                                                             
-           127      S      6.134847E-02                                                                                             
-           209      S     -1.652216E-02                                                                                             
+           127      S      6.141832E-02                                                                                             
+           209      S     -1.654097E-02                                                                                             
            218      S     -2.145924E-02                                                                                             
-           227      S      1.652216E-02                                                                                             
-           309      S      3.474062E-02                                                                                             
+           227      S      1.654097E-02                                                                                             
+           309      S      3.478017E-02                                                                                             
            318      S      4.512167E-02                                                                                             
-           327      S     -3.474062E-02                                                                                             
-           409      S      5.792573E-03                                                                                             
-           418      S      7.523486E-03                                                                                             
-           427      S     -5.792572E-03                                                                                             
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    31
+           327      S     -3.478017E-02                                                                                             
+           409      S      5.799167E-03                                                                                             
+           418      S      7.523487E-03                                                                                             
+           427      S     -5.799167E-03                                                                                             
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    31
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.897347E+01    (CYCLIC FREQUENCY =  4.767605E-01 HZ)
@@ -996,86 +994,50 @@
                                          R E A L   E I G E N V E C T O R   N O .          5
  
      HARMONIC   POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1
-           1*     1090  -3.064619E-01    2090  -5.473351E-01    3090  -7.058514E-01    4090  -7.699319E-01    5090  -7.369971E-01
-           1*     6089  -6.168320E-01    7090  -4.305280E-01    8090  -2.073554E-01    9090   1.962507E-02   10089   2.184529E-01
-           1*    11090   3.628798E-01   12089   4.359996E-01   13089   4.323651E-01   14090   3.583049E-01   15090   2.304426E-01
-           1*    16089   7.269759E-02   17090  -8.771949E-02   18089  -2.246632E-01   19090  -3.170520E-01   20089  -3.518776E-01
-           1      1090   3.980377E-01    2090   7.108877E-01    3090   9.167712E-01    4090   1.000000E+00    5090   9.572239E-01
-           1      6089   8.011515E-01    7090   5.591767E-01    8090   2.693165E-01    9090  -2.548937E-02   10089  -2.837302E-01
+           1*     1090  -3.068108E-01    2090  -5.479583E-01    3090  -7.066551E-01    4090  -7.708085E-01    5090  -7.378363E-01
+           1*     6089  -6.175344E-01    7090  -4.310182E-01    8090  -2.075915E-01    9090   1.964741E-02   10089   2.187017E-01
+           1*    11090   3.632930E-01   12089   4.364960E-01   13089   4.328574E-01   14090   3.587129E-01   15090   2.307050E-01
+           1*    16089   7.278036E-02   17090  -8.781936E-02   18089  -2.249190E-01   19090  -3.174130E-01   20089  -3.522783E-01
+           1      1090   3.980377E-01    2090   7.108877E-01    3090   9.167712E-01    4090   1.000000E+00    5090   9.572238E-01
+           1      6089   8.011515E-01    7090   5.591766E-01    8090   2.693165E-01    9090  -2.548937E-02   10089  -2.837302E-01
            1     11090  -4.713142E-01   12089  -5.662833E-01   13089  -5.615628E-01   14090  -4.653722E-01   15090  -2.993027E-01
-           1     16089  -9.442081E-02   17090   1.139315E-01   18089   2.917962E-01   19090   4.117923E-01   20089   4.570244E-01
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    32
-      NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
-0                                                                                                                                   
-      EIGENVALUE =  0.897347E+01    (CYCLIC FREQUENCY =  4.767605E-01 HZ)
-
-                                         R E A L   E I G E N V E C T O R   N O .          6
- 
-      POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
-           109      S      7.968039E-02                                                                                             
-           118      S     -6.134848E-02                                                                                             
-           127      S     -7.968039E-02                                                                                             
-           209      S      2.145924E-02                                                                                             
-           218      S     -1.652216E-02                                                                                             
-           227      S     -2.145925E-02                                                                                             
-           309      S     -4.512168E-02                                                                                             
-           318      S      3.474062E-02                                                                                             
-           327      S      4.512168E-02                                                                                             
-           409      S     -7.523486E-03                                                                                             
-           418      S      5.792573E-03                                                                                             
-           427      S      7.523486E-03                                                                                             
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    33
-      NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
-0                                                                                                                                   
-      EIGENVALUE =  0.897347E+01    (CYCLIC FREQUENCY =  4.767605E-01 HZ)
-
-                                         R E A L   E I G E N V E C T O R   N O .          6
- 
-     HARMONIC   POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1
-           1*     1090   3.980377E-01    2090   7.108877E-01    3090   9.167712E-01    4090   1.000000E+00    5090   9.572239E-01
-           1*     6089   8.011515E-01    7090   5.591767E-01    8090   2.693165E-01    9090  -2.548937E-02   10089  -2.837302E-01
-           1*    11090  -4.713142E-01   12089  -5.662833E-01   13089  -5.615628E-01   14090  -4.653722E-01   15090  -2.993027E-01
-           1*    16089  -9.442081E-02   17090   1.139315E-01   18089   2.917962E-01   19090   4.117923E-01   20089   4.570244E-01
-           1      1090   3.064619E-01    2090   5.473351E-01    3090   7.058514E-01    4090   7.699319E-01    5090   7.369971E-01
-           1      6089   6.168320E-01    7090   4.305280E-01    8090   2.073554E-01    9090  -1.962507E-02   10089  -2.184529E-01
-           1     11090  -3.628798E-01   12089  -4.359996E-01   13089  -4.323651E-01   14090  -3.583049E-01   15090  -2.304426E-01
-           1     16089  -7.269759E-02   17090   8.771949E-02   18089   2.246632E-01   19090   3.170520E-01   20089   3.518776E-01
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    34
+           1     16089  -9.442081E-02   17090   1.139315E-01   18089   2.917962E-01   19090   4.117922E-01   20089   4.570243E-01
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    32
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.129402E+02    (CYCLIC FREQUENCY =  5.725194E-01 HZ)
 
-                                         R E A L   E I G E N V E C T O R   N O .          7
+                                         R E A L   E I G E N V E C T O R   N O .          6
  
       POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
-           109      S      1.932378E-02                                                                                             
-           118      S     -6.919535E-02                                                                                             
-           127      S     -1.932379E-02                                                                                             
-           209      S     -1.075210E-02                                                                                             
-           218      S      3.850154E-02                                                                                             
-           227      S      1.075210E-02                                                                                             
-           309      S      7.133512E-04                                                                                             
-           318      S     -2.554395E-03                                                                                             
-           327      S     -7.133513E-04                                                                                             
-           409      S      6.613787E-03                                                                                             
-           418      S     -2.368291E-02                                                                                             
-           427      S     -6.613788E-03                                                                                             
-1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / DEC 27, 16 / PAGE    35
+           109      S      6.919535E-02                                                                                             
+           118      S     -1.202788E-02                                                                                             
+           127      S     -6.919535E-02                                                                                             
+           209      S     -3.850154E-02                                                                                             
+           218      S      6.692529E-03                                                                                             
+           227      S      3.850154E-02                                                                                             
+           309      S      2.554395E-03                                                                                             
+           318      S     -4.440175E-04                                                                                             
+           327      S     -2.554395E-03                                                                                             
+           409      S      2.368290E-02                                                                                             
+           418      S     -4.116680E-03                                                                                             
+           427      S     -2.368290E-02                                                                                             
+1 VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.                  / 95 X86_64 Windows_NT NASTRAN     / JUL 11, 25 / PAGE    33
       NASTRAN DEMONSTRATION PROBLEM NO. D03-03-1A                                                                                   
 0                                                                                                                                   
       EIGENVALUE =  0.129402E+02    (CYCLIC FREQUENCY =  5.725194E-01 HZ)
 
-                                         R E A L   E I G E N V E C T O R   N O .          7
+                                         R E A L   E I G E N V E C T O R   N O .          6
  
      HARMONIC   POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1        POINT-ID     T1
-           1*     1090   1.520939E-01    2090   2.496846E-01    3090   2.792642E-01    4090   2.425162E-01    5090   1.548813E-01
-           1*     6089   4.297829E-02    7090  -6.248732E-02    8090  -1.349404E-01    9090  -1.587446E-01   10089  -1.327179E-01
-           1*    11090  -6.948864E-02   12089   8.952659E-03   13089   7.808033E-02   14090   1.179905E-01   15090   1.188275E-01
-           1*    16089   8.300396E-02   17090   2.372940E-02   18089  -3.954496E-02   19090  -8.727407E-02   20089  -1.056698E-01
-           1      1090   5.446236E-01    2090   8.940802E-01    3090   1.000000E+00    4090   8.684112E-01    5090   5.546048E-01
-           1      6089   1.538983E-01    7090  -2.237570E-01    8090  -4.831997E-01    9090  -5.684386E-01   10089  -4.752413E-01
-           1     11090  -2.488276E-01   12089   3.205802E-02   13089   2.795930E-01   14090   4.225048E-01   15090   4.255019E-01
-           1     16089   2.972237E-01   17090   8.497114E-02   18089  -1.416041E-01   19090  -3.125143E-01   20089  -3.783862E-01
+           1*     1090   5.446236E-01    2090   8.940802E-01    3090   1.000000E+00    4090   8.684113E-01    5090   5.546048E-01
+           1*     6089   1.538983E-01    7090  -2.237570E-01    8090  -4.831997E-01    9090  -5.684386E-01   10089  -4.752413E-01
+           1*    11090  -2.488276E-01   12089   3.205802E-02   13089   2.795930E-01   14090   4.225048E-01   15090   4.255019E-01
+           1*    16089   2.972237E-01   17090   8.497114E-02   18089  -1.416041E-01   19090  -3.125143E-01   20089  -3.783862E-01
+           1      1090   9.466913E-02    2090   1.554134E-01    3090   1.738249E-01    4090   1.509515E-01    5090   9.640411E-02
+           1      6089   2.675135E-02    7090  -3.889453E-02    8090  -8.399213E-02    9090  -9.880879E-02   10089  -8.260877E-02
+           1     11090  -4.325243E-02   12089   5.572478E-03   13089   4.860022E-02   14090   7.344186E-02   15090   7.396282E-02
+           1     16089   5.166488E-02   17090   1.477010E-02   18089  -2.461432E-02   19090  -5.432277E-02   20089  -6.577294E-02
 
 
 
@@ -1083,7 +1045,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  VIBRATION OF A LIQUID IN A HALF FILLED RIGID SPHERE.               
- DATE: 12/27/16
- END TIME: 10:12:54
+ DATE:  7/11/25
+ END TIME: 17:35:24
  TOTAL WALL CLOCK TIME      0 SEC.
  
