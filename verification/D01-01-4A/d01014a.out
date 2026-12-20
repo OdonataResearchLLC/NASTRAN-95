@@ -23,7 +23,7 @@
          COMPUTER SOFTWARE MANAGEMENT AND INFORMATION CENTER (COSMIC)
                  UNIVERSITY OF GEORGIA, ATHENS, GEORGIA 30602
                  PHONE: (706)542-3265      FAX: (706)542-4807
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE     2
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     2
                                                                                                                                     
 0                                                                                                                                   
                                                                                                          
@@ -39,12 +39,12 @@
                                                                                                          
                          ===X=    TOP OF PAGE REQUEST IF 'X' IS REPLACED BY '='                          
                                                                                                          
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE     3
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     3
                                                                                                                                     
 0                                                                                                                                   
 0*** USER INFORMATION MESSAGE 225, GINO TIME CONSTANTS ARE BEING COMPUTED
      (SEE NASINFO FILE FOR ELIMINATION OF THESE COMPUTATIONS)
-1                                                                       / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE     4
+1                                                                       / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     4
                                                                                                                                     
 0        N A S T R A N    E X E C U T I V E    C O N T R O L    D E C K    E C H O                                                  
 0                                                                                                                                   
@@ -55,7 +55,7 @@
      SOL   1,1                                                                       
      TIME  5                                                                         
      CEND                                                                            
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE     5
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     5
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
 0                                        C A S E    C O N T R O L   D E C K   E C H O                                               
@@ -83,7 +83,7 @@
 
                         (NO. OF UNSORTED BULK DATA CARDS READ =   169, INCLUDING   0 COMMENT CARDS)
 0*** USER INFORMATION MESSAGE 207, BULK DATA DECK IS NOT SORTED. NASTRAN WILL RE-ORDER THE INPUT DECK.
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE     6
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     6
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
 0                                                 S O R T E D   B U L K    D A T A    E C H O                                       
@@ -136,7 +136,7 @@
                    45-        CQDMEM2 9       1       34      35      55      54                              
                    46-        CQDMEM2 11      1       51      52      72      71                              
                    47-        CQDMEM2 12      1       52      53      73      72                              
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE     7
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     7
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 
       LOAD ON TRAILING EDGE                                                                                                         
@@ -191,7 +191,7 @@
                    92-        CSHEAR  47      2       44      64      74      54                              
                    93-        CSHEAR  48      2       5       25      35      15                              
                    94-        CSHEAR  49      2       25      45      55      35                              
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE     8
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     8
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 
       LOAD ON TRAILING EDGE                                                                                                         
@@ -246,7 +246,7 @@
                   139-        GRID    61              .0      60.     .0                                      
                   140-        GRID    62              10.     60.     .0                                      
                   141-        GRID    63              30.     60.     .0                                      
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE     9
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE     9
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 
       LOAD ON TRAILING EDGE                                                                                                         
@@ -283,7 +283,7 @@
                   168-        +SPC-B  43      44      45      61      62      63      64      81      +SPC-C  
                   169-        +SPC-C  82      83                                                              
                               ENDDATA
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    10
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    10
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
 0*** USER INFORMATION MESSAGES FROM RESEQUENCING PROCESSOR - BANDIT     (CRI= 1,  MTH= 3,  MPC= 0,  DEP=-1,  PCH=-1)
@@ -330,7 +330,7 @@
                                         NO. OF SEQGP CARDS GENERATED                  12
 
                                (* THESE DEFAULT OPTIONS CAN BE OVERRIDDEN BY THE NASTRAN CARD)
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    11
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    11
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
 
@@ -364,7 +364,7 @@
      EMG MODULE PROCESSING DOUBLE PRECISION TRMEM    ELEMENTS (ELEMENT TYPE   9) STARTING WITH ID       10
 0*** USER INFORMATION MESSAGE 3035
      FOR SUBCASE NUMBER     1, EPSILON SUB E =  -2.7529528E-12
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    12
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    12
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
 0                RULV                                                                                                               
@@ -388,7 +388,7 @@
             62 T3 -2.13731E-11       73 T1  3.97904E-12       73 T2 -4.54747E-13       83 T3  4.26326E-14       93 T1  9.09495E-13
             93 T2  6.82121E-13       91 T2  5.68434E-14       91 T3  1.16415E-10       92 T1 -4.54747E-13       92 T2  9.09495E-13
             92 T3 -7.68807E-11       82 T3 -1.93296E-10
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    13
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    13
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -433,7 +433,7 @@
                                            133          3.266075E-03                 0.0031                                         
                                            134          3.249414E-02                 0.0305                                         
                                            135          6.731627E-02                 0.0631                                         
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    14
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    14
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -456,7 +456,7 @@
                                             13          5.533886E+00                 5.1865                                         
                                             15          1.045589E+00                 0.9799                                         
                                             16          9.123661E-01                 0.8551                                         
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    15
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    15
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -489,7 +489,7 @@
                                             81          0.0                          0.0                                            
                                             82          0.0                          0.0                                            
                                             83          6.973851E-05                 0.0001                                         
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    16
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    16
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -534,7 +534,7 @@
                                             51          3.951204E-03                 0.0037                                         
                                             52          3.625683E-07                 0.0000                                         
                                             53          4.113988E-02                 0.0386                                         
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    17
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    17
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -546,7 +546,7 @@
                                             10          2.693934E+00                 2.5248                                         
                                             14          1.257643E+00                 1.1787                                         
                                             17          1.321577E-01                 0.1239                                         
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    18
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    18
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -577,7 +577,7 @@
             91      G      0.0           -2.568779E-04   2.186147E-02   0.0            0.0            0.0                           
             92      G      5.609238E-04  -2.064985E-04   1.844120E-02   0.0            0.0            0.0                           
             93      G      7.252471E-04   7.766333E-05   0.0            0.0            0.0            0.0                           
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    19
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    19
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -618,7 +618,7 @@
             83      G      3.223515E+02   8.126208E+02   0.0            0.0            0.0            0.0                           
             91      G     -1.139908E+03   0.0            0.0            0.0            0.0            0.0                           
             93      G      0.0            0.0           -1.908440E+02   0.0            0.0            0.0                           
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    20
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    20
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -627,7 +627,7 @@
     ID.           NORMAL-X       NORMAL-Y       SHEAR-XY      STRESS ANGLE         MAJOR          MINOR          SHEAR
         1        1.088894E+03   7.174078E+01  -3.159946E+01       -1.7777       1.089875E+03   7.076007E+01   5.095574E+02          
         2        1.301913E+03   1.616174E+02  -1.971363E+02       -9.5368       1.335032E+03   1.284980E+02   6.032670E+02          
-        3        1.495339E+03   2.029335E+02  -4.909373E+02      -18.6125       1.660676E+03   3.759601E+01   8.115400E+02          
+        3        1.495339E+03   2.029335E+02  -4.909373E+02      -18.6124       1.660676E+03   3.759601E+01   8.115400E+02          
         4        1.631106E+03   2.694280E+02  -9.355760E+02      -26.9779       2.107351E+03  -2.068174E+02   1.157084E+03          
         5        9.478574E+02   3.167808E+02  -1.152115E+03      -37.3418       1.826862E+03  -5.622238E+02   1.194543E+03          
         6        1.494905E+03   2.091598E+02  -2.784482E+01       -1.2401       1.495508E+03   2.085571E+02   6.434753E+02          
@@ -639,7 +639,7 @@
        13        8.675933E+02   4.397802E+02  -5.826329E+02      -34.9200       1.274345E+03   3.302814E+01   6.206586E+02          
        15        8.324529E+02   1.184902E+02   5.425244E+01        4.3207       8.365519E+02   1.143912E+02   3.610804E+02          
        16        4.846491E+02   1.722750E+02   4.698929E+00        0.8616       4.847198E+02   1.722043E+02   1.562577E+02          
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    21
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    21
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -654,7 +654,7 @@
               36        5.510758E+02  -5.510758E+02                       41        2.772922E+02   1.614933E+02                     
               42        5.531365E+02  -4.692649E+02                       43        6.601245E+02  -5.600304E+02                     
               44        6.395472E+02  -3.724684E+02                       50        1.746203E+03   1.746203E+03                     
-1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / SEP 13, 16 / PAGE    22
+1 DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS          / 95 X86_64 Windows_NT NASTRAN     / APR 27, 25 / PAGE    22
       NASTRAN DEMONSTRATION PROBLEM NO. D01-01-4A                                                                                   
 0     LOAD ON TRAILING EDGE                                                                                                         
  
@@ -671,7 +671,7 @@
                                         * * * END OF JOB * * *
 1
  JOB TITLE =  DELTA WING WITH BICONVEX CROSS SECTION USING QDMEM2 ELEMENTS       
- DATE:  9/13/16
- END TIME:  8:34:30
+ DATE:  4/27/25
+ END TIME:  9:23:17
  TOTAL WALL CLOCK TIME      0 SEC.
  
